@@ -16,9 +16,8 @@ O grupo de trabalho é constituído pelo estudantes identificados na tabela segu
 A distribuição de requisitos/funcionalidades ao longo do período de desenvolvimento do projeto pelos elementos do grupo de trabalho realizou-se conforme descrito na tabela seguinte.
 
 ### Sprint B
-<pre>
-**1181477 - Francisco Andrade** - [[US1004 - Bootstrap de matérias primas|US1004]]
 
+**1181477 - Francisco Andrade** - [[US1004 - Bootstrap de matérias primas|US1004]]
 
 **1161752 - Diogo Almeida**     - [[US1005 - Bootstrap de categorias de matérias primas|US1005]]
 
@@ -47,7 +46,7 @@ A distribuição de requisitos/funcionalidades ao longo do período de desenvolv
 **1170554 - Pedro Macieira**    - [[US3002 - Especificar linha de produção|US3002]]
  
 **1170554 - Pedro Macieira**    - [[US3003 - Especificar novo depósito|US3003]]
-</pre>
+
 
 ### Sprint C
 
