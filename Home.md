@@ -19,7 +19,7 @@ A distribuição de requisitos/funcionalidades ao longo do período de desenvolv
 
 | Aluno Nr.                   | Sprint B                                                              |
 | --------------------------- | --------------------------------------------------------------------- |
-| [**1181477**](Docs/1181477) | [[US1004 - Bootstrap de matérias primas|Docs/US1004.md]]              |
+| [**1181477**](Docs/1181477) | [[US1004.md]]              |
 | [**1161752**](Docs/1161752) | [US1005 - Bootstrap de categorias de matérias primas](Docs/US1005.md) |
 | [**1180842**](Docs/1180842) | [US1006 - Bootstrap de produtos](Docs/US1006.md)                      |
 | [**1161752**](Docs/1161752) | [US1007 - Bootstrap de máquinas](Docs/US1007.md)                      |
