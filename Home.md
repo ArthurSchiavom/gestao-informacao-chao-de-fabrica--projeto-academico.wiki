@@ -14,7 +14,9 @@ O grupo de trabalho é constituído pelo estudantes identificados na tabela segu
 ## 2. Distribuição de Funcionalidades
 
 A distribuição de requisitos/funcionalidades ao longo do período de desenvolvimento do projeto pelos elementos do grupo de trabalho realizou-se conforme descrito na tabela seguinte.
-
+[[Link Text|nameofwikipage]]
+[[Link Text|nameofwikipage]]
+[[produtos|US1007]]
 ### Sprint B
 
 | Aluno Nr.                   | Sprint B                                                              |
