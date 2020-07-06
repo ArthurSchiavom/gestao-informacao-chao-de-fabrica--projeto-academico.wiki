@@ -114,8 +114,9 @@ A distribuição de requisitos/funcionalidades ao longo do período de desenvolv
 
 ### Modelo de domínio atualizado
 
-[Modelo de domínio](Docs\ModeloDomínio\Projeto/MD.pdf)
-[Modelo de domínio](Docs/ModeloDomínio/Projeto/MD.png)
+[Modelo de domínio PDF](Docs\ModeloDomínio\Projeto/MD.pdf)
+
+[Modelo de domínio PNG](Docs/ModeloDomínio/Projeto/MD.png)
 
 ## 3. Regras e técnicas
 
