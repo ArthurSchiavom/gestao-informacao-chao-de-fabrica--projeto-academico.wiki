@@ -1,0 +1,12 @@
+@startuml RegistarLinhaProducaoControllerCreate
+!include ../Assets/Stylesheet.puml
+participant PERS as "PersistenceContext"
+participant REPOFACT as ":RepositoryFactory"
+participant PRODREPO as ":LinhaProducaoRepository"
+
+CTRL -> PERS : repositories()
+activate PERS
+    PERS -> REPOFACT ** : create()
+    REPOFACT -> PRODREPO ** : create()
+deactivate PERS
+@enduml

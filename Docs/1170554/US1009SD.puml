@@ -1,0 +1,26 @@
+@startuml US1009SD
+!include ../Assets/Stylesheet.puml
+actor GEST as "Gestor de Chão de Fábrica"
+participant BASE as ":BaseBootstrapper"
+participant BOOTSTRAPPER as ":DepositoBootstrapper"
+participant CTRL as ":AddDepositoController"
+
+activate GEST
+GEST -> BASE ++: Inicia o processo de bootstrap\ndo programa
+    BASE -> BOOTSTRAPPER ** : create()
+
+    BOOTSTRAPPER -> CTRL ** : create()
+    !include RegistarDepositoControllerCreate.puml
+
+    BASE -> BOOTSTRAPPER : execute()
+    activate BOOTSTRAPPER
+        BOOTSTRAPPER -> BOOTSTRAPPER : registar(codigo, descricao)
+        note right : < Repetir isto para todos os registos indicados no bootstrap 
+        activate BOOTSTRAPPER
+            BOOTSTRAPPER -> CTRL : registarDeposito(codigo, descricao)
+            !include DepositoRegistar.puml
+        deactivate BOOTSTRAPPER
+    deactivate BOOTSTRAPPER
+GEST <-- BASE --: Regista o novo depósito\ne informa o Gestor do sucesso da operação
+deactivate GEST
+@enduml

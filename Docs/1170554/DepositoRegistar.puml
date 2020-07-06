@@ -1,0 +1,14 @@
+@startuml LinhaProducaoRegistar
+!include ../Assets/Stylesheet.puml
+participant REPO as ":LinhaProducaoRepository"
+participant DEPO as "deposito:Deposito"
+participant CODDEPO as ":CodigoDeposito"
+
+activate CTRL
+    CTRL -> DEPO ** : deposito = create(codigo, descricao)
+    DEPO -> CODDEPO ** : create(identifier)
+    CTRL -> REPO : save(deposito)
+    activate REPO
+    deactivate REPO
+deactivate CTRL
+@enduml

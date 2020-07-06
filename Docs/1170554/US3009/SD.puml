@@ -1,0 +1,74 @@
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant UI as ":AlterarEstadoProcessamentoUI"
+participant CTRL as ":AlterarEstadoProcessamentoController"
+participant CONT as "context:TransactionalContext"
+participant LPRODREPO as "lProdRepo:LinhaProducaoRepositorio"
+participant LISTLPROD as "linhasProducao:List<LinhaProducao>"
+participant LPROD as "lProd:LinhaProducao"
+participant ESTADO_ as "EstadosProcessamento"
+participant LISTESTADO as "estadosProcessamento:List<EstadosProcessamento>"
+participant ESTADO as "estadoPretendido:EstadosProcessamento"
+
+activate GEST
+GEST -> UI ++: Inicia o processo de alterar o estado\nde processamento de mensagens 
+    UI --> CTRL **: create()
+        CTRL -> CONT ++: vai ao PersistenceContext buscar
+        deactivate CONT
+        CTRL -> LPRODREPO ++: vai ao PersistenceContext buscar, e envia\no contexto
+        deactivate LPRODREPO
+
+    UI -> CTRL ++: linhasProducao(PAGE_SIZE, pagina)
+        CTRL -> LPRODREPO ++: linhasProducao = findPage(pageSize, pagina)
+        deactivate LPRODREPO
+    deactivate CTRL
+GEST <-- UI : Mostra uma lista de linhas de produção\ne pede ao utilizador para escolher uma
+GEST -> UI : Escolhe uma linha de produção
+    UI -> CTRL ++: definirLinhaProducao(opcaoLinhaProd)
+        CTRL -> LISTLPROD ++: lProd = get(opcaoLinhaProd)
+        deactivate LISTLPROD
+        CTRL -> LPROD ++: toDTO()
+        deactivate LPROD
+    deactivate CTRL
+
+    UI -> CTRL ++: estadosProcessamento()
+        CTRL -> ESTADO_ ++: estadosProcessamento = values()
+        deactivate ESTADO_
+    deactivate CTRL
+GEST <-- UI : Pergunta se pretende alterar o estado
+GEST -> UI : Confirma
+    UI -> CTRL ++: escolherEstado(opcaoEstado)
+        CTRL -> LISTESTADO ++: estadoPretendido = get(opcaoEstado)
+        deactivate LISTESTADO 
+        CTRL -> LPROD ++: podeMudarParaEstado(estadoPretendido)
+        deactivate LPROD
+    deactivate CTRL
+
+    UI -> CTRL ++: podeEfetuarReprocessamento()
+        CTRL -> ESTADO_ ++: podeEfetuarReprocessamento()
+        deactivate ESTADO_
+    deactivate CTRL
+opt Caso o estado seja mudado para suspenso
+GEST <-- UI : Pergunta ao utilizador se pretende solicitar\num reprocessamento para um dado\nintervalo de tempo
+GEST -> UI : Seleciona uma opcao
+note over GEST, UI
+ver UC5001
+end note
+end opt
+    UI -> CTRL ++: alterarEstado()
+        CTRL -> LPROD ++: alterarEstado(estadoPretendido)
+        deactivate LPROD
+        CTRL -> CONT ++: beginTransaction()
+        deactivate CONT
+        CTRL -> LPRODREPO ++: save(lProd)
+        deactivate LPRODREPO
+        CTRL -> CONT ++: commit()
+        deactivate CONT
+    deactivate CTRL
+
+GEST <-- UI : Confirma ao utilizador o\nsucesso da operação
+deactivate UI
+deactivate GEST
+@enduml

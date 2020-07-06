@@ -1,0 +1,48 @@
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+actor GEST as "Gestor de Produção"
+participant UI as ":ConversaoFicheiroXMLUI"
+participant CTRL as ":ConversaoFicheiroXMLController"
+participant SYS as "System"
+participant FILE as "ficheiroXML:File"
+participant FOR_ as "FormatoConversao"
+participant LSFOR as "formatos:List<FormatoConversao>"
+participant FOR as "formato:FormatoConversao"
+participant FACT as "ConversorXMLFactory"
+participant STRAT as "conversor:ConversorXML"
+
+activate GEST
+GEST -> UI ++: Começa o processo de transformação\nde um ficheiro previamente exportado
+    UI --> CTRL **: create()
+    UI -> CTRL ++: fetchCurrentWorkingDirectory()
+        CTRL -> SYS ++: getProperty("user.dir")
+        deactivate SYS
+    deactivate CTRL
+GEST <-- UI: Pede para introduzir o caminho para\num ficheiro
+GEST -> UI : Introduz o caminho para o ficheiro
+    UI -> CTRL ++: ficheiroIsValido(pathParaFicheiro)
+        CTRL --> FILE **: create(pathParaFicheiro)
+        CTRL -> FILE ++: isFile()
+        deactivate FILE
+    deactivate CTRL
+    UI -> CTRL ++: formatosConversao()
+        CTRL -> FOR_ ++: formatos = values()
+        deactivate FOR_
+    deactivate CTRL
+GEST <-- UI : Pergunta para que tipo de ficheiro\npretende converter
+GEST -> UI : Escolhe uma opção
+    UI -> CTRL ++: escolherFormatoConversao(opcaoFormato)
+        CTRL -> LSFOR ++: formato = get(opcaoFormato)
+        deactivate LSFOR
+    deactivate CTRL
+    UI -> CTRL ++: converter()
+        CTRL -> FACT ++: conversor = getEstrategiaConversao(formato)
+            FACT -> STRAT **: create()
+        deactivate FACT
+        CTRL -> STRAT ++: converter(ficheiroXML)
+        deactivate STRAT
+    deactivate CTRL
+GEST <-- UI : Converte o ficheiro e avisa o\nutilizador 
+deactivate GEST
+deactivate UI 
+@enduml

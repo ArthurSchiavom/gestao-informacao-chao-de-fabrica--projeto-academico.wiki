@@ -1,0 +1,182 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="790px" preserveAspectRatio="none" style="width:972px;height:790px;background:#FFFFFE;" version="1.1" viewBox="0 0 972 790" width="972px" zoomAndPan="magnify"><defs/><g><!--MD5=[be713a7cc8c1059193d9c17512ddc47e]
+class ConversaoFicheiroXMLUI--><rect fill="#7ACFF5" height="68.7656" id="ConversaoFicheiroXMLUI" style="stroke: #000000; stroke-width: 1.5;" width="148" x="750.651" y="8"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="142" x="753.651" y="25.457">ConversaoFicheiroXMLUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="751.651" x2="897.651" y1="33.0938" y2="33.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="751.651" x2="897.651" y1="41.0938" y2="41.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="104" x="756.651" y="56.5127">~protected doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="756.651" y="70.3486">+String headline()</text><!--MD5=[628665458c4d124658b5c870c0429e06]
+class ConversaoFicheiroXMLController--><rect fill="#7ACFF5" height="110.2734" id="ConversaoFicheiroXMLController" style="stroke: #000000; stroke-width: 1.5;" width="266" x="221.651" y="138"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="187" x="261.151" y="155.457">ConversaoFicheiroXMLController</text><line style="stroke: #000000; stroke-width: 1.5;" x1="222.651" x2="486.651" y1="163.0938" y2="163.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="222.651" x2="486.651" y1="171.0938" y2="171.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="189" x="227.651" y="186.5127">+String fetchCurrentWorkingDirectory()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="241" x="227.651" y="200.3486">+boolean ficheiroIsValido(String pathParaFicheiro)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="234" x="227.651" y="214.1846">+List&lt;FormatoConversao&gt; formatosConversao()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="254" x="227.651" y="228.0205">+void escolherFormatoConversao(int opcaoFormato)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="102" x="227.651" y="241.8564">+boolean converter()</text><!--MD5=[a5777f8899e27ffd7b557275fce4d189]
+class FormatoConversao--><rect fill="#7ACFF5" height="180.7109" id="FormatoConversao" style="stroke: #000000; stroke-width: 1.5;" width="114" x="741.651" y="483"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="775.651" y="500.457">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="108" x="744.651" y="515.5508">FormatoConversao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="742.651" x2="854.651" y1="523.1875" y2="523.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="41" x="747.651" y="538.6064">HTML_A</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="40" x="747.651" y="552.4424">HTML_B</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="40" x="747.651" y="566.2783">HTML_C</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="33" x="747.651" y="580.1143">TXT_A</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="32" x="747.651" y="593.9502">TXT_B</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="32" x="747.651" y="607.7861">TXT_C</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="41" x="747.651" y="621.6221">JSON_A</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="40" x="747.651" y="635.458">JSON_B</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="40" x="747.651" y="649.2939">JSON_C</text><line style="stroke: #000000; stroke-width: 1.5;" x1="742.651" x2="854.651" y1="655.7109" y2="655.7109"/><!--MD5=[63dd87716ef75a5caca5dce59428e94a]
+class File--><rect fill="#7ACFF5" height="54.9297" id="File" style="stroke: #000000; stroke-width: 1.5;" width="91" x="17.1509" y="725"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="19" x="53.1509" y="742.457">File</text><line style="stroke: #000000; stroke-width: 1.5;" x1="18.1509" x2="107.1509" y1="750.0938" y2="750.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="18.1509" x2="107.1509" y1="758.0938" y2="758.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="79" x="23.1509" y="773.5127">+boolean isFile()</text><!--MD5=[ebf95d6e4cd45835951701fe4c0083a3]
+class ConversorXML--><rect fill="#7ACFF5" height="70.0234" id="ConversorXML" style="stroke: #000000; stroke-width: 1.5;" width="147" x="104.1509" y="538.5"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="147.1509" y="555.957">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="84" x="135.6509" y="571.0508">ConversorXML</text><line style="stroke: #000000; stroke-width: 1.5;" x1="105.1509" x2="250.1509" y1="578.6875" y2="578.6875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="105.1509" x2="250.1509" y1="586.6875" y2="586.6875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="135" x="110.1509" y="602.1064">~boolean converter(File file)</text><!--MD5=[f8e092794d52bf9a252466252ae7bd1c]
+class System--><rect fill="#7ACFF5" height="54.9297" id="System" style="stroke: #000000; stroke-width: 1.5;" width="113" x="231.151" y="329.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="43" x="266.151" y="346.957">System</text><line style="stroke: #000000; stroke-width: 1.5;" x1="232.151" x2="343.151" y1="354.5938" y2="354.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="232.151" x2="343.151" y1="362.5938" y2="362.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="101" x="237.151" y="378.0127">+String getProperty()</text><!--MD5=[bf8c5a87457f5039617ebc8b3669e54a]
+class ConversorXMLFactory--><rect fill="#7ACFF5" height="96.4375" id="ConversorXMLFactory" style="stroke: #000000; stroke-width: 1.5;" width="349" x="379.151" y="309"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="126" x="490.651" y="326.457">ConversorXMLFactory</text><line style="stroke: #000000; stroke-width: 1.5;" x1="380.151" x2="727.151" y1="334.0938" y2="334.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="123" x="385.151" y="349.5127">-String EXTENSAO_HTML</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="123" x="385.151" y="363.3486">-String EXTENSAO_JSON</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="115" x="385.151" y="377.1846">-String EXTENSAO_TXT</text><line style="stroke: #000000; stroke-width: 1.5;" x1="380.151" x2="727.151" y1="383.6016" y2="383.6016"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="337" x="385.151" y="399.0205">+ConversorXML getEstrategiaConversao(FormatoConversao formato)</text><!--MD5=[ba149f768676a7d6b68b3a3bdf5c3edb]
+link ConversaoFicheiroXMLUI to ConversaoFicheiroXMLController--><path d="M750.437,66.948 C681.578,88.705 577.335,121.641 493.114,148.251 " fill="none" id="ConversaoFicheiroXMLUI-&gt;ConversaoFicheiroXMLController" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="488.105,149.834,497.8918,150.9376,492.8728,148.3281,495.4823,143.3091,488.105,149.834" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[a86856b0729c602c2130e7b6b8affd53]
+link ConversaoFicheiroXMLUI to FormatoConversao--><path d="M846.632,77.001 C885.936,141.251 960.658,285.979 921.651,405 C908.962,443.717 883.533,480.87 859.073,510.305 " fill="none" id="ConversaoFicheiroXMLUI-&gt;FormatoConversao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="855.785,514.223,864.6346,509.9005,858.9993,510.393,858.5067,504.7577,855.785,514.223" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[a179e1f58d026e240278f2edd186fc76]
+link ConversaoFicheiroXMLController to File--><path d="M227.654,248.062 C152.866,287.635 65.3594,349.418 25.6509,435 C-19.0779,531.402 24.1554,661.342 48.5253,720.2045 " fill="none" id="ConversaoFicheiroXMLController-&gt;File" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="50.5335,724.998,50.745,715.1514,48.6014,720.3864,43.3664,718.2428,50.5335,724.998" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="141" x="26.6509" y="449.4951">utiliza para converter um</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="208.4903" y="268.4588">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="39.922" y="714.3321">1</text><!--MD5=[16433d45f012123d7ccafbb5774be2d1]
+link ConversaoFicheiroXMLController to FormatoConversao--><path d="M488.058,199.226 C573.579,209.816 680.411,237.782 745.651,309 C787.033,354.173 799.909,422.316 802.634,477.987 " fill="none" id="ConversaoFicheiroXMLController-&gt;FormatoConversao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="802.854,482.992,806.4568,473.8258,802.6355,477.9968,798.4644,474.1754,802.854,482.992" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="119" x="793.651" y="362.4951">utiliza para converter</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="495.4904" y="196.6262">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="795.9144" y="472.0491">1</text><!--MD5=[5589fa8d9cce7a100ef03ef75e8b7b6e]
+link ConversaoFicheiroXMLController to ConversorXML--><path d="M267.545,248.039 C246.744,265.037 226.787,285.582 213.651,309 C173.606,380.389 171.76,479.269 174.41,533.328 " fill="none" id="ConversaoFicheiroXMLController-&gt;ConversorXML" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="174.68,538.417,178.1987,529.2181,174.4157,533.424,170.2099,529.641,174.68,538.417" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[f3f5d7829c5c057dfe3f1e66e416642a]
+link ConversaoFicheiroXMLController to System--><path d="M332.155,248.394 C321.693,273.689 309.621,302.879 300.692,324.469 " fill="none" id="ConversaoFicheiroXMLController-&gt;System" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="298.722,329.232,305.8571,322.443,300.6323,324.6113,298.464,319.3865,298.722,329.232" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[918aa51469e735931f3854d5bc87218b]
+link ConversaoFicheiroXMLController to ConversorXMLFactory--><path d="M421.192,248.169 C443.955,266.7 469.312,287.342 491.698,305.566 " fill="none" id="ConversaoFicheiroXMLController-&gt;ConversorXMLFactory" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="495.842,308.94,491.3888,300.1554,491.9648,305.7828,486.3374,306.3588,495.842,308.94" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[7b339f58839d880faea3859592340a50]
+link ConversorXMLFactory to ConversorXML--><path d="M471.136,405.073 C402.209,444.394 305.312,499.672 242.013,535.783 " fill="none" id="ConversorXMLFactory-&gt;ConversorXML" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="237.514,538.349,247.3135,537.3644,241.8571,535.8717,243.3498,530.4153,237.514,538.349" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[069534c28c742ffcb4da1ec7da3e234b]
+link ConversorXMLFactory to FormatoConversao--><path d="M607.417,405.073 C645.898,438.763 697.758,484.167 737.764,519.193 " fill="none" id="ConversorXMLFactory-&gt;FormatoConversao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="741.598,522.55,737.4612,513.612,737.836,519.2565,732.1916,519.6312,741.598,522.55" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[8260f6ac2ec83ed75879cf948bf7aa42]
+link ConversorXML to File--><path d="M155.478,608.627 C134.451,640.99 103.134,689.1913 82.8009,720.4866 " fill="none" id="ConversorXML-&gt;File" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="79.8832,724.9774,88.1408,719.6097,82.6073,720.7846,81.4323,715.2511,79.8832,724.9774" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[762d5408d5e977715d9a356966ca176c]
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class ConversaoFicheiroXMLUI {
+    ~ protected doShow()
+    + String headline()
+}
+
+ConversaoFicheiroXMLUI ..> ConversaoFicheiroXMLController
+ConversaoFicheiroXMLUI ..> FormatoConversao
+
+class ConversaoFicheiroXMLController {
+    + String fetchCurrentWorkingDirectory()
+    + boolean ficheiroIsValido(String pathParaFicheiro)
+    + List<FormatoConversao> formatosConversao()
+    + void escolherFormatoConversao(int opcaoFormato)
+    + boolean converter()
+}
+
+ConversaoFicheiroXMLController "*" - -> "1" File : utiliza para converter um
+ConversaoFicheiroXMLController "*" - -> "1" FormatoConversao : utiliza para converter
+
+ConversaoFicheiroXMLController ..> ConversorXML
+ConversaoFicheiroXMLController ..> System
+ConversaoFicheiroXMLController ..> ConversorXMLFactory
+
+class System {
+    + String getProperty()
+}
+
+class File {
+    + boolean isFile()
+}
+
+enum FormatoConversao <<enum>>{
+    HTML_A
+    HTML_B
+    HTML_C
+    TXT_A
+    TXT_B
+    TXT_C
+    JSON_A
+    JSON_B
+    JSON_C
+}
+
+class ConversorXMLFactory {
+    - {static} String EXTENSAO_HTML
+    - {static} String EXTENSAO_JSON
+    - {static} String EXTENSAO_TXT
+    + {static} ConversorXML getEstrategiaConversao(FormatoConversao formato)
+}
+
+ConversorXMLFactory ..> ConversorXML
+ConversorXMLFactory ..> FormatoConversao
+
+class ConversorXML <<interface>> {
+    ~ boolean converter(File file)
+}
+
+ConversorXML ..> File
+@enduml
+
+@startuml CD
+hide footbox
+hide circle
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+class ConversaoFicheiroXMLUI {
+    ~ protected doShow()
+    + String headline()
+}
+
+ConversaoFicheiroXMLUI ..> ConversaoFicheiroXMLController
+ConversaoFicheiroXMLUI ..> FormatoConversao
+
+class ConversaoFicheiroXMLController {
+    + String fetchCurrentWorkingDirectory()
+    + boolean ficheiroIsValido(String pathParaFicheiro)
+    + List<FormatoConversao> formatosConversao()
+    + void escolherFormatoConversao(int opcaoFormato)
+    + boolean converter()
+}
+
+ConversaoFicheiroXMLController "*" - -> "1" File : utiliza para converter um
+ConversaoFicheiroXMLController "*" - -> "1" FormatoConversao : utiliza para converter
+
+ConversaoFicheiroXMLController ..> ConversorXML
+ConversaoFicheiroXMLController ..> System
+ConversaoFicheiroXMLController ..> ConversorXMLFactory
+
+class System {
+    + String getProperty()
+}
+
+class File {
+    + boolean isFile()
+}
+
+enum FormatoConversao <<enum>>{
+    HTML_A
+    HTML_B
+    HTML_C
+    TXT_A
+    TXT_B
+    TXT_C
+    JSON_A
+    JSON_B
+    JSON_C
+}
+
+class ConversorXMLFactory {
+    - {static} String EXTENSAO_HTML
+    - {static} String EXTENSAO_JSON
+    - {static} String EXTENSAO_TXT
+    + {static} ConversorXML getEstrategiaConversao(FormatoConversao formato)
+}
+
+ConversorXMLFactory ..> ConversorXML
+ConversorXMLFactory ..> FormatoConversao
+
+class ConversorXML <<interface>> {
+    ~ boolean converter(File file)
+}
+
+ConversorXML ..> File
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

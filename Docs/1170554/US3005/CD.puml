@@ -1,0 +1,133 @@
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    + boolean doShow()
+    + String headline()
+}
+
+class ConsultarErrosProcessamentoUI extends AbstractUI {
+    # boolean doShow()
+    + String headline()
+}
+
+ConsultarErrosProcessamentoUI ..> UIUtils
+ConsultarErrosProcessamentoUI ..> ConsultarErrosProcessamentoController
+ConsultarErrosProcessamentoUI ..> TipoErroNotificacao
+ConsultarErrosProcessamentoUI ..> NotificacaoErroDTO
+ConsultarErrosProcessamentoUI ..> LinhaProducaoDTO
+
+class UIUtils {
+    + {static} int displayTableAndSelectIndex(List list, String header)
+    + {static} void displayNumberedTable(List list, String header)
+}
+
+class ConsultarErrosProcessamentoController {
+    + ConsultarErrosProcessamentoController()
+    + List<LinhaProducaoDTO> linhasProducao()
+    + void definirFiltroLinhaProducao(int linhaProdOpcao)
+    + List<TipoErroNotificacao> tiposErro()
+    + void definirTipoErro(int opcaoTipoErro)
+    + List<NotificacaoErroDTO> listarErrosProcessamento()
+}
+
+ConsultarErrosProcessamentoController "1" --> "*" LinhaProducaoDTO : utiliza para enviar ao UI
+ConsultarErrosProcessamentoController "*" --> "1" IdentificadorLinhaProducao : utiliza para filtrar
+ConsultarErrosProcessamentoController "*" --> "1" TipoErroNotificacao : utiliza para filtrar
+ConsultarErrosProcessamentoController "1" --> "*" TipoErroNotificacao : utiliza para enviar ao UI
+
+ConsultarErrosProcessamentoController ..> NotificacaoErro
+ConsultarErrosProcessamentoController ..> NotificacaoErroDTO
+ConsultarErrosProcessamentoController ..> NotificacaoErroRepository
+ConsultarErrosProcessamentoController ..> LinhaProducao
+ConsultarErrosProcessamentoController ..> LinhaProducaoRepository
+ConsultarErrosProcessamentoController ..> DTOUtils
+
+interface LinhaProducaoRepository <<interface>>{
+    + Optional<LinhaProducao> findByIdentifier(IdentificadorLinhaProducao identifier)
+    + List<LinhaProducao> findAllList()
+}
+
+LinhaProducaoRepository ..> IdentificadorLinhaProducao
+LinhaProducaoRepository ..> LinhaProducao
+
+class LinhaProducao implements HasDTO {
+    + LinhaProducaoDTO toDTO()
+}
+
+LinhaProducao "1" --> "1" IdentificadorLinhaProducao : identifica-se através de
+
+LinhaProducao ..> LinhaProducaoDTO
+
+class DTOUtils {
+    + {static} List<DTO_TYPE> toDTOList(List<? extends HasDTO<DTO_TYPE>> objects)
+}
+
+interface HasDTO <<interface>>{
+    + E toDTO()
+}
+
+class LinhaProducaoDTO {
+    + String identificadorLinhaProducao
+    + LinhaProducaoDTO(String identificadorLinhaProducao)
+    + String toString()
+}
+
+class IdentificadorLinhaProducao {
+    + String identifier
+    + IdentificadorLinhaProducao(String identifier)
+    + String toString()
+}
+
+enum TipoErroNotificacao <<enum>>{
+    + DADOS_INVALIDOS
+    + ELEMENTOS_INEXISTENTES
+}
+
+interface NotificacaoErroRepository <<interface>>{
+    + List<NotificacaoErro> findAllNaoArquivadosfilteredByTipoErroAndLinhaProd(TipoErroNotificacao tipo, IdentificadorLinhaProducao idLinhaProd)
+    + boolean containsOfIdentity(IdentificadorLinhaProducao id)
+}
+
+NotificacaoErroRepository ..> NotificacaoErro
+NotificacaoErroRepository ..> TipoErroNotificacao
+NotificacaoErroRepository ..> IdentificadorLinhaProducao
+
+class NotificacaoErro {
+    + Long ID
+    + Long IDMENSAGEM
+    + NotificacaoErro(IdentificadorLinhaProducao idLinhaProd, TipoErroNotificacao tipoErro,\n Long idMensagem, LinhaProducaoRepository linhaProdRepo, MensagemRepository msgRepo)
+    + NotificacaoErroDTO toDTO()
+    + Long identity()
+}
+
+NotificacaoErro "*" --> "1" IdentificadorLinhaProducao : está associado a uma
+NotificacaoErro "*" --> "1" TipoErroNotificacao : pode ser filtrado através de
+NotificacaoErro "*" --> "1" EstadoErroNotificacao : está num
+
+NotificacaoErro ..> NotificacaoErroDTO
+NotificacaoErro ..> IdentificadorLinhaProducao
+NotificacaoErro ..> LinhaProducaoRepository
+NotificacaoErro ..> MensagemRepository
+NotificacaoErro ..> HasDTO
+
+class NotificacaoErroDTO {
+    + Long IDENTIFIER
+    + String IDLINHAPROD
+    + Long IDMENSAGEM
+    + NotificacaoErroDTO(Long identifier, String idLinhaProd, Long idMensagem, TipoErroNotificacao tipoErroNotificacao)
+    + String toString()
+}
+
+NotificacaoErroDTO "*" --> "1" TipoErroNotificacao : do tipo
+
+interface MensagemRepository <<interface>> {
+    + boolean containsOfIdentity(Long idMensagem)
+}
+
+enum EstadoErroNotificacao <<enum>> {
+    + ATIVO
+    + ARQUIVADO
+} 
+@enduml

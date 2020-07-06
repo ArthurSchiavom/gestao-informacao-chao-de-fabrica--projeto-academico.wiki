@@ -1,0 +1,103 @@
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    + boolean doShow()
+    + String headline()
+}
+
+class ExportacaoFicheiroChaoDeFabricaUI extends AbstractUI {
+    - ExportacaoFicheiroChaoDeFabricaController CONTROLLER
+    + boolean doShow()
+    + String headline()
+}
+
+ExportacaoFicheiroChaoDeFabricaUI ..> ExportacaoFicheiroChaoDeFabricaController
+
+class ExportacaoFicheiroChaoDeFabricaController {
+    + ExportacaoFicheiroChaoDeFabricaController create()
+    + boolean export(String fileName)
+}
+
+ExportacaoFicheiroChaoDeFabricaController "1" --> "1" ServicoExportacao : utiliza um
+ExportacaoFicheiroChaoDeFabricaController "1" --> "1" FormatoExportacao : utiliza para saber\nque formato está a exportar
+
+class ServicoExportacao {
+    - boolean exportar(String pathStr, boolean exportarTempoProd,\n                               boolean exportarDesvios, Date dataAFiltrar,\n                               FormatoExportacao formato)
+}
+
+ServicoExportacao ..> PersistenceContext
+ServicoExportacao ..> PathAdapter
+
+ServicoExportacao "1" --> "1" Exportador : usa para exportar
+ServicoExportacao "1" --> "1" RepositoryFactory : o builder do chao de fabrica precisa
+ServicoExportacao "1" --> "1" ChaoDeFabricaBuilder : constroi chaodefabrica com 
+ServicoExportacao "1" --> "1" ChaoDeFabrica : envia para o servico de exportacao
+ServicoExportacao "1" --> "1" ExportadorFactory : precisa de um ExportadorFactory para ir buscar o exportador correto
+
+class ChaoDeFabrica {
+    - List<X> listaX
+    - listas de todos os elementos do dominio pertencentes ao\nchao de fabrica...
+    - boolean nothingWasLoaded
+    + ChaoDeFabrica(boolean nothingWasLoaded, List<X> lista, ...)
+    - boolean nothingWasLoaded()
+}
+
+class ChaoDeFabricaBuilder {
+    + create(RepositoryFactory repoFact)
+    + ChaoDeFabricaBuilder loadX()
+    + ChaoDeFabricaBuilder loadX(Date dataAFiltrar)
+    + ChaoDeFabrica build()
+    - <E> boolean verifyListIsNotEmpty(List<E> list)
+}
+
+ChaoDeFabricaBuilder ..> ChaoDeFabrica
+
+ChaoDeFabricaBuilder "1" --> "1" RepositoryFactory : utilizada para ir ao repositório\nbuscar os dados 
+
+class RepositoryFactory <<interface>>{
+    + RepoX x()
+}
+
+RepositoryFactory ..> RepoX
+
+class RepoX <<interface>>{
+    + List<X> findAllList()
+    + List<X> findAllwithDateAfter(Date dataFiltrar)
+}
+note right
+Vai haver vários Repositórios para cada elemento
+de dominio que o chão de fábrica possui
+A função findAllWithDateAfter só é encontrada em
+repositórios cujos elementos de dominio possuem
+uma data que possa ser filtrada
+end note
+
+class FormatoExportacao <<enum>>
+
+class ExportadorFactory {
+    - Exportador getEstrategiaExportacao(FormatoExportacao formato)
+}
+
+ExportadorFactory ..> FormatoExportacao
+
+ExportadorFactory "1" --> "1" ExportadorXMLJABX : uma das implementações
+
+class Exportador <<interface>> {
+    + boolean export(File file, ChaoDeFabrica chaoDeFabrica)
+    + String fileExtension()
+}
+
+class ExportadorXMLJABX implements Exportador {
+    + boolean export(File file, ChaoDeFabrica chaoDeFabrica)
+    + String fileExtension()
+}
+
+ExportadorXMLJABX ..> ChaoDeFabrica
+
+class PathAdapter {
+    + {static} File makeFileFromPathString(String path)
+}
+
+@enduml

@@ -1,0 +1,14 @@
+@startuml LinhaProducaoRegistar
+!include ../Assets/Stylesheet.puml
+participant PRODREPO as ":LinhaProducaoRepository"
+participant LINEPROD as "prodLine:LinhaProducao"
+participant LINEPRODID as ":IdentificadorLinhaProducao"
+
+activate CTRL
+    CTRL -> LINEPROD ** : prodLine = create(identifier)
+    LINEPROD -> LINEPRODID ** : create(identifier)
+    CTRL -> PRODREPO : save(prodLine)
+    activate PRODREPO
+    deactivate PRODREPO
+deactivate CTRL
+@enduml

@@ -1,0 +1,50 @@
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant UI as ":ArquivarNotificacoesErroUI"
+participant CTRL as ":ArquivarNotificacoesErroController"
+participant REPO as "notifErroRepo\n:NotificacaoErroRepository"
+participant SERV as "servicoArquivacao\n:ServicoArquivacaoNotificacoesErro"
+participant LIST as "listaNotificacoesErros\n:List<NotificacaoErro>"
+participant DTOUTILS as "DTOUtils"
+participant NOTIFERRO as "notifAtualizada:NotificacaoErro"
+participant NOTIFERRONA as "notifErro:NotificacaoErro"
+
+activate GEST
+GEST -> UI ++: efetua um pedido para arquivar\numa ou várias notificações de erros
+    UI -> CTRL **: create()
+        CTRL -> REPO ++: vai buscar ao Persistence Context
+        deactivate REPO
+
+        CTRL -> SERV **: create(notifErroRepo)
+
+        CTRL -> REPO ++: listaNotificacoesErros = findAllNaoArquivados()
+        deactivate REPO
+loop Enquanto o utilizador não sair do menu
+    UI -> CTRL ++: notificacoesErroNaoArquivadas()
+        CTRL -> DTOUTILS ++: toDTOList(listaNotificacaoErros)
+        deactivate DTOUTILS
+    deactivate CTRL
+GEST <-- UI : mostra todas as notificações\nde erro não arquivadas
+GEST -> UI : seleciona uma notificacao de erro
+    UI -> CTRL ++: arquivarNotificacao(idNotificacao)
+        CTRL -> SERV ++: notifAtualizada = arquivar(idNotificacao)
+            SERV -> REPO ++: notifErro = ofIdentity(idNotificacao)
+            deactivate REPO
+
+            SERV -> NOTIFERRONA ++: arquivar()
+            deactivate NOTIFERRONA
+
+            SERV -> REPO ++: notifAtualizada = save(notifErro)
+            deactivate REPO
+        deactivate SERV
+
+        CTRL -> LIST ++: remove(notifAtualizada)
+        deactivate LIST
+    deactivate CTRL
+GEST <-- UI : arquiva essa notificação de erro
+end loop
+deactivate UI
+deactivate GEST
+@enduml

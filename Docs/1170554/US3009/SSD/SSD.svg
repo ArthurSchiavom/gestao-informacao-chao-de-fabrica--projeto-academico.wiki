@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="470px" preserveAspectRatio="none" style="width:459px;height:470px;background:#FFFFFE;" version="1.1" viewBox="0 0 459 470" width="459px" zoomAndPan="magnify"><defs/><g><rect fill="#7ACFF5" height="348.9219" style="stroke: #000000; stroke-width: 1.0;" width="10" x="107.5" y="91.8094"/><rect fill="#7ACFF5" height="310.2188" style="stroke: #000000; stroke-width: 1.0;" width="10" x="399.5" y="130.5125"/><rect fill="#FFFFFE" height="111.7578" style="stroke: #000000; stroke-width: 2.0;" width="435.5" x="13" y="283.2703"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="112" x2="112" y1="81.8094" y2="458.7313"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="404.5" x2="404.5" y1="81.8094" y2="458.7313"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="173" x="23" y="78.7332">Gestor de Chão de Fábrica</text><ellipse cx="112.5" cy="12.1" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.1;"/><path d="M112.5,20.1 L112.5,47.1 M99.5,28.1 L125.5,28.1 M112.5,47.1 L99.5,62.1 M112.5,47.1 L125.5,62.1 " fill="none" style="stroke: #000000; stroke-width: 1.1;"/><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="68" x="370.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="54" x="377.5" y="70.7332">:Sistema</text><rect fill="#7ACFF5" height="348.9219" style="stroke: #000000; stroke-width: 1.0;" width="10" x="107.5" y="91.8094"/><rect fill="#7ACFF5" height="310.2188" style="stroke: #000000; stroke-width: 1.0;" width="10" x="399.5" y="130.5125"/><polygon fill="#000000" points="387.5,126.5125,397.5,130.5125,387.5,134.5125,391.5,130.5125" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="117.5" x2="393.5" y1="130.5125" y2="130.5125"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="148" y="117.4803">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="210" x="159" y="109.3045">Inicia o processo de alterar o estado</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="196" x="166" y="125.6561">de processamento de mensagens</text><polygon fill="#000000" points="128.5,173.2156,118.5,177.2156,128.5,181.2156,124.5,177.2156" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="122.5" x2="398.5" y1="177.2156" y2="177.2156"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="139" y="164.1834">2</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="228" x="150" y="156.0076">Mostra uma lista de linhas de produção</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="224" x="152" y="172.3592">e pede ao utilizador para escolher uma</text><polygon fill="#000000" points="387.5,203.5672,397.5,207.5672,387.5,211.5672,391.5,207.5672" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="117.5" x2="393.5" y1="207.5672" y2="207.5672"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="162" y="202.7107">3</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="182" x="173" y="202.7107">Escolhe uma linha de produção</text><polygon fill="#000000" points="128.5,233.9188,118.5,237.9188,128.5,241.9188,124.5,237.9188" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="122.5" x2="398.5" y1="237.9188" y2="237.9188"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="144" y="233.0623">4</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="218" x="155" y="233.0623">Pergunta se pretende alterar o estado</text><polygon fill="#000000" points="387.5,264.2703,397.5,268.2703,387.5,272.2703,391.5,268.2703" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="117.5" x2="393.5" y1="268.2703" y2="268.2703"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="227.5" y="263.4139">5</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="238.5" y="263.4139">Confirma</text><path d="M13,283.2703 L78,283.2703 L78,291.2703 L68,301.2703 L13,301.2703 L13,283.2703 " fill="#EEEEEE" style="stroke: #000000; stroke-width: 1.0;"/><rect fill="none" height="111.7578" style="stroke: #000000; stroke-width: 2.0;" width="435.5" x="13" y="283.2703"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="20" x="28" y="297.7654">opt</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="247" x="93" y="296.6893">[Caso o estado seja mudado para suspenso]</text><polygon fill="#000000" points="128.5,352.6766,118.5,356.6766,128.5,360.6766,124.5,356.6766" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="122.5" x2="398.5" y1="356.6766" y2="356.6766"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="129.5" y="335.4686">6</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="247" x="140.5" y="319.117">Pergunta ao utilizador se pretende solicitar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="205" x="161.5" y="335.4686">um reprocessamento para um dado</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="105" x="211.5" y="351.8201">intervalo de tempo</text><polygon fill="#000000" points="387.5,383.0281,397.5,387.0281,387.5,391.0281,391.5,387.0281" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="117.5" x2="393.5" y1="387.0281" y2="387.0281"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="190.5" y="382.1717">7</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="125" x="201.5" y="382.1717">Seleciona uma opcao</text><polygon fill="#000000" points="123.5,436.7313,113.5,440.7313,123.5,444.7313,119.5,440.7313" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="117.5" x2="403.5" y1="440.7313" y2="440.7313"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="185" y="427.699">8</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="136" x="196" y="419.5232">Confirma ao utilizador o</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="124" x="202" y="435.8748">sucesso da operação</text><!--MD5=[768a81deef92424888a915b58e2994f1]
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: Inicia o processo de alterar o estado\nde processamento de mensagens 
+GEST <- - SYS : Mostra uma lista de linhas de produção\ne pede ao utilizador para escolher uma
+GEST -> SYS : Escolhe uma linha de produção
+GEST <- - SYS : Pergunta se pretende alterar o estado
+GEST -> SYS : Confirma
+opt Caso o estado seja mudado para suspenso
+GEST <- - SYS : Pergunta ao utilizador se pretende solicitar\num reprocessamento para um dado\nintervalo de tempo
+GEST -> SYS : Seleciona uma opcao
+end opt
+GEST <- - SYS : Confirma ao utilizador o\nsucesso da operação
+deactivate SYS
+deactivate GEST
+@enduml
+
+@startuml SSD
+autonumber
+hide footbox
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+hide footbox
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: Inicia o processo de alterar o estado\nde processamento de mensagens 
+GEST <- - SYS : Mostra uma lista de linhas de produção\ne pede ao utilizador para escolher uma
+GEST -> SYS : Escolhe uma linha de produção
+GEST <- - SYS : Pergunta se pretende alterar o estado
+GEST -> SYS : Confirma
+opt Caso o estado seja mudado para suspenso
+GEST <- - SYS : Pergunta ao utilizador se pretende solicitar\num reprocessamento para um dado\nintervalo de tempo
+GEST -> SYS : Seleciona uma opcao
+end opt
+GEST <- - SYS : Confirma ao utilizador o\nsucesso da operação
+deactivate SYS
+deactivate GEST
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

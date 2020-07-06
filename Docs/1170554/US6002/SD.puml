@@ -1,0 +1,72 @@
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+actor SMM as "Sistema Monitorização de Máquinas"
+participant SERV as ":AtualizadorMaquinasServico"
+participant _CDFB as "ChaoDeFabrica"
+participant CDFAB as "chaoDeFabrica:ChaoDeFabrica"
+participant ATUALD as "atual:Date"
+participant THREADS as "Thread"
+participant LPROD as "linhaProducao:LinhaProducao"
+participant MACH as "maquina:Maquina"
+participant RESERV as "sendReset:SendResetRequestService"
+participant _THREAD as "thread:Thread"
+participant VERSION as "version:Version"
+participant RESETREQUEST as "resetRequest:ResetRequest"
+participant SOCK as "socket:DatagramSocket"
+participant PACKET as "udpPacket:DatagramPacket"
+participant ACKSERV as "acknowledgementService:ReceiveAcknowledgmentService"
+
+activate SMM
+SMM -> SERV ++: Pede para verificar se há máquinas indisponiveis
+    SERV -> _CDFB ++: chaoDeFabrica = getInstance()
+    deactivate _CDFB
+    loop Até o utilizador encerrar o SMM num determinado intervalo de tempo
+    SERV -> ATUALD **: create()
+    SERV -> CDFAB ++: verificarInatividade(atual, TEMPO_INATIVIDADE)
+        loop Para cada linha de produção registada no chão de fábrica
+        CDFAB -> LPROD ++: verificarInatividade(atual, TEMPO_INATIVIDADE)
+            loop Para cada máquina na lista de produção 
+            LPROD -> MACH ++: verificarInatividade(atual, TEMPO_INATIVIDADE, idLinhaProducao)
+            note over MACH
+            No caso de não haver
+            resposta há mais de
+            TEMPO_INATIVIDADE
+            end note
+                MACH -> RESERV **: create(maquina, idLinhaProducao)
+                MACH -> _THREAD **: create()
+                MACH -> _THREAD ++: start()
+                _THREAD -> RESERV ++: run()
+                deactivate _THREAD
+                    RESERV -> VERSION **: create(0)
+                    RESERV -> RESETREQUEST **: create(version, maquina, idLinhaProducao, PORT)
+                    RESERV -> SOCK **: create(PORT)
+                    RESERV -> RESETREQUEST ++: udpPacket = getUdpPacket()
+                    deactivate RESETREQUEST
+                    RESERV -> SOCK ++: send(udpPacket)
+                    deactivate SOCK
+                    RESERV -> SOCK ++: setSoTimeout(TIMEOUT)
+                    deactivate SOCK
+                    RESERV -> SOCK ++: receive()
+                    deactivate SOCK
+                    RESERV -> ACKSERV **: create(udpPacket)
+                    RESERV -> ACKSERV ++: run()
+                    note over ACKSERV
+                    Olhar para diagrama de SD 6001
+                    para ver o funcionamento do
+                    acknowledgement service
+                    end note
+                    deactivate ACKSERV
+                deactivate RESERV
+            deactivate MACH
+            end loop
+        deactivate LPROD
+        end loop
+    deactivate CDFAB
+
+    SERV -> THREADS ++: sleep(TEMPO_VERIFICACAO)
+    deactivate THREADS
+    end loop
+SMM <-- SERV : Verifica se há máquinas indisponiveis\ne envia um pedido RESET para as reiniciar\n(atualizando o estado com a resposta do pedido)
+deactivate SERV 
+deactivate SMM
+@enduml

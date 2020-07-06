@@ -1,0 +1,26 @@
+@startuml US1008SD
+!include ../Assets/Stylesheet.puml
+actor GEST as "Gestor de Projeto"
+participant BASE as ":BaseBootstrapper"
+participant BOOTSTRAPPER as ":LinhaProducaoBootstrapper"
+participant CTRL as ":AddLinhaProducaoController"
+
+activate GEST
+GEST -> BASE ++ : Inicia o processo de bootstrap\ndo programa
+    BASE -> BOOTSTRAPPER ** : create()
+
+    BOOTSTRAPPER -> CTRL ** : create()
+    !include RegistarLinhaProducaoControllerCreate.puml
+
+    BASE -> BOOTSTRAPPER : execute()
+    activate BOOTSTRAPPER
+        BOOTSTRAPPER -> BOOTSTRAPPER : registar(identificador)
+        note right : < Repetir isto para todos os registos indicados no bootstrap 
+        activate BOOTSTRAPPER
+            BOOTSTRAPPER -> CTRL : registarLinhaProducao(identifier)
+            !include LinhaProducaoRegistar.puml
+        deactivate BOOTSTRAPPER
+    deactivate BOOTSTRAPPER
+GEST <-- BASE -- : Realiza o processo de bootstrap\ne avisa o gestor do \nsucesso da operação
+deactivate GEST
+@enduml

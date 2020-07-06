@@ -1,0 +1,105 @@
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+actor GEST as "Gestor de Produção"
+participant UI as ":ExportacaoFicheiroXMLChaoDeFabricaUI"
+participant CTRL as ":ExportacaoFicheiroXMLChaoDeFabricaController"
+participant FORMAT as "formato:FormatoExportacao"
+participant SERV as "servicoExportacao\n:ServicoExportacao"
+participant REPOFACT as "repoFact:RepositoryFactory"
+participant BUILDER as "builder:ChaoFabricaBuilder"
+participant REPO as "repo:RepositoryX"
+participant CDEFAB as "chaoDeFabrica\n:ChaoDeFabrica"
+participant EXPORTFACT as "factory\n:ExportadorFactory"
+participant EXPORT as "exportador:Exportador"
+participant PATH as "PathAdapter"
+participant FILE as "file:File"
+
+activate GEST
+GEST -> UI ++: Começa o processo de exportação dos \ndados do chão de fábrica para um ficheiro de XML
+    UI --> CTRL **: create()
+        CTRL --> SERV **: create()
+        note over SERV
+        Padrão Service utilizado
+        para que o controlador
+        não tenha lógica
+        end note
+GEST <-- UI : Pergunta ao utilizador qual o nome do ficheiro para exportar
+GEST -> UI : Introduz os dados solicitados
+GEST <-- UI : Pergunta ao utilizador se pretende \nexportar desvios/tempos de produção
+GEST -> UI : Escolhe uma opção
+GEST <-- UI : Pergunta ao gestor qual a data para filtrar resultados
+GEST -> UI : Introduz os dados solicitados
+    UI -> CTRL ++: exportar(path, exportarTempoProd,\n exportarDesvios, dataAFiltrar) 
+        CTRL -> SERV ++: exportar(path, exportarTempoProd,\n exportarDesvios, dataAFiltrar, formato)
+            SERV -> REPOFACT **: vai ao PersistenceContext \nbuscar o repository factory
+            
+            SERV -> BUILDER **: create(repoFact)
+            loop Para cada Elemento do dominio que é indicado exportar
+                alt Nao for preciso filtrar por tempo
+                    SERV -> BUILDER ++: loadX() 
+                        BUILDER -> REPOFACT ++: repo = x()
+                        deactivate REPOFACT
+
+                        BUILDER -> REPO ++: findAllList()
+                        deactivate REPO
+
+                        BUILDER -> BUILDER ++: verifyListIsNotEmpty()
+                        deactivate BUILDER
+                    deactivate BUILDER
+                else Se for necessário filtrar por tempo
+                    SERV -> BUILDER ++: load(dataAFiltrar)
+                        BUILDER -> REPOFACT ++: repo = x()
+                        deactivate REPOFACT
+
+                        BUILDER -> REPO ++: findAllwithDateAfter(dataAFiltrar)
+                        deactivate REPO
+
+                        BUILDER -> BUILDER ++: verifyListIsNotEmpty()
+                        deactivate BUILDER
+                    deactivate BUILDER
+                end
+            end 
+
+            SERV -> BUILDER ++: chaoDeFabrica = build()
+                BUILDER -> CDEFAB **: create()
+            deactivate BUILDER
+
+            note over FORMAT
+            É um enum, permite escolher o formato
+            para exportar, no futuro pode ser 
+            possivel exportar em formatos diferentes 
+            como JSON ou mesmo com bibliotecas 
+            diferentes de exportação de documentos XML 
+            end note
+            SERV -> EXPORTFACT **: create()
+                EXPORTFACT -> EXPORT **: create()
+                note over EXPORTFACT
+                Padrão Factory está a ser
+                aplicado aqui para retornar
+                um exportador que queremos
+                mantendo o principio
+                de single responsibility
+                end note
+
+                note over EXPORT
+                Padrão Strategy está a ser
+                utilizado aqui para o caso
+                de no futuro ser necessário
+                exportar de outras formas
+                end note
+
+            SERV -> EXPORT ++: extensao = fileExtension()
+            deactivate EXPORT
+
+            SERV -> PATH ++: file = makeFileFromPathString(path+extensao)
+                PATH -> FILE **: create(path+extensao)
+            deactivate PATH
+
+            SERV -> EXPORT ++: export(file, chaoDeFabrica)
+            deactivate EXPORT
+        deactivate SERV
+    deactivate CTRL
+GEST <-- UI : Exporta os dados e avisa o Gestor do sucesso da operação
+deactivate GEST
+deactivate UI 
+@enduml

@@ -1,0 +1,281 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1119px" preserveAspectRatio="none" style="width:1863px;height:1119px;background:#FFFFFE;" version="1.1" viewBox="0 0 1863 1119" width="1863px" zoomAndPan="magnify"><defs/><g><!--MD5=[f9e0e4e2d5d336bb46f5feb51f54aa07]
+class AbstractUI--><rect fill="#7ACFF5" height="111.5313" id="AbstractUI" style="stroke: #000000; stroke-width: 1.5;" width="110" x="1449" y="8"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="58" x="1475" y="25.457">«abstract»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="60" x="1474" y="40.5508">AbstractUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1450" x2="1558" y1="48.1875" y2="48.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="98" x="1455" y="63.6064">-String SEPARATOR</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="77" x="1455" y="77.4424">-String BORDER</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1450" x2="1558" y1="83.8594" y2="83.8594"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="1455" y="99.2783">+boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="1455" y="113.1143">+String headline()</text><!--MD5=[e8f92bb471e95b1ca00ffcb412503148]
+class ExportacaoFicheiroChaoDeFabricaUI--><rect fill="#7ACFF5" height="82.6016" id="ExportacaoFicheiroChaoDeFabricaUI" style="stroke: #000000; stroke-width: 1.5;" width="300" x="1354" y="181"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="207" x="1400.5" y="198.457">ExportacaoFicheiroChaoDeFabricaUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1355" x2="1653" y1="206.0938" y2="206.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="288" x="1360" y="221.5127">-ExportacaoFicheiroChaoDeFabricaController CONTROLLER</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1355" x2="1653" y1="227.9297" y2="227.9297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="1360" y="243.3486">+boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="1360" y="257.1846">+String headline()</text><!--MD5=[797383e2da05a50613e45687f446a067]
+class ExportacaoFicheiroChaoDeFabricaController--><rect fill="#7ACFF5" height="68.7656" id="ExportacaoFicheiroChaoDeFabricaController" style="stroke: #000000; stroke-width: 1.5;" width="273" x="1367.5" y="325"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="252" x="1378" y="342.457">ExportacaoFicheiroChaoDeFabricaController</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1368.5" x2="1639.5" y1="350.0938" y2="350.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1368.5" x2="1639.5" y1="358.0938" y2="358.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="261" x="1373.5" y="373.5127">+ExportacaoFicheiroChaoDeFabricaController create()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="158" x="1373.5" y="387.3486">+boolean export(String fileName)</text><!--MD5=[a5c1e0ca5c0787791859b20f5c9b94d8]
+class ServicoExportacao--><rect fill="#7ACFF5" height="82.6016" id="ServicoExportacao" style="stroke: #000000; stroke-width: 1.5;" width="316" x="736" y="472"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="108" x="840" y="489.457">ServicoExportacao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="737" x2="1051" y1="497.0938" y2="497.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="737" x2="1051" y1="505.0938" y2="505.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="301" x="742" y="520.5127">-boolean exportar(String pathStr, boolean exportarTempoProd,</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="211" x="835" y="534.3486">boolean exportarDesvios, Date dataAFiltrar,</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="138" x="835" y="548.1846">FormatoExportacao formato)</text><!--MD5=[b234e80e527f43c8859af3fb5958eb43]
+class FormatoExportacao--><rect fill="#7ACFF5" height="56.1875" id="FormatoExportacao" style="stroke: #000000; stroke-width: 1.5;" width="118" x="1603" y="860"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="1639" y="877.457">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="1606" y="892.5508">FormatoExportacao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1604" x2="1720" y1="900.1875" y2="900.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1604" x2="1720" y1="908.1875" y2="908.1875"/><!--MD5=[e8c189551b7885b999ad7cefb30fc2a3]
+class PersistenceContext--><rect fill="#7ACFF5" height="41.0938" id="PersistenceContext" style="stroke: #000000; stroke-width: 1.5;" width="119" x="554.5" y="683.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="113" x="557.5" y="700.957">PersistenceContext</text><line style="stroke: #000000; stroke-width: 1.5;" x1="555.5" x2="672.5" y1="708.5938" y2="708.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="555.5" x2="672.5" y1="716.5938" y2="716.5938"/><!--MD5=[6623852dffe0a4f258a2d99970821ae5]
+class PathAdapter--><rect fill="#7ACFF5" height="54.9297" id="PathAdapter" style="stroke: #000000; stroke-width: 1.5;" width="211" x="708.5" y="676.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="71" x="778.5" y="693.957">PathAdapter</text><line style="stroke: #000000; stroke-width: 1.5;" x1="709.5" x2="918.5" y1="701.5938" y2="701.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="709.5" x2="918.5" y1="709.5938" y2="709.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="199" x="714.5" y="725.0127">+File makeFileFromPathString(String path)</text><!--MD5=[148b9f90204090f3d10f073c69a6c455]
+class Exportador--><rect fill="#7ACFF5" height="83.8594" id="Exportador" style="stroke: #000000; stroke-width: 1.5;" width="287" x="1026.5" y="662"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="1139.5" y="679.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="63" x="1138.5" y="694.5508">Exportador</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1027.5" x2="1312.5" y1="702.1875" y2="702.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1027.5" x2="1312.5" y1="710.1875" y2="710.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="275" x="1032.5" y="725.6064">+boolean export(File file, ChaoDeFabrica chaoDeFabrica)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="106" x="1032.5" y="739.4424">+String fileExtension()</text><!--MD5=[48590afff58a68e2fcba47824d6f8a11]
+class RepositoryFactory--><rect fill="#7ACFF5" height="70.0234" id="RepositoryFactory" style="stroke: #000000; stroke-width: 1.5;" width="109" x="69.5" y="853"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="93.5" y="870.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="103" x="72.5" y="885.5508">RepositoryFactory</text><line style="stroke: #000000; stroke-width: 1.5;" x1="70.5" x2="177.5" y1="893.1875" y2="893.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="70.5" x2="177.5" y1="901.1875" y2="901.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="55" x="75.5" y="916.6064">+RepoX x()</text><!--MD5=[6dcbc66f43b0bc9b6695b77d6994b652]
+class ChaoDeFabricaBuilder--><rect fill="#7ACFF5" height="110.2734" id="ChaoDeFabricaBuilder" style="stroke: #000000; stroke-width: 1.5;" width="244" x="275" y="649"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="126" x="334" y="666.457">ChaoDeFabricaBuilder</text><line style="stroke: #000000; stroke-width: 1.5;" x1="276" x2="518" y1="674.0938" y2="674.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="276" x2="518" y1="682.0938" y2="682.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="180" x="281" y="697.5127">+create(RepositoryFactory repoFact)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="151" x="281" y="711.3486">+ChaoDeFabricaBuilder loadX()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="232" x="281" y="725.1846">+ChaoDeFabricaBuilder loadX(Date dataAFiltrar)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="113" x="281" y="739.0205">+ChaoDeFabrica build()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="223" x="281" y="752.8564">-&lt;E&gt; boolean verifyListIsNotEmpty(List&lt;E&gt; list)</text><!--MD5=[523a2e548c6723c1fd4ccc763b37830a]
+class ChaoDeFabrica--><rect fill="#7ACFF5" height="124.1094" id="ChaoDeFabrica" style="stroke: #000000; stroke-width: 1.5;" width="313" x="1040.5" y="984"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="1154" y="1001.457">ChaoDeFabrica</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1041.5" x2="1352.5" y1="1009.0938" y2="1009.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="69" x="1046.5" y="1024.5127">-List&lt;X&gt; listaX</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="277" x="1046.5" y="1038.3486">-listas de todos os elementos do dominio pertencentes ao</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="1046.5" y="1052.1846">chao de fabrica...</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="138" x="1046.5" y="1066.0205">-boolean nothingWasLoaded</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1041.5" x2="1352.5" y1="1072.4375" y2="1072.4375"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="301" x="1046.5" y="1087.8564">+ChaoDeFabrica(boolean nothingWasLoaded, List&lt;X&gt; lista, ...)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="146" x="1046.5" y="1101.6924">-boolean nothingWasLoaded()</text><!--MD5=[91c67bc2decbe82b46e829ec22e487d0]
+class ExportadorFactory--><rect fill="#7ACFF5" height="54.9297" id="ExportadorFactory" style="stroke: #000000; stroke-width: 1.5;" width="332" x="1349" y="676.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="105" x="1462.5" y="693.957">ExportadorFactory</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1350" x2="1680" y1="701.5938" y2="701.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1350" x2="1680" y1="709.5938" y2="709.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="320" x="1355" y="725.0127">-Exportador getEstrategiaExportacao(FormatoExportacao formato)</text><!--MD5=[1468f51aac599a1e7e1ab558efe55134]
+class RepoX--><rect fill="#7ACFF5" height="83.8594" id="RepoX" style="stroke: #000000; stroke-width: 1.5;" width="236" x="6" y="1004"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="93.5" y="1021.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="37" x="105.5" y="1036.5508">RepoX</text><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="241" y1="1044.1875" y2="1044.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="241" y1="1052.1875" y2="1052.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="100" x="12" y="1067.6064">+List&lt;X&gt; findAllList()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="224" x="12" y="1081.4424">+List&lt;X&gt; findAllwithDateAfter(Date dataFiltrar)</text><path d="M277.5,1000 L277.5,1042 L242.289,1046 L277.5,1050 L277.5,1091.7578 A0,0 0 0 0 277.5,1091.7578 L588.5,1091.7578 A0,0 0 0 0 588.5,1091.7578 L588.5,1010 L578.5,1000 L277.5,1000 A0,0 0 0 0 277.5,1000 " fill="#7ACFF5" style="stroke: #000000; stroke-width: 1.0;"/><path d="M578.5,1000 L578.5,1010 L588.5,1010 L578.5,1000 " fill="#7ACFF5" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="284" x="283.5" y="1018.4951">Vai haver vários Repositórios para cada elemento</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="233" x="283.5" y="1034.8467">de dominio que o chão de fábrica possui</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="290" x="283.5" y="1051.1982">A função findAllWithDateAfter só é encontrada em</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="290" x="283.5" y="1067.5498">repositórios cujos elementos de dominio possuem</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="182" x="283.5" y="1083.9014">uma data que possa ser filtrada</text><!--MD5=[122791f5470515917e6e5fde9c41537d]
+class ExportadorXMLJABX--><rect fill="#7ACFF5" height="68.7656" id="ExportadorXMLJABX" style="stroke: #000000; stroke-width: 1.5;" width="287" x="1250.5" y="853.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="119" x="1334.5" y="870.957">ExportadorXMLJABX</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1251.5" x2="1536.5" y1="878.5938" y2="878.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1251.5" x2="1536.5" y1="886.5938" y2="886.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="275" x="1256.5" y="902.0127">+boolean export(File file, ChaoDeFabrica chaoDeFabrica)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="106" x="1256.5" y="915.8486">+String fileExtension()</text><!--MD5=[04e96bdee6d683f77361116f8fa11d80]
+reverse link AbstractUI to ExportacaoFicheiroChaoDeFabricaUI--><path d="M1504,140.254 C1504,154.16 1504,168.192 1504,180.591 " fill="none" id="AbstractUI&lt;-ExportacaoFicheiroChaoDeFabricaUI" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="none" points="1497,140.176,1504,120.176,1511,140.176,1497,140.176" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[f0a4e5f940e5a21cb9a6b9ee10926ba8]
+link ExportacaoFicheiroChaoDeFabricaUI to ExportacaoFicheiroChaoDeFabricaController--><path d="M1504,264.004 C1504,281.601 1504,302.127 1504,319.545 " fill="none" id="ExportacaoFicheiroChaoDeFabricaUI-&gt;ExportacaoFicheiroChaoDeFabricaController" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1504,324.845,1508,315.845,1504,319.845,1500,315.845,1504,324.845" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[311af85d43b7aaa4a419d5c295ba263b]
+link ExportacaoFicheiroChaoDeFabricaController to ServicoExportacao--><path d="M1369.38,394.045 C1277.25,417.001 1154.6,447.564 1056.95,471.896 " fill="none" id="ExportacaoFicheiroChaoDeFabricaController-&gt;ServicoExportacao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1052.03,473.123,1061.7272,474.845,1056.8837,471.9224,1059.8062,467.079,1052.03,473.123" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="56" x="1237" y="438.4951">utiliza um</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1352.6684" y="410.5522">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1059.8541" y="468.293">1</text><!--MD5=[772bcfa84f104eff51797c39f7f53489]
+link ExportacaoFicheiroChaoDeFabricaController to FormatoExportacao--><path d="M1540.67,394.284 C1591.12,444.081 1678,542.827 1698,649 C1707.05,697.044 1704.68,710.57 1698,759 C1693.39,792.444 1682.29,829.451 1673.63,855.035 " fill="none" id="ExportacaoFicheiroChaoDeFabricaController-&gt;FormatoExportacao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1671.94,859.995,1678.6391,852.7754,1673.5592,855.2645,1671.0702,850.1846,1671.94,859.995" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="99" x="1722" y="599.4951">utiliza para saber</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="159" x="1692" y="615.8467">que formato está a exportar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1539.3711" y="415.183">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1666.4293" y="849.1829">1</text><!--MD5=[5fded8a727077855d2ab68f596575e86]
+link ServicoExportacao to PersistenceContext--><path d="M831.523,555.282 C791.233,581.733 737.808,617.088 691,649 C676.084,659.169 659.69,670.627 645.876,680.363 " fill="none" id="ServicoExportacao-&gt;PersistenceContext" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="641.677,683.326,651.3365,681.404,645.7619,680.4427,646.7232,674.8681,641.677,683.326" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[fb48a2bcd442fcfd756425e9534b1458]
+link ServicoExportacao to PathAdapter--><path d="M876.641,555.402 C861.854,590.245 840.911,639.592 827.391,671.449 " fill="none" id="ServicoExportacao-&gt;PathAdapter" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="825.286,676.406,832.4834,669.6831,827.2389,671.8031,825.1189,666.5586,825.286,676.406" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[6c46d1d97fe684208f5f0d3b035e9532]
+link ServicoExportacao to Exportador--><path d="M954.61,555.004 C969.172,564.789 984.661,575.239 999,585 C1034.67,609.281 1074.34,636.636 1106.49,658.891 " fill="none" id="ServicoExportacao-&gt;Exportador" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1110.77,661.857,1105.6436,653.4475,1106.6579,659.0127,1101.0927,660.0269,1110.77,661.857" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="101" x="1048" y="607.4951">usa para exportar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="956.355" y="576.1368">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1093.3803" y="651.0879">1</text><!--MD5=[ab589f7bb4ead12b31bdde315ae6ccd7]
+link ServicoExportacao to RepositoryFactory--><path d="M735.638,516.228 C516.076,522.365 136.377,547.768 50,649 C0.6903,706.79 53.8173,797.251 92.0705,848.393 " fill="none" id="ServicoExportacao-&gt;RepositoryFactory" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="95.2588,852.611,93.024,843.019,92.2443,848.6219,86.6415,847.8422,95.2588,852.611" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="205" x="51" y="709.4951">o builder do chao de fabrica precisa</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="720.7978" y="513.4859">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="82.3143" y="842.1365">1</text><!--MD5=[ff7584f1e906cb3b0d6696de8ab4bc07]
+link ServicoExportacao to ChaoDeFabricaBuilder--><path d="M735.944,536.781 C682.528,547.509 623.427,562.99 572,585 C535.569,600.592 498.688,624.069 468.238,645.986 " fill="none" id="ServicoExportacao-&gt;ChaoDeFabricaBuilder" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="464.177,648.927,473.8125,646.888,468.2267,645.9944,469.1203,640.4086,464.177,648.927" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="159" x="573" y="607.4951">constroi chaodefabrica com</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="721.1186" y="535.0345">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="465.7336" y="637.9519">1</text><!--MD5=[3d8b9829d8e1f0f2493f8bb253ec7bf9]
+link ServicoExportacao to ChaoDeFabrica--><path d="M911.021,555.184 C932.104,604.435 970.03,689.426 1009,759 C1052.79,837.187 1110.24,922.515 1150.05,979.432 " fill="none" id="ServicoExportacao-&gt;ChaoDeFabrica" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1153.13,983.822,1151.248,974.1546,1150.2636,979.7252,1144.6931,978.7408,1153.13,983.822" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="199" x="1048" y="811.4951">envia para o servico de exportacao</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="906.0069" y="576.0315">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1140.6528" y="973.2168">1</text><!--MD5=[644d2008f89d37e2ebf178ceccbe328a]
+link ServicoExportacao to ExportadorFactory--><path d="M1051.82,555.036 C1086.89,564.489 1123.79,574.789 1158,585 C1253.29,613.445 1361.59,649.823 1433.68,674.619 " fill="none" id="ServicoExportacao-&gt;ExportadorFactory" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1438.8,676.384,1431.5937,669.6706,1434.0727,674.7554,1428.9879,677.2343,1438.8,676.384" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="396" x="1268" y="607.4951">precisa de um ExportadorFactory para ir buscar o exportador correto</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1060.0109" y="573.4442">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1413.3694" y="665.6917">1</text><!--MD5=[d97894a3958a5e2e902f362b581d7dd9]
+link ChaoDeFabricaBuilder to ChaoDeFabrica--><path d="M519.242,754.702 C525.197,756.317 531.137,757.765 537,759 C606.444,773.624 1123.86,739.8 1175,789 C1224.62,836.732 1222.4,919.961 1212.82,978.535 " fill="none" id="ChaoDeFabricaBuilder-&gt;ChaoDeFabrica" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1211.93,983.77,1217.376,975.5638,1212.7645,978.8401,1209.4882,974.2286,1211.93,983.77" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[ee482a7f87d37292c430f80d00010521]
+link ChaoDeFabricaBuilder to RepositoryFactory--><path d="M315.83,759.113 C271.852,788.432 218.651,823.9 179.441,850.039 " fill="none" id="ChaoDeFabricaBuilder-&gt;RepositoryFactory" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="175.212,852.859,184.9193,851.1949,179.3723,850.0855,180.4817,844.5385,175.212,852.859" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="170" x="270" y="803.4951">utilizada para ir ao repositório</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="96" x="307" y="819.8467">buscar os dados</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="297.9817" y="780.6995">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="177.3071" y="842.1616">1</text><!--MD5=[a1e78a92889c109490ebce88585f4959]
+link RepositoryFactory to RepoX--><path d="M124,923.235 C124,945.424 124,974.6 124,998.83 " fill="none" id="RepositoryFactory-&gt;RepoX" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="124,1003.921,128,994.921,124,998.921,120,994.921,124,1003.921" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[97f71eaa65f33ca996b565f9b6a06571]
+link ExportadorFactory to FormatoExportacao--><path d="M1556.04,731.591 C1576.67,746.539 1600.87,766.663 1618,789 C1633.24,808.865 1644.59,834.843 1651.95,855.061 " fill="none" id="ExportadorFactory-&gt;FormatoExportacao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1653.64,859.806,1654.3894,849.9857,1651.9628,855.0957,1646.8529,852.6691,1653.64,859.806" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[620dc7ee16bd7af76f037e0b818e521b]
+link ExportadorFactory to ExportadorXMLJABX--><path d="M1497.15,731.855 C1476.55,762.83 1442.55,813.981 1419.25,849.023 " fill="none" id="ExportadorFactory-&gt;ExportadorXMLJABX" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1416.46,853.214,1424.7696,847.9272,1419.2249,849.0481,1418.1041,843.5033,1416.46,853.214" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="149" x="1460" y="811.4951">uma das implementações</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1485.7466" y="752.7887">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1413.0743" y="842.6089">1</text><!--MD5=[c6104b648b58ce34d6c75feb981ba22f]
+reverse link Exportador to ExportadorXMLJABX--><path d="M1236.14,758.741 C1273.88,789.399 1320,826.878 1352.63,853.383 " fill="none" id="Exportador&lt;-ExportadorXMLJABX" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="1231.66,764.116,1220.55,746.071,1240.49,753.25,1231.66,764.116" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[f5dd9c8bc34997b946bfc359dd671329]
+link ExportadorXMLJABX to ChaoDeFabrica--><path d="M1351.25,922.85 C1329.88,939.777 1303.28,960.84 1278.22,980.684 " fill="none" id="ExportadorXMLJABX-&gt;ChaoDeFabrica" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1274.21,983.857,1283.7505,981.4118,1278.1319,980.7555,1278.7882,975.1369,1274.21,983.857" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[9f665d8a6bfeb0e65df2daced8cee4d9]
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    + boolean doShow()
+    + String headline()
+}
+
+class ExportacaoFicheiroChaoDeFabricaUI extends AbstractUI {
+    - ExportacaoFicheiroChaoDeFabricaController CONTROLLER
+    + boolean doShow()
+    + String headline()
+}
+
+ExportacaoFicheiroChaoDeFabricaUI ..> ExportacaoFicheiroChaoDeFabricaController
+
+class ExportacaoFicheiroChaoDeFabricaController {
+    + ExportacaoFicheiroChaoDeFabricaController create()
+    + boolean export(String fileName)
+}
+
+ExportacaoFicheiroChaoDeFabricaController "1" - -> "1" ServicoExportacao : utiliza um
+ExportacaoFicheiroChaoDeFabricaController "1" - -> "1" FormatoExportacao : utiliza para saber\nque formato está a exportar
+
+class ServicoExportacao {
+    - boolean exportar(String pathStr, boolean exportarTempoProd,\n                               boolean exportarDesvios, Date dataAFiltrar,\n                               FormatoExportacao formato)
+}
+
+ServicoExportacao ..> PersistenceContext
+ServicoExportacao ..> PathAdapter
+
+ServicoExportacao "1" - -> "1" Exportador : usa para exportar
+ServicoExportacao "1" - -> "1" RepositoryFactory : o builder do chao de fabrica precisa
+ServicoExportacao "1" - -> "1" ChaoDeFabricaBuilder : constroi chaodefabrica com 
+ServicoExportacao "1" - -> "1" ChaoDeFabrica : envia para o servico de exportacao
+ServicoExportacao "1" - -> "1" ExportadorFactory : precisa de um ExportadorFactory para ir buscar o exportador correto
+
+class ChaoDeFabrica {
+    - List<X> listaX
+    - listas de todos os elementos do dominio pertencentes ao\nchao de fabrica...
+    - boolean nothingWasLoaded
+    + ChaoDeFabrica(boolean nothingWasLoaded, List<X> lista, ...)
+    - boolean nothingWasLoaded()
+}
+
+class ChaoDeFabricaBuilder {
+    + create(RepositoryFactory repoFact)
+    + ChaoDeFabricaBuilder loadX()
+    + ChaoDeFabricaBuilder loadX(Date dataAFiltrar)
+    + ChaoDeFabrica build()
+    - <E> boolean verifyListIsNotEmpty(List<E> list)
+}
+
+ChaoDeFabricaBuilder ..> ChaoDeFabrica
+
+ChaoDeFabricaBuilder "1" - -> "1" RepositoryFactory : utilizada para ir ao repositório\nbuscar os dados 
+
+class RepositoryFactory <<interface>>{
+    + RepoX x()
+}
+
+RepositoryFactory ..> RepoX
+
+class RepoX <<interface>>{
+    + List<X> findAllList()
+    + List<X> findAllwithDateAfter(Date dataFiltrar)
+}
+note right
+Vai haver vários Repositórios para cada elemento
+de dominio que o chão de fábrica possui
+A função findAllWithDateAfter só é encontrada em
+repositórios cujos elementos de dominio possuem
+uma data que possa ser filtrada
+end note
+
+class FormatoExportacao <<enum>>
+
+class ExportadorFactory {
+    - Exportador getEstrategiaExportacao(FormatoExportacao formato)
+}
+
+ExportadorFactory ..> FormatoExportacao
+
+ExportadorFactory "1" - -> "1" ExportadorXMLJABX : uma das implementações
+
+class Exportador <<interface>> {
+    + boolean export(File file, ChaoDeFabrica chaoDeFabrica)
+    + String fileExtension()
+}
+
+class ExportadorXMLJABX implements Exportador {
+    + boolean export(File file, ChaoDeFabrica chaoDeFabrica)
+    + String fileExtension()
+}
+
+ExportadorXMLJABX ..> ChaoDeFabrica
+
+class PathAdapter {
+    + {static} File makeFileFromPathString(String path)
+}
+
+@enduml
+
+@startuml CD
+hide footbox
+hide circle
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    + boolean doShow()
+    + String headline()
+}
+
+class ExportacaoFicheiroChaoDeFabricaUI extends AbstractUI {
+    - ExportacaoFicheiroChaoDeFabricaController CONTROLLER
+    + boolean doShow()
+    + String headline()
+}
+
+ExportacaoFicheiroChaoDeFabricaUI ..> ExportacaoFicheiroChaoDeFabricaController
+
+class ExportacaoFicheiroChaoDeFabricaController {
+    + ExportacaoFicheiroChaoDeFabricaController create()
+    + boolean export(String fileName)
+}
+
+ExportacaoFicheiroChaoDeFabricaController "1" - -> "1" ServicoExportacao : utiliza um
+ExportacaoFicheiroChaoDeFabricaController "1" - -> "1" FormatoExportacao : utiliza para saber\nque formato está a exportar
+
+class ServicoExportacao {
+    - boolean exportar(String pathStr, boolean exportarTempoProd,\n                               boolean exportarDesvios, Date dataAFiltrar,\n                               FormatoExportacao formato)
+}
+
+ServicoExportacao ..> PersistenceContext
+ServicoExportacao ..> PathAdapter
+
+ServicoExportacao "1" - -> "1" Exportador : usa para exportar
+ServicoExportacao "1" - -> "1" RepositoryFactory : o builder do chao de fabrica precisa
+ServicoExportacao "1" - -> "1" ChaoDeFabricaBuilder : constroi chaodefabrica com 
+ServicoExportacao "1" - -> "1" ChaoDeFabrica : envia para o servico de exportacao
+ServicoExportacao "1" - -> "1" ExportadorFactory : precisa de um ExportadorFactory para ir buscar o exportador correto
+
+class ChaoDeFabrica {
+    - List<X> listaX
+    - listas de todos os elementos do dominio pertencentes ao\nchao de fabrica...
+    - boolean nothingWasLoaded
+    + ChaoDeFabrica(boolean nothingWasLoaded, List<X> lista, ...)
+    - boolean nothingWasLoaded()
+}
+
+class ChaoDeFabricaBuilder {
+    + create(RepositoryFactory repoFact)
+    + ChaoDeFabricaBuilder loadX()
+    + ChaoDeFabricaBuilder loadX(Date dataAFiltrar)
+    + ChaoDeFabrica build()
+    - <E> boolean verifyListIsNotEmpty(List<E> list)
+}
+
+ChaoDeFabricaBuilder ..> ChaoDeFabrica
+
+ChaoDeFabricaBuilder "1" - -> "1" RepositoryFactory : utilizada para ir ao repositório\nbuscar os dados 
+
+class RepositoryFactory <<interface>>{
+    + RepoX x()
+}
+
+RepositoryFactory ..> RepoX
+
+class RepoX <<interface>>{
+    + List<X> findAllList()
+    + List<X> findAllwithDateAfter(Date dataFiltrar)
+}
+note right
+Vai haver vários Repositórios para cada elemento
+de dominio que o chão de fábrica possui
+A função findAllWithDateAfter só é encontrada em
+repositórios cujos elementos de dominio possuem
+uma data que possa ser filtrada
+end note
+
+class FormatoExportacao <<enum>>
+
+class ExportadorFactory {
+    - Exportador getEstrategiaExportacao(FormatoExportacao formato)
+}
+
+ExportadorFactory ..> FormatoExportacao
+
+ExportadorFactory "1" - -> "1" ExportadorXMLJABX : uma das implementações
+
+class Exportador <<interface>> {
+    + boolean export(File file, ChaoDeFabrica chaoDeFabrica)
+    + String fileExtension()
+}
+
+class ExportadorXMLJABX implements Exportador {
+    + boolean export(File file, ChaoDeFabrica chaoDeFabrica)
+    + String fileExtension()
+}
+
+ExportadorXMLJABX ..> ChaoDeFabrica
+
+class PathAdapter {
+    + {static} File makeFileFromPathString(String path)
+}
+
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

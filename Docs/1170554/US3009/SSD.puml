@@ -1,0 +1,20 @@
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: Inicia o processo de alterar o estado\nde processamento de mensagens 
+GEST <-- SYS : Mostra uma lista de linhas de produção\ne pede ao utilizador para escolher uma
+GEST -> SYS : Escolhe uma linha de produção
+GEST <-- SYS : Pergunta se pretende alterar o estado
+GEST -> SYS : Confirma
+opt Caso o estado seja mudado para suspenso
+GEST <-- SYS : Pergunta ao utilizador se pretende solicitar\num reprocessamento para um dado\nintervalo de tempo
+GEST -> SYS : Seleciona uma opcao
+end opt
+GEST <-- SYS : Confirma ao utilizador o\nsucesso da operação
+deactivate SYS
+deactivate GEST
+@enduml

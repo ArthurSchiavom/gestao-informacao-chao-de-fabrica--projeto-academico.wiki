@@ -1,0 +1,17 @@
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+actor GEST as "Gestor de Produção"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: Começa o processo de exportação dos \ndados do chão de fábrica para um ficheiro de XML
+GEST <-- SYS : Pergunta ao utilizador qual o nome do ficheiro para exportar
+GEST -> SYS : Introduz os dados solicitados
+GEST <-- SYS : Pergunta ao utilizador se pretende \nexportar desvios/tempos de produção
+GEST -> SYS : Escolhe uma opção
+GEST <-- SYS : Pergunta ao gestor qual a data para filtrar resultados
+GEST -> SYS : Introduz os dados solicitados
+GEST <-- SYS : Exporta os dados e avisa o Gestor do sucesso da operação
+deactivate GEST
+deactivate SYS 
+@enduml

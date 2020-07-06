@@ -1,0 +1,84 @@
+@startuml DUC
+!includesub Stylesheet.puml!NOAUTONUMBER
+usecase US1004 as "US1004 - Bootstrap de matérias primas"
+usecase US1005 as "US1005 - Bootstrap de categorias de matérias primas"
+usecase US1006 as "US1006 - Bootstrap de produtos"
+usecase US1007 as "US1007 - Bootstrap de máquinas"
+usecase US1008 as "US1008 - Bootstrap de linhas de produção"
+usecase US1009 as "US1009 - Bootstrap de depósitos"
+usecase US1010 as "US1010 - Elaborar um documento XSD para validar a exportação do UC 2007"
+usecase US1011 as "US1011 - Simular o funcionamento da máquina"
+usecase US1012 as "US1012 - Pedidos de Monitorização de estado no simulador de máquina"
+
+usecase US2001 as "US2001 - Registar matéria prima no catálogo"
+usecase US2002 as "US2002 - Registar categoria de matéria prima"
+usecase US2003 as "US2003 - Consultar produtos sem ficha de produção"
+usecase US2005 as "US2005 - Importar catálogo de produtos"
+usecase US2004 as "US2004 - Especificar ficha de produção"
+usecase US2006 as "US2006 - Registar produto no catálogo"
+usecase US2007 as "US2007 - Exportar para ficheiro XML informação do chão de Fábrica"
+usecase US2009 as "US2009 - Importar Ordens Produção de Ficheiro CSV"
+usecase US2010 as "US2010 - Introduzir manualmente uma ordem de produção"
+usecase US2011 as "US2011 - Consultar Ordens de Produção e os detalhes de uma ordem de produção individual"
+usecase US2012 as "US2012 - Consultar Ordens de Produção de uma encomenda"
+
+usecase US3001 as "US3001 - Registar máquina"
+usecase US3002 as "US3002 - Especificar linha de produção"
+usecase US3003 as "US3003 - Especificar novo depósito"
+usecase US3004 as "US3004 - Associar ficheiro de configuração a uma máquina"
+usecase US3005 as "US3005 - Consultar Notificações de Erros por Tratar"
+usecase US3006 as "US3006 - Arquivar Notificações de Erros de Processamento"
+usecase US3007 as "US3007 - Consultar notificações de erros de processamento arquivados"
+
+usecase US4001 as "US4001 - Importar(de forma concorrente) mensagens em ficheiros de texto para processamento"
+usecase US4002 as "US4002 - Recolha de mensagens gerados por máquinas numa determinada linha de produção"
+
+usecase US5001 as "US5001 - Efetuar o processamento das mensagens disponiveis"
+
+usecase US6001 as "US6001 - Monitorizar o estado das máquinas por linha de Produção"
+
+actor "Gestor de Produção" as GDPROD
+actor "Gestor de Projeto" as GDPROJ
+actor "Gestor de Chão de Fábrica" as GDC
+actor "Serviço de Comunicação" as SCM
+actor "Serviço de Processamento de Mensagens" as SPM
+actor "Sistema de Monitorização das Máquinas" as SMM
+
+left to right direction
+GDPROJ --> (US1004)
+GDPROJ --> (US1005)
+GDPROJ --> (US1006)
+GDPROJ --> (US1007)
+GDPROJ --> (US1008)
+GDPROJ --> (US1009)
+GDPROJ --> (US1010)
+GDPROJ --> (US1011)
+GDPROJ --> (US1012)
+
+GDPROD --> (US2001)
+GDPROD --> (US2002)
+GDPROD --> (US2003)
+GDPROD --> (US2004)
+GDPROD --> (US2005)
+GDPROD --> (US2006)
+GDPROD --> (US2007)
+GDPROD --> (US2009)
+GDPROD --> (US2010)
+GDPROD --> (US2011)
+GDPROD --> (US2012)
+
+GDC --> (US3001)
+GDC --> (US3002)
+GDC --> (US3003)
+GDC --> (US3004)
+GDC --> (US3005)
+GDC --> (US3006)
+GDC --> (US3007)
+
+SCM --> (US4001)
+SCM --> (US4002)
+
+SPM --> (US5001)
+
+SMM --> (US6001)
+@enduml

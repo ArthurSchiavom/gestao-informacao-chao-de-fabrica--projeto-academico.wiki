@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="174px" preserveAspectRatio="none" style="width:508px;height:174px;background:#FFFFFE;" version="1.1" viewBox="0 0 508 174" width="508px" zoomAndPan="magnify"><defs/><g><rect fill="#7ACFF5" height="52.7031" style="stroke: #000000; stroke-width: 1.0;" width="10" x="119" y="91.8094"/><rect fill="#7ACFF5" height="30.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="458" y="114.1609"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="124" x2="124" y1="81.8094" y2="162.5125"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="463" x2="463" y1="81.8094" y2="162.5125"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="226" x="8" y="78.7332">Sistema Monitorização de Máquinas</text><ellipse cx="124" cy="12.1" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.1;"/><path d="M124,20.1 L124,47.1 M111,28.1 L137,28.1 M124,47.1 L111,62.1 M124,47.1 L137,62.1 " fill="none" style="stroke: #000000; stroke-width: 1.1;"/><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="68" x="429" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="54" x="436" y="70.7332">:Sistema</text><rect fill="#7ACFF5" height="52.7031" style="stroke: #000000; stroke-width: 1.0;" width="10" x="119" y="91.8094"/><rect fill="#7ACFF5" height="30.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="458" y="114.1609"/><polygon fill="#000000" points="446,110.1609,456,114.1609,446,118.1609,450,114.1609" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="129" x2="452" y1="114.1609" y2="114.1609"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="138.5" y="109.3045">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="299" x="149.5" y="109.3045">Envia um pedido para saber o estado das máquinas</text><polygon fill="#000000" points="135,140.5125,125,144.5125,135,148.5125,131,144.5125" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="129" x2="462" y1="144.5125" y2="144.5125"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="182.5" y="139.6561">2</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="211" x="193.5" y="139.6561">Fica a saber o estado das máquinas</text><!--MD5=[dd573f32034d28773c9cf470dbfd2d3b]
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+
+actor SMM as "Sistema Monitorização de Máquinas"
+participant SYS as ":Sistema"
+
+activate SMM
+SMM -> SYS ++: Envia um pedido para saber o estado das máquinas
+SMM <- - SYS : Fica a saber o estado das máquinas
+deactivate SYS 
+deactivate SMM
+@enduml
+
+@startuml SSD
+autonumber
+hide footbox
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+hide footbox
+
+actor SMM as "Sistema Monitorização de Máquinas"
+participant SYS as ":Sistema"
+
+activate SMM
+SMM -> SYS ++: Envia um pedido para saber o estado das máquinas
+SMM <- - SYS : Fica a saber o estado das máquinas
+deactivate SYS 
+deactivate SMM
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

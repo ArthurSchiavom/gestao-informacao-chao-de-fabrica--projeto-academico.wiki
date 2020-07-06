@@ -1,0 +1,84 @@
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    # boolean doShow()
+    # String headline()
+}
+
+class ArquivarNotificacoesErroUI extends AbstractUI{
+    # boolean doShow()
+    # String headline()
+}
+
+ArquivarNotificacoesErroUI ..> UIUtils
+ArquivarNotificacoesErroUI ..> ArquivarNotificacoesErroController
+ArquivarNotificacoesErroUI ..> NotificacaoErroDTO
+
+class UIUtils {
+    + {static} int displayTableAndSelectIndex(List list, String header)
+    + {static} void displayNumberedTable(List list, String header)
+}
+
+class ArquivarNotificacoesErroController {
+    + ArquivarNotificacoesErroController()
+    + List<NotificacaoErroDTO> notificacoesErroNaoArquivadas()
+    + void arquivarNotificacao(Long idNotificacao)
+}
+
+ArquivarNotificacoesErroController "*" --> "1" ServicoArquivacaoNotificacoesErro : utiliza para arquivar
+ArquivarNotificacoesErroController "1" --> "*" NotificacaoErro : não arquivadas
+
+ArquivarNotificacoesErroController ..> NotificacaoErroDTO
+ArquivarNotificacoesErroController ..> NotificacaoErroRepository
+ArquivarNotificacoesErroController ..> DTOUtils
+
+class NotificacaoErro {
+    + Long ID
+    + boolean arquivar()
+}
+
+NotificacaoErro "*" --> "1" EstadoErroNotificacao : está num
+
+NotificacaoErro ..> NotificacaoErroDTO
+NotificacaoErro ..> HasDTO
+
+class NotificacaoErroDTO {
+    + Long IDENTIFIER
+    + String IDLINHAPROD
+    + Long IDMENSAGEM
+    + NotificacaoErroDTO(Long identifier, String idLinhaProd,\nLong idMensagem, TipoErroNotificacao tipoErroNotificacao)
+    + String toString()
+}
+
+interface NotificacaoErroRepository <<interface>>{
+    + NotificacaoErro save(NotificacaoErro notifErro)
+    + Optional<NotificacaoErro> ofIdentity(idNotifErro)
+    + List<NotificacaoErro> findAllNaoArquivados()
+}
+
+NotificacaoErroRepository ..> EstadoErroNotificacao
+NotificacaoErroRepository ..> NotificacaoErro
+
+enum EstadoErroNotificacao <<enum>> {
+    + ATIVO
+    + ARQUIVADO
+}
+
+class ServicoArquivacaoNotificacoesErro {
+    + ServicoArquivacaoNotificacoesErro(NotificacaoErroRepository repo)
+    + NotificacaoErro arquivar(Long idNotifErro)
+}
+
+ServicoArquivacaoNotificacoesErro "*" --> "1" NotificacaoErroRepository : utiliza um
+
+class DTOUtils {
+    + {static} List<DTO_TYPE> toDTOList(List<? extends HasDTO<DTO_TYPE>> objects)
+}
+
+interface HasDTO <<interface>>{
+    + E toDTO()
+}
+
+@enduml

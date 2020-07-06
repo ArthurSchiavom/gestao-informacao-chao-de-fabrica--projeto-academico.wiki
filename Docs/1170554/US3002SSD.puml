@@ -1,0 +1,16 @@
+@startuml US3002SSD
+!include ../Assets/Stylesheet.puml
+actor GEST as "Gestor de Chão de Fábrica"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS : Inicia o processo de especificação de\numa nova linha de produção
+activate SYS
+GEST <-- SYS : Solicita os dados necessários(e.g. identificador)
+deactivate SYS
+GEST -> SYS : introduz os dados necessários
+activate SYS
+GEST <-- SYS : Regista a nova linha de produção\ne informa o Gestor do sucesso da operação
+deactivate SYS
+deactivate GEST
+@enduml

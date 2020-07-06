@@ -1,0 +1,398 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1380px" preserveAspectRatio="none" style="width:1310px;height:1380px;background:#FFFFFE;" version="1.1" viewBox="0 0 1310 1380" width="1310px" zoomAndPan="magnify"><defs/><g><!--MD5=[233c1c8d9cad49332ecda0c6ce3d39aa]
+class EstadoMaquina--><rect fill="#7ACFF5" height="82.6016" id="EstadoMaquina" style="stroke: #000000; stroke-width: 1.5;" width="93" x="55" y="1259.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="87" x="58" y="1276.957">EstadoMaquina</text><line style="stroke: #000000; stroke-width: 1.5;" x1="56" x2="147" y1="1284.5938" y2="1284.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="32" x="61" y="1300.0127">ATIVO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="68" x="61" y="1313.8486">INDISPONIVEL</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="55" x="61" y="1327.6846">SUSPENSO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="56" x2="147" y1="1334.1016" y2="1334.1016"/><!--MD5=[323200f1e0df0038d03ea3a0a5e25568]
+class IdMaquina--><rect fill="#7ACFF5" height="137.9453" id="IdMaquina" style="stroke: #000000; stroke-width: 1.5;" width="129" x="183" y="1232"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="58" x="218.5" y="1249.457">IdMaquina</text><line style="stroke: #000000; stroke-width: 1.5;" x1="184" x2="311" y1="1257.0938" y2="1257.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="77" x="189" y="1272.5127">-byteVal : byte[]</text><line style="stroke: #000000; stroke-width: 1.5;" x1="184" x2="311" y1="1278.9297" y2="1278.9297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="62" x="189" y="1294.3486">+IdMaquina()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="62" x="189" y="1308.1846">+IdMaquina()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="46" x="189" y="1322.0205">+equals()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="63" x="189" y="1335.8564">+hashCode()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="117" x="189" y="1349.6924">+leastSignificativeByte()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="117" x="189" y="1363.5283">+mostSignificativeByte()</text><!--MD5=[101a54388f71c18e99fd399899fce14e]
+class Maquina--><rect fill="#7ACFF5" height="124.1094" id="Maquina" style="stroke: #000000; stroke-width: 1.5;" width="100" x="124.5" y="1030"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="48" x="150.5" y="1047.457">Maquina</text><line style="stroke: #000000; stroke-width: 1.5;" x1="125.5" x2="223.5" y1="1055.0938" y2="1055.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="86" x="130.5" y="1070.5127">-Date lastUpdated</text><line style="stroke: #000000; stroke-width: 1.5;" x1="125.5" x2="223.5" y1="1076.9297" y2="1076.9297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="54" x="130.5" y="1092.3486">+Maquina()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="88" x="130.5" y="1106.1846">+atualizarEstado()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="46" x="130.5" y="1120.0205">+equals()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="63" x="130.5" y="1133.8564">+hashCode()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="48" x="130.5" y="1147.6924">+identity()</text><!--MD5=[523a2e548c6723c1fd4ccc763b37830a]
+class ChaoDeFabrica--><rect fill="#7ACFF5" height="139.2031" id="ChaoDeFabrica" style="stroke: #000000; stroke-width: 1.5;" width="184" x="36.5" y="556"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="65" x="96" y="573.457">«singleton»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="85.5" y="588.5508">ChaoDeFabrica</text><line style="stroke: #000000; stroke-width: 1.5;" x1="37.5" x2="219.5" y1="596.1875" y2="596.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="45" x="42.5" y="611.6064">-instance</text><line style="stroke: #000000; stroke-width: 1.5;" x1="37.5" x2="219.5" y1="618.0234" y2="618.0234"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="130" x="42.5" y="633.4424">+adicionarLinhaProducao()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="70" x="42.5" y="647.2783">+getInstance()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="144" x="42.5" y="661.1143">+procurarPorLinhaProducao()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="172" x="42.5" y="674.9502">+verificarQueListaProducaoExiste()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="86" x="42.5" y="688.7861">-ChaoDeFabrica()</text><!--MD5=[3263439dcbd8325e60ff00bbf29b784d]
+class LinhaProducao--><rect fill="#7ACFF5" height="179.4531" id="LinhaProducao" style="stroke: #000000; stroke-width: 1.5;" width="141" x="6" y="773"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="33.5" y="790.457">LinhaProducao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="146" y1="798.0938" y2="798.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="129" x="12" y="813.5127">-String CODIGO_INVALIDO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="98" x="12" y="827.3486">-int idLinhaProducao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="146" y1="833.7656" y2="833.7656"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="86" x="12" y="849.1846">+LinhaProducao()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="98" x="12" y="863.0205">+adicionarMaquina()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="95" x="12" y="876.8564">+atualizarMaquina()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="46" x="12" y="890.6924">+equals()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="63" x="12" y="904.5283">+hashCode()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="48" x="12" y="918.3643">+identity()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="83" x="12" y="932.2002">+maquinaExiste()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="112" x="12" y="946.0361">+procurarPorMaquina()</text><!--MD5=[b31e666a19212d3247e3c7adabb9d929]
+class BroadcastHelloService--><rect fill="#7ACFF5" height="96.4375" id="BroadcastHelloService" style="stroke: #000000; stroke-width: 1.5;" width="136" x="123.5" y="138"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="130" x="126.5" y="155.457">BroadcastHelloService</text><line style="stroke: #000000; stroke-width: 1.5;" x1="124.5" x2="258.5" y1="163.0938" y2="163.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="45" x="129.5" y="178.5127">-int PORT</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="49" x="129.5" y="192.3486">-int SLEEP</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="61" x="129.5" y="206.1846">-int TIMEOUT</text><line style="stroke: #000000; stroke-width: 1.5;" x1="124.5" x2="258.5" y1="212.6016" y2="212.6016"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="30" x="129.5" y="228.0205">+run()</text><!--MD5=[4cdcee1f94708374c82e67b0aa4b97e9]
+class ReceiveAcknowledgmentService--><rect fill="#7ACFF5" height="68.7656" id="ReceiveAcknowledgmentService" style="stroke: #000000; stroke-width: 1.5;" width="193" x="32" y="374.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="187" x="35" y="391.957">ReceiveAcknowledgmentService</text><line style="stroke: #000000; stroke-width: 1.5;" x1="33" x2="224" y1="399.5938" y2="399.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="33" x2="224" y1="407.5938" y2="407.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="174" x="38" y="423.0127">+ReceiveAcknowledgmentService()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="30" x="38" y="436.8486">+run()</text><!--MD5=[2855f3ce3f49c050f94b5ed09cc23861]
+class HelloBroadcast--><rect fill="#7ACFF5" height="54.9297" id="HelloBroadcast" style="stroke: #000000; stroke-width: 1.5;" width="99" x="372" y="381.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="87" x="378" y="398.957">HelloBroadcast</text><line style="stroke: #000000; stroke-width: 1.5;" x1="373" x2="470" y1="406.5938" y2="406.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="373" x2="470" y1="414.5938" y2="414.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="87" x="378" y="430.0127">+HelloBroadcast()</text><!--MD5=[53ae8b34bebe44116eb8626f99f3fe78]
+class Runnable--><rect fill="#7ACFF5" height="41.0938" id="Runnable" style="stroke: #000000; stroke-width: 1.5;" width="59" x="81" y="8"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="53" x="84" y="25.457">Runnable</text><line style="stroke: #000000; stroke-width: 1.5;" x1="82" x2="139" y1="33.0938" y2="33.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="82" x2="139" y1="41.0938" y2="41.0938"/><!--MD5=[58947c5322259a953eb01272e3680c12]
+class BroadcastAcknowledge--><rect fill="#7ACFF5" height="68.7656" id="BroadcastAcknowledge" style="stroke: #000000; stroke-width: 1.5;" width="143" x="417" y="591"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="136" x="420.5" y="608.457">BroadcastAcknowledge</text><line style="stroke: #000000; stroke-width: 1.5;" x1="418" x2="559" y1="616.0938" y2="616.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="418" x2="559" y1="624.0938" y2="624.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="131" x="423" y="639.5127">+BroadcastAcknowledge()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="101" x="423" y="653.3486">+getLinhaProducao()</text><!--MD5=[45a2f405cd90f12c16d45518c20ad8ca]
+class Codigos--><rect fill="#7ACFF5" height="137.9453" id="Codigos" style="stroke: #000000; stroke-width: 1.5;" width="52" x="1247.5" y="340"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="46" x="1250.5" y="357.457">Codigos</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1248.5" x2="1298.5" y1="365.0938" y2="365.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="22" x="1253.5" y="380.5127">ACK</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="38" x="1253.5" y="394.3486">CONFIG</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="33" x="1253.5" y="408.1846">HELLO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="23" x="1253.5" y="422.0205">MSG</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="29" x="1253.5" y="435.8564">NACK</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="32" x="1253.5" y="449.6924">RESET</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="32" x="1253.5" y="463.5283">codigo</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1248.5" x2="1298.5" y1="469.9453" y2="469.9453"/><!--MD5=[f50a96da3894f8895f861203a15fba20]
+class DataLength--><rect fill="#7ACFF5" height="124.1094" id="DataLength" style="stroke: #000000; stroke-width: 1.5;" width="129" x="657" y="563.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="65" x="689" y="580.957">DataLength</text><line style="stroke: #000000; stroke-width: 1.5;" x1="658" x2="785" y1="588.5938" y2="588.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="73" x="663" y="604.0127">+byte[] byteVal</text><line style="stroke: #000000; stroke-width: 1.5;" x1="658" x2="785" y1="610.4297" y2="610.4297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="69" x="663" y="625.8486">+DataLength()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="69" x="663" y="639.6846">+DataLength()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="40" x="663" y="653.5205">+value()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="117" x="663" y="667.3564">#leastSignificativeByte()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="117" x="663" y="681.1924">#mostSignificativeByte()</text><!--MD5=[ca01e55ee170527b89c9e871d1ac899f]
+class MensagemUDP--><rect fill="#7ACFF5" height="151.7813" id="MensagemUDP" style="stroke: #000000; stroke-width: 1.5;" width="603" x="597" y="110"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="87" x="855" y="127.457">MensagemUDP</text><line style="stroke: #000000; stroke-width: 1.5;" x1="598" x2="1199" y1="135.0938" y2="135.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="598" x2="1199" y1="143.0938" y2="143.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="591" x="603" y="158.5127">+MensagemUDP(Version version, Codigos codigo, IdMaquina idMaquina, MessageData data, InetAddress address, int port)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="199" x="603" y="172.3486">~MensagemUDP(DatagramPacket packet)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="62" x="603" y="186.1846">+getCodigo()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="77" x="603" y="200.0205">+getIdMaquina()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="95" x="603" y="213.8564">+getMessageData()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="80" x="603" y="227.6924">+getUdpPacket()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="67" x="603" y="241.5283">+getVersion()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="86" x="603" y="255.3643">~MensagemUDP()</text><!--MD5=[1db584ee1b8127ea75535273dec2b4f2]
+class Version--><rect fill="#7ACFF5" height="96.4375" id="Version" style="stroke: #000000; stroke-width: 1.5;" width="119" x="885" y="361"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="44" x="922.5" y="378.457">Version</text><line style="stroke: #000000; stroke-width: 1.5;" x1="886" x2="1003" y1="386.0938" y2="386.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="52" x="891" y="401.5127">-int versao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="886" x2="1003" y1="407.9297" y2="407.9297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="52" x="891" y="423.3486">+Version()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="107" x="891" y="437.1846">+incrementarVersao()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="40" x="891" y="451.0205">+value()</text><!--MD5=[a72866a610a214f165f44125add759da]
+class MessageData--><rect fill="#7ACFF5" height="82.6016" id="MessageData" style="stroke: #000000; stroke-width: 1.5;" width="92" x="757.5" y="367.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="78" x="764.5" y="384.957">MessageData</text><line style="stroke: #000000; stroke-width: 1.5;" x1="758.5" x2="848.5" y1="392.5938" y2="392.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="758.5" x2="848.5" y1="400.5938" y2="400.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="80" x="763.5" y="416.0127">+MessageData()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="80" x="763.5" y="429.8486">+MessageData()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="43" x="763.5" y="443.6846">+length()</text><!--MD5=[cc26d5569ec6ded8a07779a18d6eaa34]
+class RawData--><rect fill="#7ACFF5" height="124.1094" id="RawData" style="stroke: #000000; stroke-width: 1.5;" width="99" x="835" y="563.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="51" x="859" y="580.957">RawData</text><line style="stroke: #000000; stroke-width: 1.5;" x1="836" x2="933" y1="588.5938" y2="588.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="78" x="841" y="604.0127">+content : byte[]</text><line style="stroke: #000000; stroke-width: 1.5;" x1="836" x2="933" y1="610.4297" y2="610.4297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="59" x="841" y="625.8486">+RawData()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="59" x="841" y="639.6846">+RawData()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="84" x="841" y="653.5205">+byteArraySize()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="87" x="841" y="667.3564">+getTextContent()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="73" x="841" y="681.1924">+toByteArray()</text><!--MD5=[90890a7219e75c8b6ed72d8ff18328be]
+class DatagramPacket--><rect fill="#7ACFF5" height="41.0938" id="DatagramPacket" style="stroke: #000000; stroke-width: 1.5;" width="102" x="1039.5" y="388.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="96" x="1042.5" y="405.957">DatagramPacket</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1040.5" x2="1140.5" y1="413.5938" y2="413.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1040.5" x2="1140.5" y1="421.5938" y2="421.5938"/><!--MD5=[a45f865116c3fd563e76ff93d1ad6572]
+link Maquina to IdMaquina--><path d="M196.106,1154.267 C204.147,1177.067 213.351,1203.168 221.729,1226.922 " fill="none" id="Maquina-&gt;IdMaquina" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="223.392,1231.64,224.1714,1221.822,221.7292,1226.9246,216.6267,1224.4824,223.392,1231.64" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="10" x="212.5" y="1198.4951">id</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="191.0863" y="1175.4608">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="213.5449" y="1221.1783">1</text><!--MD5=[505994d82d75eeb3817011c0a28cf00b]
+link Maquina to EstadoMaquina--><path d="M152.894,1154.267 C141.567,1186.385 127.93,1225.054 117.551,1254.486 " fill="none" id="Maquina-&gt;EstadoMaquina" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="115.783,1259.498,122.5483,1252.3404,117.4458,1254.7826,115.0036,1249.68,115.783,1259.498" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="143.5" y="1198.4951">estado</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="145.2574" y="1175.4608">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="110.6363" y="1248.5494">1</text><!--MD5=[c7c0bfde7a82cea40832cb6b22c1f034]
+link ChaoDeFabrica to LinhaProducao--><path d="M113.32,695.103 C108.31,717.743 102.6481,743.331 97.2934,767.53 " fill="none" id="ChaoDeFabrica-&gt;LinhaProducao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="96.1558,772.671,102.0054,764.7475,97.2358,767.789,94.1942,763.0195,96.1558,772.671" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="34" x="107.5" y="739.4951">utiliza</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="104.3936" y="716.6086">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="92.5765" y="762.0604">*</text><!--MD5=[943d29162ba13a54ca99f191f321a666]
+link LinhaProducao to Maquina--><path d="M63.405,952.038 C64.0442,968.497 66.8982,985.166 73.5,1000 C83.403,1022.252 101.7341,1041.351 120.089,1056.224 " fill="none" id="LinhaProducao-&gt;Maquina" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="124.251,1059.525,119.6857,1050.7981,120.3337,1056.4178,114.7141,1057.0658,124.251,1059.525" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="172" x="74.5" y="996.4951">organizados sequencialmente</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="54.9789" y="973.9109">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="111.5035" y="1051.0931">*</text><!--MD5=[2c17f0515961ecb3d2e0cdd7d20d29ef]
+link BroadcastHelloService to ReceiveAcknowledgmentService--><path d="M153.963,234.19 C142.497,251.38 131.373,271.62 125.5,292 C118.291,317.02 119.124,346.33 121.718,369.24 " fill="none" id="BroadcastHelloService-&gt;ReceiveAcknowledgmentService" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="122.334,374.319,125.1982,364.8958,121.7198,369.3569,117.2587,365.8785,122.334,374.319" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="142" x="126.5" y="306.4951">instancia para processar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="140.9357" y="255.9317">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="115.682" y="363.7351">*</text><!--MD5=[5a9209f50f97e14fe3be4be421f52ea5]
+link BroadcastHelloService to HelloBroadcast--><path d="M234.834,234.08 C256.748,257.39 284.036,285.68 309.5,310 C334.124,333.52 363.079,358.8 385.38,377.789 " fill="none" id="BroadcastHelloService-&gt;HelloBroadcast" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="389.464,381.26,385.1972,372.3834,385.6543,378.0217,380.016,378.4788,389.464,381.26" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="255" x="310.5" y="306.4951">utiliza para enviar para todos os pcs na rede</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="233.6846" y="255.8056">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="374.2463" y="370.539">1</text><!--MD5=[a3d59de7261282ce366f54b32b94f415]
+link ReceiveAcknowledgmentService to ChaoDeFabrica--><path d="M128.5,443.516 C128.5,472.041 128.5,514.055 128.5,550.423 " fill="none" id="ReceiveAcknowledgmentService-&gt;ChaoDeFabrica" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="128.5,555.746,132.5,546.746,128.5,550.746,124.5,546.746,128.5,555.746" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[42ca85a6b5f4d7c66463b45b284b7c1f]
+link ReceiveAcknowledgmentService to LinhaProducao--><path d="M92.8976,443.646 C66.6807,471.034 33.1501,512.209 18.5,556 C-4.7031,625.356 12.8931,706.859 34.6057,768.23 " fill="none" id="ReceiveAcknowledgmentService-&gt;LinhaProducao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="36.3105,772.985,37.0389,763.1631,34.6233,768.2783,29.5081,765.8626,36.3105,772.985" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[dc1ced37429e5352f16b7954848b5100]
+link ReceiveAcknowledgmentService to Maquina--><path d="M163.119,443.562 C188.921,471.058 222.226,512.416 237.5,556 C302.797,742.321 319.408,814.615 251.5,1000 C246.256,1014.316 237.653,1027.929 228.059,1040.058 " fill="none" id="ReceiveAcknowledgmentService-&gt;Maquina" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="224.771,1044.113,233.5474,1039.6438,227.9211,1040.2301,227.3348,1034.6037,224.771,1044.113" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[e8ffb9b495531b4a69459090d717a00a]
+reverse link Runnable to BroadcastHelloService--><path d="M130.148,67.22 C141.209,88.45 155.123,115.16 166.903,137.78 " fill="none" id="Runnable&lt;-BroadcastHelloService" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="123.79,70.17,120.759,49.19,136.207,63.7,123.79,70.17" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[3fc682b727dc7faa85470b275d320563]
+reverse link Runnable to ReceiveAcknowledgmentService--><path d="M107.556,69.01 C106.715,82.05 105.9145,96.64 105.5,110 C103.405,177.52 100.2276,194.65 105.5,262 C108.534,300.76 116.032,344.77 121.648,374.251 " fill="none" id="Runnable&lt;-ReceiveAcknowledgmentService" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="100.5765,68.47,108.949,49,114.543,69.44,100.5765,68.47" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[184b2cbd2b386d3218ff2fcd6a968697]
+link ReceiveAcknowledgmentService to BroadcastAcknowledge--><path d="M188.124,443.551 C221.104,462.265 262.736,486.142 299.5,508 C343.754,534.311 393.28,564.881 430.53,588.103 " fill="none" id="ReceiveAcknowledgmentService-&gt;BroadcastAcknowledge" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="435.01,590.898,429.4896,582.7417,430.7673,588.2524,425.2566,589.53,435.01,590.898" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="88" x="326.5" y="522.4951">lê do simulador</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="191.1211" y="464.6777">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="416.7901" y="580.0635">1</text><!--MD5=[3d77919172e2fa95a61b7c6fd46a998e]
+link MensagemUDP to Version--><path d="M914.138,262.13 C920.537,292.88 927.787,327.71 933.597,355.62 " fill="none" id="MensagemUDP-&gt;Version" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="934.665,360.75,936.7554,351.1255,933.6504,355.854,928.9219,352.749,934.665,360.75" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[7d718d27428e629c6463560b5bd2c1ab]
+link MensagemUDP to Codigos--><path d="M1180.18,262.18 C1194.53,271.04 1208.11,280.94 1220.5,292 C1233.52,303.62 1243.55,319.09 1251.2,334.93 " fill="none" id="MensagemUDP-&gt;Codigos" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1253.49,339.86,1253.3326,330.0124,1251.3865,335.324,1246.075,333.3779,1253.49,339.86" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[6abd6caa483ce7197428f7728d9354b8]
+link MensagemUDP to MessageData--><path d="M866.205,262.13 C851.916,295.37 835.576,333.38 823.159,362.27 " fill="none" id="MensagemUDP-&gt;MessageData" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="821.044,367.19,828.2696,360.4974,823.0162,362.5954,820.9182,357.3419,821.044,367.19" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[0731e957e66f6ed6a2af0522277de5c7]
+link MensagemUDP to DataLength--><path d="M797.531,262.25 C774.539,284.61 752.948,310.98 739.5,340 C707.437,409.198 707.452,498.175 712.545,558.046 " fill="none" id="MensagemUDP-&gt;DataLength" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="713.019,563.386,716.2063,554.0671,712.5762,558.4056,708.2377,554.7756,713.019,563.386" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[26d36682d32f357801e60a792fe0daf4]
+link MensagemUDP to RawData--><path d="M1082.97,262.2 C1113.21,282.87 1140.5,308.51 1158.5,340 C1188.95,393.243 1190.03,425.391 1158.5,478 C1111,557.254 1004.401,596.037 939.05,613.026 " fill="none" id="MensagemUDP-&gt;RawData" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="934.028,614.31,943.7383,615.956,938.8722,613.0715,941.7567,608.2053,934.028,614.31" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[f88ef87a8d76290c3117d5a3709accc6]
+link MensagemUDP to DatagramPacket--><path d="M963.77,262.13 C1000.809,304.76 1044.67,355.25 1069.87,384.258 " fill="none" id="MensagemUDP-&gt;DatagramPacket" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1073.15,388.033,1070.2818,378.611,1069.8767,384.2534,1064.2344,383.8483,1073.15,388.033" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="62" x="1001.5" y="306.4951">udpPacket</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="962.4644" y="283.4071">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1060.5466" y="377.7779">1</text><!--MD5=[6924aa92485c3e582aa18dce2c897cf0]
+reverse link MensagemUDP to BroadcastAcknowledge--><path d="M771.643,274.68 C764.387,280.41 757.288,286.21 750.5,292 C642.608,384.079 548.483,526.305 508.69,590.73 " fill="none" id="MensagemUDP&lt;-BroadcastAcknowledge" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="none" points="767.612,268.95,787.723,262.28,776.163,280.03,767.612,268.95" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[5d3619a4508ad8e443a3d53779abcd33]
+reverse link MensagemUDP to HelloBroadcast--><path d="M663.671,269.85 C646.878,276.99 630.336,284.4 614.5,292 C559.171,318.57 499.117,356.18 460.943,381.293 " fill="none" id="MensagemUDP&lt;-HelloBroadcast" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="none" points="661.185,263.31,682.339,262.07,666.571,276.23,661.185,263.31" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[a826ad08bd711d9236bbb9ac0beb5daa]
+link MessageData to DataLength--><path d="M787.98,450.598 C776.338,481.052 760.154,523.386 746.67,558.659 " fill="none" id="MessageData-&gt;DataLength" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="744.871,563.366,751.819,556.3857,746.6551,558.6951,744.3456,553.5312,744.871,563.366" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="35" x="766.5" y="522.4951">length</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="780.2207" y="471.7452">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="740.1686" y="552.7659">1</text><!--MD5=[190221cfecb1e11e8ddab9e41346daeb]
+link MessageData to RawData--><path d="M818.831,450.598 C830.331,481.052 846.317,523.386 859.637,558.659 " fill="none" id="MessageData-&gt;RawData" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="861.414,563.366,861.9749,553.5331,859.6468,558.6887,854.4912,556.3606,861.414,563.366" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="47" x="847.5" y="522.4951">rawData</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="815.7957" y="471.7452">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="851.34" y="552.7659">1</text><!--MD5=[71e230698fa8a2f7dd768a93065dc270]
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+
+enum EstadoMaquina {
+    ATIVO
+    INDISPONIVEL
+    SUSPENSO
+}
+
+class IdMaquina {
+    - byteVal : byte[]
+    + IdMaquina()
+    + IdMaquina()
+    + equals()
+    + hashCode()
+    + leastSignificativeByte()
+    + mostSignificativeByte()
+}
+
+class Maquina {
+    - Date lastUpdated
+    + Maquina()
+    + atualizarEstado()
+    + equals()
+    + hashCode()
+    + identity()
+}
+
+Maquina "1" - -> "1" IdMaquina : id
+Maquina "*" - -> "1" EstadoMaquina : estado
+
+
+class ChaoDeFabrica <<singleton>>{
+    - instance
+    + adicionarLinhaProducao()
+    {static} + getInstance()
+    + procurarPorLinhaProducao()
+    + verificarQueListaProducaoExiste()
+    - ChaoDeFabrica()
+}
+
+ChaoDeFabrica "1" - -> "*" LinhaProducao : utiliza
+
+class LinhaProducao {
+    - {static} String CODIGO_INVALIDO
+    - int idLinhaProducao
+    + LinhaProducao()
+    + adicionarMaquina()
+    + atualizarMaquina()
+    + equals()
+    + hashCode()
+    + identity()
+    + maquinaExiste()
+    + procurarPorMaquina()
+}
+
+LinhaProducao "1" - -> "*" Maquina : organizados sequencialmente
+
+class BroadcastHelloService {
+    - {static} int PORT
+    - {static} int SLEEP
+    - {static} int TIMEOUT
+    + run()
+}
+
+BroadcastHelloService "1" - -> "*" ReceiveAcknowledgmentService : instancia para processar
+BroadcastHelloService "1" - -> "1" HelloBroadcast : utiliza para enviar para todos os pcs na rede
+
+class ReceiveAcknowledgmentService {
+    + ReceiveAcknowledgmentService()
+    + run()
+}
+
+ReceiveAcknowledgmentService ..> ChaoDeFabrica
+ReceiveAcknowledgmentService ..> LinhaProducao
+ReceiveAcknowledgmentService ..> Maquina
+
+BroadcastHelloService .up.|> Runnable
+ReceiveAcknowledgmentService .up.|> Runnable
+ReceiveAcknowledgmentService "1" - -> "1" BroadcastAcknowledge : lê do simulador
+
+class BroadcastAcknowledge {
+    + BroadcastAcknowledge()
+    + getLinhaProducao()
+}
+
+enum Codigos {
+    ACK
+    CONFIG
+    HELLO
+    MSG
+    NACK
+    RESET
+    codigo
+}
+
+class DataLength {
+    + byte[] byteVal
+    + DataLength()
+    + DataLength()
+    + value()
+    # leastSignificativeByte()
+    # mostSignificativeByte()
+}
+
+class HelloBroadcast {
+    + HelloBroadcast()
+}
+
+class MensagemUDP {
+    + MensagemUDP(Version version, Codigos codigo, IdMaquina idMaquina, MessageData data, InetAddress address, int port)
+    ~ MensagemUDP(DatagramPacket packet)
+    + getCodigo()
+    + getIdMaquina()
+    + getMessageData()
+    + getUdpPacket()
+    + getVersion()
+    ~ MensagemUDP()
+}
+
+MensagemUDP ..> Version
+MensagemUDP ..> Codigos
+MensagemUDP ..> MessageData
+MensagemUDP ..> DataLength
+MensagemUDP ..> RawData
+
+MensagemUDP "1" - -> "1" DatagramPacket : udpPacket
+
+class MessageData {
+    + MessageData()
+    + MessageData()
+    + length()
+}
+
+class RawData {
+    + content : byte[]
+    + RawData()
+    + RawData()
+    + byteArraySize()
+    + getTextContent()
+    + toByteArray()
+}
+
+class Version {
+    - int versao
+    + Version()
+    + incrementarVersao()
+    + value()
+}
+
+class DatagramPacket 
+
+BroadcastAcknowledge -up-|> MensagemUDP
+HelloBroadcast -up-|> MensagemUDP
+MessageData "*" - -> "1" DataLength : length
+MessageData "*" - -> "1" RawData : rawData
+
+@enduml
+
+@startuml CD
+hide footbox
+hide circle
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+
+enum EstadoMaquina {
+    ATIVO
+    INDISPONIVEL
+    SUSPENSO
+}
+
+class IdMaquina {
+    - byteVal : byte[]
+    + IdMaquina()
+    + IdMaquina()
+    + equals()
+    + hashCode()
+    + leastSignificativeByte()
+    + mostSignificativeByte()
+}
+
+class Maquina {
+    - Date lastUpdated
+    + Maquina()
+    + atualizarEstado()
+    + equals()
+    + hashCode()
+    + identity()
+}
+
+Maquina "1" - -> "1" IdMaquina : id
+Maquina "*" - -> "1" EstadoMaquina : estado
+
+
+class ChaoDeFabrica <<singleton>>{
+    - instance
+    + adicionarLinhaProducao()
+    {static} + getInstance()
+    + procurarPorLinhaProducao()
+    + verificarQueListaProducaoExiste()
+    - ChaoDeFabrica()
+}
+
+ChaoDeFabrica "1" - -> "*" LinhaProducao : utiliza
+
+class LinhaProducao {
+    - {static} String CODIGO_INVALIDO
+    - int idLinhaProducao
+    + LinhaProducao()
+    + adicionarMaquina()
+    + atualizarMaquina()
+    + equals()
+    + hashCode()
+    + identity()
+    + maquinaExiste()
+    + procurarPorMaquina()
+}
+
+LinhaProducao "1" - -> "*" Maquina : organizados sequencialmente
+
+class BroadcastHelloService {
+    - {static} int PORT
+    - {static} int SLEEP
+    - {static} int TIMEOUT
+    + run()
+}
+
+BroadcastHelloService "1" - -> "*" ReceiveAcknowledgmentService : instancia para processar
+BroadcastHelloService "1" - -> "1" HelloBroadcast : utiliza para enviar para todos os pcs na rede
+
+class ReceiveAcknowledgmentService {
+    + ReceiveAcknowledgmentService()
+    + run()
+}
+
+ReceiveAcknowledgmentService ..> ChaoDeFabrica
+ReceiveAcknowledgmentService ..> LinhaProducao
+ReceiveAcknowledgmentService ..> Maquina
+
+BroadcastHelloService .up.|> Runnable
+ReceiveAcknowledgmentService .up.|> Runnable
+ReceiveAcknowledgmentService "1" - -> "1" BroadcastAcknowledge : lê do simulador
+
+class BroadcastAcknowledge {
+    + BroadcastAcknowledge()
+    + getLinhaProducao()
+}
+
+enum Codigos {
+    ACK
+    CONFIG
+    HELLO
+    MSG
+    NACK
+    RESET
+    codigo
+}
+
+class DataLength {
+    + byte[] byteVal
+    + DataLength()
+    + DataLength()
+    + value()
+    # leastSignificativeByte()
+    # mostSignificativeByte()
+}
+
+class HelloBroadcast {
+    + HelloBroadcast()
+}
+
+class MensagemUDP {
+    + MensagemUDP(Version version, Codigos codigo, IdMaquina idMaquina, MessageData data, InetAddress address, int port)
+    ~ MensagemUDP(DatagramPacket packet)
+    + getCodigo()
+    + getIdMaquina()
+    + getMessageData()
+    + getUdpPacket()
+    + getVersion()
+    ~ MensagemUDP()
+}
+
+MensagemUDP ..> Version
+MensagemUDP ..> Codigos
+MensagemUDP ..> MessageData
+MensagemUDP ..> DataLength
+MensagemUDP ..> RawData
+
+MensagemUDP "1" - -> "1" DatagramPacket : udpPacket
+
+class MessageData {
+    + MessageData()
+    + MessageData()
+    + length()
+}
+
+class RawData {
+    + content : byte[]
+    + RawData()
+    + RawData()
+    + byteArraySize()
+    + getTextContent()
+    + toByteArray()
+}
+
+class Version {
+    - int versao
+    + Version()
+    + incrementarVersao()
+    + value()
+}
+
+class DatagramPacket 
+
+BroadcastAcknowledge -up-|> MensagemUDP
+HelloBroadcast -up-|> MensagemUDP
+MessageData "*" - -> "1" DataLength : length
+MessageData "*" - -> "1" RawData : rawData
+
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

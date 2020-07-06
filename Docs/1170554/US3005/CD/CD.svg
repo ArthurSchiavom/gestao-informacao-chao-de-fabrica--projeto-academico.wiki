@@ -1,0 +1,358 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1286px" preserveAspectRatio="none" style="width:3066px;height:1286px;background:#FFFFFE;" version="1.1" viewBox="0 0 3066 1286" width="3066px" zoomAndPan="magnify"><defs/><g><!--MD5=[f9e0e4e2d5d336bb46f5feb51f54aa07]
+class AbstractUI--><rect fill="#7ACFF5" height="111.5313" id="AbstractUI" style="stroke: #000000; stroke-width: 1.5;" width="110" x="728" y="8"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="58" x="754" y="25.457">«abstract»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="60" x="753" y="40.5508">AbstractUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="729" x2="837" y1="48.1875" y2="48.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="98" x="734" y="63.6064">-String SEPARATOR</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="77" x="734" y="77.4424">-String BORDER</text><line style="stroke: #000000; stroke-width: 1.5;" x1="729" x2="837" y1="83.8594" y2="83.8594"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="734" y="99.2783">+boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="734" y="113.1143">+String headline()</text><!--MD5=[1975e43c1ee574eb54d48dd5185b4138]
+class ConsultarErrosProcessamentoUI--><rect fill="#7ACFF5" height="68.7656" id="ConsultarErrosProcessamentoUI" style="stroke: #000000; stroke-width: 1.5;" width="194" x="686" y="181"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="188" x="689" y="198.457">ConsultarErrosProcessamentoUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="687" x2="879" y1="206.0938" y2="206.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="687" x2="879" y1="214.0938" y2="214.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="692" y="229.5127">#boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="692" y="243.3486">+String headline()</text><!--MD5=[b19a56084ab2e55b4e898c014db42300]
+class UIUtils--><rect fill="#7ACFF5" height="68.7656" id="UIUtils" style="stroke: #000000; stroke-width: 1.5;" width="280" x="6" y="338.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="36" x="128" y="355.957">UIUtils</text><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="285" y1="363.5938" y2="363.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="285" y1="371.5938" y2="371.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="268" x="12" y="387.0127">+int displayTableAndSelectIndex(List list, String header)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="250" x="12" y="400.8486">+void displayNumberedTable(List list, String header)</text><!--MD5=[e796785e66a84937fc1af4fe4b957c71]
+class ConsultarErrosProcessamentoController--><rect fill="#7ACFF5" height="124.1094" id="ConsultarErrosProcessamentoController" style="stroke: #000000; stroke-width: 1.5;" width="277" x="1766.5" y="311"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="233" x="1788.5" y="328.457">ConsultarErrosProcessamentoController</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1767.5" x2="2042.5" y1="336.0938" y2="336.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1767.5" x2="2042.5" y1="344.0938" y2="344.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="207" x="1772.5" y="359.5127">+ConsultarErrosProcessamentoController()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="213" x="1772.5" y="373.3486">+List&lt;LinhaProducaoDTO&gt; linhasProducao()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="252" x="1772.5" y="387.1846">+void definirFiltroLinhaProducao(int linhaProdOpcao)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="183" x="1772.5" y="401.0205">+List&lt;TipoErroNotificacao&gt; tiposErro()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="191" x="1772.5" y="414.8564">+void definirTipoErro(int opcaoTipoErro)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="265" x="1772.5" y="428.6924">+List&lt;NotificacaoErroDTO&gt; listarErrosProcessamento()</text><!--MD5=[a0c4dc037617b291ed70f88d0663801e]
+class TipoErroNotificacao--><rect fill="#7ACFF5" height="83.8594" id="TipoErroNotificacao" style="stroke: #000000; stroke-width: 1.5;" width="153" x="478.5" y="1031"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="532" y="1048.457">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="499" y="1063.5508">TipoErroNotificacao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="479.5" x2="630.5" y1="1071.1875" y2="1071.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="104" x="484.5" y="1086.6064">+DADOS_INVALIDOS</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="141" x="484.5" y="1100.4424">+ELEMENTOS_INEXISTENTES</text><line style="stroke: #000000; stroke-width: 1.5;" x1="479.5" x2="630.5" y1="1106.8594" y2="1106.8594"/><!--MD5=[fbf59f3d71163cadd9aa9c208ca54529]
+class NotificacaoErroDTO--><rect fill="#7ACFF5" height="110.2734" id="NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.5;" width="569" x="644.5" y="843"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="873" y="860.457">NotificacaoErroDTO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="645.5" x2="1212.5" y1="868.0938" y2="868.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="84" x="650.5" y="883.5127">+Long IDENTIFIER</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="104" x="650.5" y="897.3486">+String IDLINHAPROD</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="100" x="650.5" y="911.1846">+Long IDMENSAGEM</text><line style="stroke: #000000; stroke-width: 1.5;" x1="645.5" x2="1212.5" y1="917.6016" y2="917.6016"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="557" x="650.5" y="933.0205">+NotificacaoErroDTO(Long identifier, String idLinhaProd, Long idMensagem, TipoErroNotificacao tipoErroNotificacao)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="82" x="650.5" y="946.8564">+String toString()</text><!--MD5=[08b8ddd4cd1224ad3154474961669222]
+class LinhaProducaoDTO--><rect fill="#7ACFF5" height="82.6016" id="LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.5;" width="281" x="2754.5" y="1193"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="110" x="2840" y="1210.457">LinhaProducaoDTO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="2755.5" x2="3034.5" y1="1218.0938" y2="1218.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="168" x="2760.5" y="1233.5127">+String identificadorLinhaProducao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="2755.5" x2="3034.5" y1="1239.9297" y2="1239.9297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="269" x="2760.5" y="1255.3486">+LinhaProducaoDTO(String identificadorLinhaProducao)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="82" x="2760.5" y="1269.1846">+String toString()</text><!--MD5=[228a8dc81c0747f52707e52172d68b82]
+class IdentificadorLinhaProducao--><rect fill="#7ACFF5" height="82.6016" id="IdentificadorLinhaProducao" style="stroke: #000000; stroke-width: 1.5;" width="229" x="2060.5" y="1193"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="157" x="2096.5" y="1210.457">IdentificadorLinhaProducao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="2061.5" x2="2288.5" y1="1218.0938" y2="1218.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="78" x="2066.5" y="1233.5127">+String identifier</text><line style="stroke: #000000; stroke-width: 1.5;" x1="2061.5" x2="2288.5" y1="1239.9297" y2="1239.9297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="217" x="2066.5" y="1255.3486">+IdentificadorLinhaProducao(String identifier)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="82" x="2066.5" y="1269.1846">+String toString()</text><!--MD5=[d8e196733e4bb5ef03559fc081c1b46d]
+class NotificacaoErro--><rect fill="#7ACFF5" height="124.1094" id="NotificacaoErro" style="stroke: #000000; stroke-width: 1.5;" width="466" x="1660" y="641"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="88" x="1849" y="658.457">NotificacaoErro</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1661" x2="2125" y1="666.0938" y2="666.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="42" x="1666" y="681.5127">+Long ID</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="100" x="1666" y="695.3486">+Long IDMENSAGEM</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1661" x2="2125" y1="701.7656" y2="701.7656"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="417" x="1666" y="717.1846">+NotificacaoErro(IdentificadorLinhaProducao idLinhaProd, TipoErroNotificacao tipoErro,</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="451" x="1669" y="731.0205">Long idMensagem, LinhaProducaoRepository linhaProdRepo, MensagemRepository msgRepo)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="142" x="1666" y="744.8564">+NotificacaoErroDTO toDTO()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="75" x="1666" y="758.6924">+Long identity()</text><!--MD5=[ecf240ea041c88161c0fc149e6ac0bd4]
+class NotificacaoErroRepository--><rect fill="#7ACFF5" height="83.8594" id="NotificacaoErroRepository" style="stroke: #000000; stroke-width: 1.5;" width="701" x="978.5" y="496"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="1298.5" y="513.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="153" x="1252.5" y="528.5508">NotificacaoErroRepository</text><line style="stroke: #000000; stroke-width: 1.5;" x1="979.5" x2="1678.5" y1="536.1875" y2="536.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="979.5" x2="1678.5" y1="544.1875" y2="544.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="689" x="984.5" y="559.6064">+List&lt;NotificacaoErro&gt; findAllNaoArquivadosfilteredByTipoErroAndLinhaProd(TipoErroNotificacao tipo, IdentificadorLinhaProducao idLinhaProd)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="284" x="984.5" y="573.4424">+boolean containsOfIdentity(IdentificadorLinhaProducao id)</text><!--MD5=[3263439dcbd8325e60ff00bbf29b784d]
+class LinhaProducao--><rect fill="#7ACFF5" height="54.9297" id="LinhaProducao" style="stroke: #000000; stroke-width: 1.5;" width="152" x="2358" y="1045.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="2391" y="1062.957">LinhaProducao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="2359" x2="2509" y1="1070.5938" y2="1070.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="2359" x2="2509" y1="1078.5938" y2="1078.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="140" x="2364" y="1094.0127">+LinhaProducaoDTO toDTO()</text><!--MD5=[f6930c598485bad857f0778c543ee03e]
+class LinhaProducaoRepository--><rect fill="#7ACFF5" height="83.8594" id="LinhaProducaoRepository" style="stroke: #000000; stroke-width: 1.5;" width="399" x="2234.5" y="856"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="2403.5" y="873.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="149" x="2359.5" y="888.5508">LinhaProducaoRepository</text><line style="stroke: #000000; stroke-width: 1.5;" x1="2235.5" x2="2632.5" y1="896.1875" y2="896.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="2235.5" x2="2632.5" y1="904.1875" y2="904.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="387" x="2240.5" y="919.6064">+Optional&lt;LinhaProducao&gt; findByIdentifier(IdentificadorLinhaProducao identifier)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="165" x="2240.5" y="933.4424">+List&lt;LinhaProducao&gt; findAllList()</text><!--MD5=[cd2702b70c153a7f836f5675a44580a9]
+class DTOUtils--><rect fill="#7ACFF5" height="54.9297" id="DTOUtils" style="stroke: #000000; stroke-width: 1.5;" width="381" x="1714.5" y="510.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="49" x="1880.5" y="527.957">DTOUtils</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1715.5" x2="2094.5" y1="535.5938" y2="535.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1715.5" x2="2094.5" y1="543.5938" y2="543.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="369" x="1720.5" y="559.0127">+List&lt;DTO_TYPE&gt; toDTOList(List&lt;? extends HasDTO&lt;DTO_TYPE&gt;&gt; objects)</text><!--MD5=[81b7f86d62258529a47866656a11ae7c]
+class HasDTO--><rect fill="#7ACFF5" height="70.0234" id="HasDTO" style="stroke: #000000; stroke-width: 1.5;" width="65" x="2134.5" y="863"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="2136.5" y="880.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="48" x="2143" y="895.5508">HasDTO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="2135.5" x2="2198.5" y1="903.1875" y2="903.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="2135.5" x2="2198.5" y1="911.1875" y2="911.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="53" x="2140.5" y="926.6064">+E toDTO()</text><!--MD5=[1e8167d325ee0a2ce644f1be4846d0ec]
+class EstadoErroNotificacao--><rect fill="#7ACFF5" height="83.8594" id="EstadoErroNotificacao" style="stroke: #000000; stroke-width: 1.5;" width="133" x="1547.5" y="856"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="1591" y="873.457">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="127" x="1550.5" y="888.5508">EstadoErroNotificacao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1548.5" x2="1679.5" y1="896.1875" y2="896.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="38" x="1553.5" y="911.6064">+ATIVO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="69" x="1553.5" y="925.4424">+ARQUIVADO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1548.5" x2="1679.5" y1="931.8594" y2="931.8594"/><!--MD5=[14a44f3decba363557888d679f14e16e]
+class MensagemRepository--><rect fill="#7ACFF5" height="70.0234" id="MensagemRepository" style="stroke: #000000; stroke-width: 1.5;" width="241" x="1715.5" y="863"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="1805.5" y="880.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="127" x="1772.5" y="895.5508">MensagemRepository</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1716.5" x2="1955.5" y1="903.1875" y2="903.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="1716.5" x2="1955.5" y1="911.1875" y2="911.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="229" x="1721.5" y="926.6064">+boolean containsOfIdentity(Long idMensagem)</text><!--MD5=[c19d55d9048e77d700c2eec2020cb5df]
+reverse link AbstractUI to ConsultarErrosProcessamentoUI--><path d="M783,140.66 C783,154.73 783,168.75 783,180.74 " fill="none" id="AbstractUI&lt;-ConsultarErrosProcessamentoUI" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="none" points="776,140.24,783,120.24,790,140.24,776,140.24" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[cd910264a981b727696f8703f921c14d]
+link ConsultarErrosProcessamentoUI to UIUtils--><path d="M685.702,219.24 C588.991,224.35 437.512,238.89 313,280 C273.005,293.206 231.511,316.012 199.889,335.613 " fill="none" id="ConsultarErrosProcessamentoUI-&gt;UIUtils" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="195.296,338.481,205.0489,337.1092,199.5377,335.8337,200.8132,330.3225,195.296,338.481" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[491955e48a1ecf6315d960e0b5e21a74]
+link ConsultarErrosProcessamentoUI to ConsultarErrosProcessamentoController--><path d="M880.119,229.96 C1078.03,257.39 1528.86,319.87 1760.99,352.041 " fill="none" id="ConsultarErrosProcessamentoUI-&gt;ConsultarErrosProcessamentoController" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1766.09,352.748,1757.7236,347.5515,1761.1372,352.0623,1756.6265,355.4759,1766.09,352.748" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[e5c7fde381fd5cb4ae5494386eced397]
+link ConsultarErrosProcessamentoUI to TipoErroNotificacao--><path d="M685.837,230.54 C555.166,252.2 339,299.055 339,372 C339,372 339,372 339,899 C339,970.643 412.285,1017.52 473.482,1044.176 " fill="none" id="ConsultarErrosProcessamentoUI-&gt;TipoErroNotificacao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="478.238,1046.219,471.5465,1038.9924,473.6437,1044.2461,468.3899,1046.3433,478.238,1046.219" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[917e9d18191ba280ad7bc851776b14ca]
+link ConsultarErrosProcessamentoUI to NotificacaoErroDTO--><path d="M787.534,250.25 C800.263,341.864 839.277,602.457 898,813 C900.248,821.06 902.921,829.444 905.741,837.66 " fill="none" id="ConsultarErrosProcessamentoUI-&gt;NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="907.514,842.749,908.3315,832.9341,905.8696,838.0272,900.7765,835.5652,907.514,842.749" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[1b0fc6f5655c3d0dc358c0fe864c8c19]
+link ConsultarErrosProcessamentoUI to LinhaProducaoDTO--><path d="M880.218,217.99 C1314.3,225.26 3054,261.31 3054,372 C3054,372 3054,372 3054,1074 C3054,1123.231 3015.54,1162.619 2976.44,1189.9366 " fill="none" id="ConsultarErrosProcessamentoUI-&gt;LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2972.17,1192.8746,2981.8537,1191.0786,2976.2921,1190.0448,2977.326,1184.4832,2972.17,1192.8746" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[2f359003a66a2ae797c20377afdb8b4a]
+link ConsultarErrosProcessamentoController to LinhaProducaoDTO--><path d="M2043.7,382.671 C2316.16,401.571 2895,451.756 2895,537 C2895,537 2895,537 2895,1074 C2895,1112.376 2895,1155.945 2895,1187.8388 " fill="none" id="ConsultarErrosProcessamentoController-&gt;LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="2895,1192.8547,2899,1183.8547,2895,1187.8547,2891,1183.8547,2895,1192.8547" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="134" x="2896" y="809.4951">utiliza para enviar ao UI</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="2051.4766" y="380.2641">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="2889.5859" y="1182.1894">*</text><!--MD5=[6a7b03c3fcccf3ea0668311f23b1c227]
+link ConsultarErrosProcessamentoController to IdentificadorLinhaProducao--><path d="M2043.67,382.928 C2229.72,396.242 2549.42,424.183 2659,465 C2709.98,483.99 2758,482.594 2758,537 C2758,537 2758,537 2758,1074 C2758,1169.143 2465.48,1209.5273 2294.85,1224.9909 " fill="none" id="ConsultarErrosProcessamentoController-&gt;IdentificadorLinhaProducao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="2289.83,1225.4411,2299.1489,1228.6282,2294.8103,1224.9982,2298.4403,1220.6596,2289.83,1225.4411" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="2759" y="809.4951">utiliza para filtrar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="2051.3902" y="397.4102">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="2297.4105" y="1221.8674">1</text><!--MD5=[0a3f26766980ea83d399471732bb1aa1]
+link ConsultarErrosProcessamentoController to TipoErroNotificacao--><path d="M1766.29,374.911 C1398.61,379.155 427,403.043 427,537 C427,537 427,537 427,899 C427,950.008 463.405,995.814 497.385,1027.459 " fill="none" id="ConsultarErrosProcessamentoController-&gt;TipoErroNotificacao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="501.087,1030.861,497.1665,1021.8261,497.4053,1027.4779,491.7535,1027.7168,501.087,1030.861" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="95" x="428" y="708.4951">utiliza para filtrar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="1753.5676" y="372.0797">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="484.578" y="1020.0926">1</text><!--MD5=[0a3f26766980ea83d399471732bb1aa1]
+link ConsultarErrosProcessamentoController to TipoErroNotificacao--><path d="M1766.32,380.037 C1458.92,396.726 736.405,455.303 597,641 C510.483,756.247 529.98,940.544 545.238,1025.877 " fill="none" id="ConsultarErrosProcessamentoController-&gt;TipoErroNotificacao-1" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="546.144,1030.857,548.4695,1021.2866,545.2496,1025.9377,540.5986,1022.7177,546.144,1030.857" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="134" x="598" y="708.4951">utiliza para enviar ao UI</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1751.5445" y="394.3611">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="539.2632" y="1020.0879">*</text><!--MD5=[467a4cf59f571cce37973f1a54743184]
+link ConsultarErrosProcessamentoController to NotificacaoErro--><path d="M2043.57,427.995 C2071.28,445.414 2096.82,467.756 2113,496 C2131.56,528.395 2131.95,547.831 2113,580 C2099.33,603.205 2079.49,622.31 2057.23,637.943 " fill="none" id="ConsultarErrosProcessamentoController-&gt;NotificacaoErro" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2053.05,640.822,2062.7294,639.0029,2057.1654,637.9823,2058.1859,632.4183,2053.05,640.822" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[75095525dff9d918e9488825f4e6d64d]
+link ConsultarErrosProcessamentoController to NotificacaoErroDTO--><path d="M1766.3,382.388 C1517.38,398.81 1015.59,438.67 961,496 C873.759,587.615 893.957,750.35 913.229,837.689 " fill="none" id="ConsultarErrosProcessamentoController-&gt;NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="914.379,842.818,916.3128,833.1609,913.285,837.9392,908.5067,834.9113,914.379,842.818" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[d925d1c0693816684491eee6945272d6]
+link ConsultarErrosProcessamentoController to NotificacaoErroRepository--><path d="M1766.3,413.25 C1679.56,437.797 1567.84,469.411 1479.04,494.541 " fill="none" id="ConsultarErrosProcessamentoController-&gt;NotificacaoErroRepository" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1474.03,495.959,1483.7779,497.3655,1478.8422,494.6016,1481.6061,489.666,1474.03,495.959" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[60a5231aaa9de79eca41532de1340efe]
+link ConsultarErrosProcessamentoController to LinhaProducao--><path d="M2043.9,374.86 C2268.62,380.054 2687,407.159 2687,537 C2687,537 2687,537 2687,899 C2687,983.74 2589.09,1029.998 2515.09,1052.859 " fill="none" id="ConsultarErrosProcessamentoController-&gt;LinhaProducao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2510.25,1054.331,2520.0216,1055.562,2515.037,1052.8873,2517.7117,1047.9027,2510.25,1054.331" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[e9869e75c4340ce192e59cca034282df]
+link ConsultarErrosProcessamentoController to LinhaProducaoRepository--><path d="M2043.69,424.464 C2068.7,436.135 2093.84,449.696 2116,465 C2264.49,567.566 2370.39,762.388 2413.09,851.027 " fill="none" id="ConsultarErrosProcessamentoController-&gt;LinhaProducaoRepository" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2415.32,855.682,2415.0411,845.8371,2413.1608,851.1723,2407.8256,849.2919,2415.32,855.682" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[931a74d544ade236f2e1ab8dd26d3a98]
+link ConsultarErrosProcessamentoController to DTOUtils--><path d="M1905,435.159 C1905,458.876 1905,485.047 1905,504.92 " fill="none" id="ConsultarErrosProcessamentoController-&gt;DTOUtils" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1905,510.091,1909,501.091,1905,505.091,1901,501.091,1905,510.091" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[59080161f30ff4f1a66a90d53e8a1043]
+link LinhaProducaoRepository to IdentificadorLinhaProducao--><path d="M2402.24,940.016 C2353.4,1003.093 2260.22,1123.438 2209.68,1188.7141 " fill="none" id="LinhaProducaoRepository-&gt;IdentificadorLinhaProducao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2206.41,1192.9329,2215.0806,1188.2617,2209.4693,1188.9781,2208.753,1183.3668,2206.41,1192.9329" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[77ee4fef8427568068bc70fd7c7d4503]
+link LinhaProducaoRepository to LinhaProducao--><path d="M2434,940.438 C2434,971.116 2434,1012.286 2434,1040.347 " fill="none" id="LinhaProducaoRepository-&gt;LinhaProducao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2434,1045.429,2438,1036.429,2434,1040.429,2430,1036.429,2434,1045.429" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[aea07810d1bbff8bf8ee24fccfc2c2d4]
+reverse link HasDTO to LinhaProducao--><path d="M2210.07,947.245 C2212.35,949.252 2214.67,951.182 2217,953 C2265.77,991.068 2328.34,1023.961 2373.75,1045.457 " fill="none" id="HasDTO&lt;-LinhaProducao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="none" points="2205.1,952.181,2195.58,933.252,2214.83,942.112,2205.1,952.181" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[c9853bb170d36f3c4f38524565bba9b0]
+link LinhaProducao to IdentificadorLinhaProducao--><path d="M2393.85,1100.577 C2366.47,1118.526 2329.29,1142.579 2296,1163 C2281.44,1171.928 2265.77,1181.2635 2250.68,1190.1111 " fill="none" id="LinhaProducao-&gt;IdentificadorLinhaProducao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="2246.02,1192.8403,2255.8073,1191.741,2250.3339,1190.3123,2251.7625,1184.8389,2246.02,1192.8403" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="132" x="2323" y="1159.4951">identifica-se através de</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="2377.3016" y="1121.9007">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="2250.203" y="1182.1726">1</text><!--MD5=[5737fc3b5b560961533ec4607fcb9923]
+link LinhaProducao to LinhaProducaoDTO--><path d="M2510.12,1100.338 C2581.46,1125.019 2689.31,1162.332 2772.7,1191.1875 " fill="none" id="LinhaProducao-&gt;LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2777.66,1192.9017,2770.4727,1186.168,2772.9373,1191.2597,2767.8456,1193.7243,2777.66,1192.9017" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[008ca07f94994e26fa5e9cfa776431db]
+link NotificacaoErroRepository to NotificacaoErro--><path d="M1470.96,580.027 C1533.26,598.032 1607.78,619.569 1676.74,639.5 " fill="none" id="NotificacaoErroRepository-&gt;NotificacaoErro" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1681.7,640.932,1674.1616,634.5939,1676.896,639.5459,1671.9439,642.2803,1681.7,640.932" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[263aacdb8463e926b945face5449d621]
+link NotificacaoErroRepository to TipoErroNotificacao--><path d="M1200.9,580.116 C1021.13,640.14 706.956,754.26 627,843 C580.745,894.336 564.204,975.236 558.29,1025.87 " fill="none" id="NotificacaoErroRepository-&gt;TipoErroNotificacao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="557.717,1030.977,562.695,1022.4788,558.2742,1026.0081,554.7448,1021.5873,557.717,1030.977" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[efd92b7fdf4f2f48aeb592b1676048d5]
+link NotificacaoErroRepository to IdentificadorLinhaProducao--><path d="M1308.53,580.199 C1271.88,660.504 1206.23,839.979 1289,953 C1380.69,1078.199 1834.83,1173.621 2054.96,1213.3264 " fill="none" id="NotificacaoErroRepository-&gt;IdentificadorLinhaProducao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2060.12,1214.2539,2051.9709,1208.7229,2055.1991,1213.3682,2050.5538,1216.5964,2060.12,1214.2539" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[b1b7193b2a18655df584b063267c5c6e]
+link NotificacaoErro to IdentificadorLinhaProducao--><path d="M2006.45,765.001 C2017.41,774.031 2027.57,784.036 2036,795 C2084.53,858.114 2141.78,1088.909 2164.73,1187.9059 " fill="none" id="NotificacaoErro-&gt;IdentificadorLinhaProducao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="2165.87,1192.8055,2167.7396,1183.1357,2164.7436,1187.934,2159.9452,1184.938,2165.87,1192.8055" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="128" x="2116" y="997.4951">está associado a uma</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="2014.2786" y="786.604">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="2156.7782" y="1182.1321">1</text><!--MD5=[b1b7193b2a18655df584b063267c5c6e]
+link NotificacaoErro to IdentificadorLinhaProducao--><path d="M1929.58,765.19 C1943.74,789.28 1959.9,817.284 1974,843 C2041.7,966.487 2116.34,1115.051 2152.66,1188.2306 " fill="none" id="NotificacaoErro-&gt;IdentificadorLinhaProducao-1" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2155,1192.9408,2154.5765,1183.1011,2152.7747,1188.4633,2147.4125,1186.6615,2155,1192.9408" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[ad72e1bc7b0458b2602416cbc486eb61]
+link NotificacaoErro to TipoErroNotificacao--><path d="M1659.99,745.477 C1567.64,767.177 1462.38,798.701 1373,843 C1301.47,878.452 1304,920.691 1231,953 C1030.15,1041.895 768.083,1064.471 637.075,1070.144 " fill="none" id="NotificacaoErro-&gt;TipoErroNotificacao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="631.703,1070.37,640.8641,1073.9859,636.6985,1070.1586,640.5258,1065.993,631.703,1070.37" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="155" x="1374" y="903.4951">pode ser filtrado através de</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="1647.2623" y="744.1074">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="639.598" y="1066.843">1</text><!--MD5=[77afeae405d886d374e8850684962f85]
+link NotificacaoErro to EstadoErroNotificacao--><path d="M1804.72,765.066 C1763.61,793.507 1715.6,826.716 1678.04,852.701 " fill="none" id="NotificacaoErro-&gt;EstadoErroNotificacao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="1673.51,855.833,1683.1876,854.0045,1677.6226,852.9893,1678.6378,847.4243,1673.51,855.833" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="54" x="1755" y="809.4951">está num</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="1789.2236" y="786.6765">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="1675.7867" y="845.06">1</text><!--MD5=[0dd8b799439f280abe566d47a0c7382b]
+link NotificacaoErro to NotificacaoErroDTO--><path d="M1659.9,737.278 C1559.02,752.867 1439.82,772.879 1333,795 C1267.76,808.511 1197.17,825.502 1133.53,841.721 " fill="none" id="NotificacaoErro-&gt;NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1128.57,842.987,1138.2771,844.6518,1133.4166,841.7579,1136.3105,836.8973,1128.57,842.987" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[fb899ff18b510652cba7d0ada7203bf0]
+link NotificacaoErro to LinhaProducaoRepository--><path d="M2064.18,765.066 C2145.51,794.081 2240.75,828.059 2314.21,854.266 " fill="none" id="NotificacaoErro-&gt;LinhaProducaoRepository" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2319.02,855.981,2311.8949,849.1815,2314.3126,854.2957,2309.1984,856.7134,2319.02,855.981" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[213c12344cbf77a7c026347510e6a298]
+link NotificacaoErro to MensagemRepository--><path d="M1874.96,765.066 C1865.97,795.528 1855.36,831.46 1847.48,858.127 " fill="none" id="NotificacaoErro-&gt;MensagemRepository" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1846.04,862.995,1852.4247,855.496,1847.4558,858.1996,1844.7521,853.2307,1846.04,862.995" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[be0a8846acd0df4505b4e3f077730d1a]
+link NotificacaoErro to HasDTO--><path d="M2061.44,765.03 C2076.61,773.891 2091.09,783.853 2104,795 C2123.92,812.201 2139.53,837.292 2150.23,858.284 " fill="none" id="NotificacaoErro-&gt;HasDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="2152.57,862.971,2152.1228,853.1323,2150.3339,858.4989,2144.9674,856.71,2152.57,862.971" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[b324a9c9e38488b40cbf37c96880ec78]
+link NotificacaoErroDTO to TipoErroNotificacao--><path d="M812.202,953.027 C755.093,979.444 687.765,1010.587 636.321,1034.383 " fill="none" id="NotificacaoErroDTO-&gt;TipoErroNotificacao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="631.708,1036.518,641.5558,1036.3714,636.2463,1034.4195,638.1982,1029.1101,631.708,1036.518" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="39" x="743" y="997.4951">do tipo</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="791.9169" y="974.6025">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="639.6035" y="1029.6586">1</text><!--MD5=[5c0858930eac114763f4316b172d6b77]
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    + boolean doShow()
+    + String headline()
+}
+
+class ConsultarErrosProcessamentoUI extends AbstractUI {
+    # boolean doShow()
+    + String headline()
+}
+
+ConsultarErrosProcessamentoUI ..> UIUtils
+ConsultarErrosProcessamentoUI ..> ConsultarErrosProcessamentoController
+ConsultarErrosProcessamentoUI ..> TipoErroNotificacao
+ConsultarErrosProcessamentoUI ..> NotificacaoErroDTO
+ConsultarErrosProcessamentoUI ..> LinhaProducaoDTO
+
+class UIUtils {
+    + {static} int displayTableAndSelectIndex(List list, String header)
+    + {static} void displayNumberedTable(List list, String header)
+}
+
+class ConsultarErrosProcessamentoController {
+    + ConsultarErrosProcessamentoController()
+    + List<LinhaProducaoDTO> linhasProducao()
+    + void definirFiltroLinhaProducao(int linhaProdOpcao)
+    + List<TipoErroNotificacao> tiposErro()
+    + void definirTipoErro(int opcaoTipoErro)
+    + List<NotificacaoErroDTO> listarErrosProcessamento()
+}
+
+ConsultarErrosProcessamentoController "1" - -> "*" LinhaProducaoDTO : utiliza para enviar ao UI
+ConsultarErrosProcessamentoController "*" - -> "1" IdentificadorLinhaProducao : utiliza para filtrar
+ConsultarErrosProcessamentoController "*" - -> "1" TipoErroNotificacao : utiliza para filtrar
+ConsultarErrosProcessamentoController "1" - -> "*" TipoErroNotificacao : utiliza para enviar ao UI
+
+ConsultarErrosProcessamentoController ..> NotificacaoErro
+ConsultarErrosProcessamentoController ..> NotificacaoErroDTO
+ConsultarErrosProcessamentoController ..> NotificacaoErroRepository
+ConsultarErrosProcessamentoController ..> LinhaProducao
+ConsultarErrosProcessamentoController ..> LinhaProducaoRepository
+ConsultarErrosProcessamentoController ..> DTOUtils
+
+interface LinhaProducaoRepository <<interface>>{
+    + Optional<LinhaProducao> findByIdentifier(IdentificadorLinhaProducao identifier)
+    + List<LinhaProducao> findAllList()
+}
+
+LinhaProducaoRepository ..> IdentificadorLinhaProducao
+LinhaProducaoRepository ..> LinhaProducao
+
+class LinhaProducao implements HasDTO {
+    + LinhaProducaoDTO toDTO()
+}
+
+LinhaProducao "1" - -> "1" IdentificadorLinhaProducao : identifica-se através de
+
+LinhaProducao ..> LinhaProducaoDTO
+
+class DTOUtils {
+    + {static} List<DTO_TYPE> toDTOList(List<? extends HasDTO<DTO_TYPE>> objects)
+}
+
+interface HasDTO <<interface>>{
+    + E toDTO()
+}
+
+class LinhaProducaoDTO {
+    + String identificadorLinhaProducao
+    + LinhaProducaoDTO(String identificadorLinhaProducao)
+    + String toString()
+}
+
+class IdentificadorLinhaProducao {
+    + String identifier
+    + IdentificadorLinhaProducao(String identifier)
+    + String toString()
+}
+
+enum TipoErroNotificacao <<enum>>{
+    + DADOS_INVALIDOS
+    + ELEMENTOS_INEXISTENTES
+}
+
+interface NotificacaoErroRepository <<interface>>{
+    + List<NotificacaoErro> findAllNaoArquivadosfilteredByTipoErroAndLinhaProd(TipoErroNotificacao tipo, IdentificadorLinhaProducao idLinhaProd)
+    + boolean containsOfIdentity(IdentificadorLinhaProducao id)
+}
+
+NotificacaoErroRepository ..> NotificacaoErro
+NotificacaoErroRepository ..> TipoErroNotificacao
+NotificacaoErroRepository ..> IdentificadorLinhaProducao
+
+class NotificacaoErro {
+    + Long ID
+    + Long IDMENSAGEM
+    + NotificacaoErro(IdentificadorLinhaProducao idLinhaProd, TipoErroNotificacao tipoErro,\n Long idMensagem, LinhaProducaoRepository linhaProdRepo, MensagemRepository msgRepo)
+    + NotificacaoErroDTO toDTO()
+    + Long identity()
+}
+
+NotificacaoErro "*" - -> "1" IdentificadorLinhaProducao : está associado a uma
+NotificacaoErro "*" - -> "1" TipoErroNotificacao : pode ser filtrado através de
+NotificacaoErro "*" - -> "1" EstadoErroNotificacao : está num
+
+NotificacaoErro ..> NotificacaoErroDTO
+NotificacaoErro ..> IdentificadorLinhaProducao
+NotificacaoErro ..> LinhaProducaoRepository
+NotificacaoErro ..> MensagemRepository
+NotificacaoErro ..> HasDTO
+
+class NotificacaoErroDTO {
+    + Long IDENTIFIER
+    + String IDLINHAPROD
+    + Long IDMENSAGEM
+    + NotificacaoErroDTO(Long identifier, String idLinhaProd, Long idMensagem, TipoErroNotificacao tipoErroNotificacao)
+    + String toString()
+}
+
+NotificacaoErroDTO "*" - -> "1" TipoErroNotificacao : do tipo
+
+interface MensagemRepository <<interface>> {
+    + boolean containsOfIdentity(Long idMensagem)
+}
+
+enum EstadoErroNotificacao <<enum>> {
+    + ATIVO
+    + ARQUIVADO
+} 
+@enduml
+
+@startuml CD
+hide footbox
+hide circle
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    + boolean doShow()
+    + String headline()
+}
+
+class ConsultarErrosProcessamentoUI extends AbstractUI {
+    # boolean doShow()
+    + String headline()
+}
+
+ConsultarErrosProcessamentoUI ..> UIUtils
+ConsultarErrosProcessamentoUI ..> ConsultarErrosProcessamentoController
+ConsultarErrosProcessamentoUI ..> TipoErroNotificacao
+ConsultarErrosProcessamentoUI ..> NotificacaoErroDTO
+ConsultarErrosProcessamentoUI ..> LinhaProducaoDTO
+
+class UIUtils {
+    + {static} int displayTableAndSelectIndex(List list, String header)
+    + {static} void displayNumberedTable(List list, String header)
+}
+
+class ConsultarErrosProcessamentoController {
+    + ConsultarErrosProcessamentoController()
+    + List<LinhaProducaoDTO> linhasProducao()
+    + void definirFiltroLinhaProducao(int linhaProdOpcao)
+    + List<TipoErroNotificacao> tiposErro()
+    + void definirTipoErro(int opcaoTipoErro)
+    + List<NotificacaoErroDTO> listarErrosProcessamento()
+}
+
+ConsultarErrosProcessamentoController "1" - -> "*" LinhaProducaoDTO : utiliza para enviar ao UI
+ConsultarErrosProcessamentoController "*" - -> "1" IdentificadorLinhaProducao : utiliza para filtrar
+ConsultarErrosProcessamentoController "*" - -> "1" TipoErroNotificacao : utiliza para filtrar
+ConsultarErrosProcessamentoController "1" - -> "*" TipoErroNotificacao : utiliza para enviar ao UI
+
+ConsultarErrosProcessamentoController ..> NotificacaoErro
+ConsultarErrosProcessamentoController ..> NotificacaoErroDTO
+ConsultarErrosProcessamentoController ..> NotificacaoErroRepository
+ConsultarErrosProcessamentoController ..> LinhaProducao
+ConsultarErrosProcessamentoController ..> LinhaProducaoRepository
+ConsultarErrosProcessamentoController ..> DTOUtils
+
+interface LinhaProducaoRepository <<interface>>{
+    + Optional<LinhaProducao> findByIdentifier(IdentificadorLinhaProducao identifier)
+    + List<LinhaProducao> findAllList()
+}
+
+LinhaProducaoRepository ..> IdentificadorLinhaProducao
+LinhaProducaoRepository ..> LinhaProducao
+
+class LinhaProducao implements HasDTO {
+    + LinhaProducaoDTO toDTO()
+}
+
+LinhaProducao "1" - -> "1" IdentificadorLinhaProducao : identifica-se através de
+
+LinhaProducao ..> LinhaProducaoDTO
+
+class DTOUtils {
+    + {static} List<DTO_TYPE> toDTOList(List<? extends HasDTO<DTO_TYPE>> objects)
+}
+
+interface HasDTO <<interface>>{
+    + E toDTO()
+}
+
+class LinhaProducaoDTO {
+    + String identificadorLinhaProducao
+    + LinhaProducaoDTO(String identificadorLinhaProducao)
+    + String toString()
+}
+
+class IdentificadorLinhaProducao {
+    + String identifier
+    + IdentificadorLinhaProducao(String identifier)
+    + String toString()
+}
+
+enum TipoErroNotificacao <<enum>>{
+    + DADOS_INVALIDOS
+    + ELEMENTOS_INEXISTENTES
+}
+
+interface NotificacaoErroRepository <<interface>>{
+    + List<NotificacaoErro> findAllNaoArquivadosfilteredByTipoErroAndLinhaProd(TipoErroNotificacao tipo, IdentificadorLinhaProducao idLinhaProd)
+    + boolean containsOfIdentity(IdentificadorLinhaProducao id)
+}
+
+NotificacaoErroRepository ..> NotificacaoErro
+NotificacaoErroRepository ..> TipoErroNotificacao
+NotificacaoErroRepository ..> IdentificadorLinhaProducao
+
+class NotificacaoErro {
+    + Long ID
+    + Long IDMENSAGEM
+    + NotificacaoErro(IdentificadorLinhaProducao idLinhaProd, TipoErroNotificacao tipoErro,\n Long idMensagem, LinhaProducaoRepository linhaProdRepo, MensagemRepository msgRepo)
+    + NotificacaoErroDTO toDTO()
+    + Long identity()
+}
+
+NotificacaoErro "*" - -> "1" IdentificadorLinhaProducao : está associado a uma
+NotificacaoErro "*" - -> "1" TipoErroNotificacao : pode ser filtrado através de
+NotificacaoErro "*" - -> "1" EstadoErroNotificacao : está num
+
+NotificacaoErro ..> NotificacaoErroDTO
+NotificacaoErro ..> IdentificadorLinhaProducao
+NotificacaoErro ..> LinhaProducaoRepository
+NotificacaoErro ..> MensagemRepository
+NotificacaoErro ..> HasDTO
+
+class NotificacaoErroDTO {
+    + Long IDENTIFIER
+    + String IDLINHAPROD
+    + Long IDMENSAGEM
+    + NotificacaoErroDTO(Long identifier, String idLinhaProd, Long idMensagem, TipoErroNotificacao tipoErroNotificacao)
+    + String toString()
+}
+
+NotificacaoErroDTO "*" - -> "1" TipoErroNotificacao : do tipo
+
+interface MensagemRepository <<interface>> {
+    + boolean containsOfIdentity(Long idMensagem)
+}
+
+enum EstadoErroNotificacao <<enum>> {
+    + ATIVO
+    + ARQUIVADO
+} 
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

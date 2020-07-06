@@ -1,0 +1,10 @@
+@startuml Bootstrap
+!include ../Assets/Stylesheet.puml
+actor GEST as "Gestor de Projeto"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++ : Inicia o processo de bootstrap\ndo programa
+GEST <-- SYS -- : Realiza o processo de bootstrap\ne avisa o gestor do \nsucesso da operação
+deactivate GEST
+@enduml

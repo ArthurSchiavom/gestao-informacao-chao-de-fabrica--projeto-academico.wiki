@@ -1,0 +1,158 @@
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+
+enum EstadoMaquina {
+    ATIVO
+    INDISPONIVEL
+    SUSPENSO
+}
+
+class IdMaquina {
+    - byteVal : byte[]
+    + IdMaquina()
+    + IdMaquina()
+    + equals()
+    + hashCode()
+    + leastSignificativeByte()
+    + mostSignificativeByte()
+}
+
+class Maquina {
+    - Date lastUpdated
+    + Maquina()
+    + atualizarEstado()
+    + equals()
+    + hashCode()
+    + identity()
+}
+
+Maquina "1" --> "1" IdMaquina : id
+Maquina "*" --> "1" EstadoMaquina : estado
+
+
+class ChaoDeFabrica <<singleton>>{
+    - instance
+    + adicionarLinhaProducao()
+    {static} + getInstance()
+    + procurarPorLinhaProducao()
+    + verificarQueListaProducaoExiste()
+    - ChaoDeFabrica()
+}
+
+ChaoDeFabrica "1" --> "*" LinhaProducao : utiliza
+
+class LinhaProducao {
+    - {static} String CODIGO_INVALIDO
+    - int idLinhaProducao
+    + LinhaProducao()
+    + adicionarMaquina()
+    + atualizarMaquina()
+    + equals()
+    + hashCode()
+    + identity()
+    + maquinaExiste()
+    + procurarPorMaquina()
+}
+
+LinhaProducao "1" --> "*" Maquina : organizados sequencialmente
+
+class BroadcastHelloService {
+    - {static} int PORT
+    - {static} int SLEEP
+    - {static} int TIMEOUT
+    + run()
+}
+
+BroadcastHelloService "1" --> "*" ReceiveAcknowledgmentService : instancia para processar
+BroadcastHelloService "1" --> "1" HelloBroadcast : utiliza para enviar para todos os pcs na rede
+
+class ReceiveAcknowledgmentService {
+    + ReceiveAcknowledgmentService()
+    + run()
+}
+
+ReceiveAcknowledgmentService ..> ChaoDeFabrica
+ReceiveAcknowledgmentService ..> LinhaProducao
+ReceiveAcknowledgmentService ..> Maquina
+
+BroadcastHelloService .up.|> Runnable
+ReceiveAcknowledgmentService .up.|> Runnable
+ReceiveAcknowledgmentService "1" --> "1" BroadcastAcknowledge : lê do simulador
+
+class BroadcastAcknowledge {
+    + BroadcastAcknowledge()
+    + getLinhaProducao()
+}
+
+enum Codigos {
+    ACK
+    CONFIG
+    HELLO
+    MSG
+    NACK
+    RESET
+    codigo
+}
+
+class DataLength {
+    + byte[] byteVal
+    + DataLength()
+    + DataLength()
+    + value()
+    # leastSignificativeByte()
+    # mostSignificativeByte()
+}
+
+class HelloBroadcast {
+    + HelloBroadcast()
+}
+
+class MensagemUDP {
+    + MensagemUDP(Version version, Codigos codigo, IdMaquina idMaquina, MessageData data, InetAddress address, int port)
+    ~ MensagemUDP(DatagramPacket packet)
+    + getCodigo()
+    + getIdMaquina()
+    + getMessageData()
+    + getUdpPacket()
+    + getVersion()
+    ~ MensagemUDP()
+}
+
+MensagemUDP ..> Version
+MensagemUDP ..> Codigos
+MensagemUDP ..> MessageData
+MensagemUDP ..> DataLength
+MensagemUDP ..> RawData
+
+MensagemUDP "1" --> "1" DatagramPacket : udpPacket
+
+class MessageData {
+    + MessageData()
+    + MessageData()
+    + length()
+}
+
+class RawData {
+    + content : byte[]
+    + RawData()
+    + RawData()
+    + byteArraySize()
+    + getTextContent()
+    + toByteArray()
+}
+
+class Version {
+    - int versao
+    + Version()
+    + incrementarVersao()
+    + value()
+}
+
+class DatagramPacket 
+
+BroadcastAcknowledge -up-|> MensagemUDP
+HelloBroadcast -up-|> MensagemUDP
+MessageData "*" --> "1" DataLength : length
+MessageData "*" --> "1" RawData : rawData
+
+@enduml

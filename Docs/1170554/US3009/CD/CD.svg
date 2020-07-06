@@ -1,0 +1,211 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="822px" preserveAspectRatio="none" style="width:1499px;height:822px;background:#FFFFFE;" version="1.1" viewBox="0 0 1499 822" width="1499px" zoomAndPan="magnify"><defs/><g><!--MD5=[f9e0e4e2d5d336bb46f5feb51f54aa07]
+class AbstractUI--><rect fill="#7ACFF5" height="111.5313" id="AbstractUI" style="stroke: #000000; stroke-width: 1.5;" width="110" x="548.559" y="8"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="58" x="574.559" y="25.457">«abstract»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="60" x="573.559" y="40.5508">AbstractUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="549.559" x2="657.559" y1="48.1875" y2="48.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="98" x="554.559" y="63.6064">-String SEPARATOR</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="77" x="554.559" y="77.4424">-String BORDER</text><line style="stroke: #000000; stroke-width: 1.5;" x1="549.559" x2="657.559" y1="83.8594" y2="83.8594"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="554.559" y="99.2783">~boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="554.559" y="113.1143">+String headline()</text><!--MD5=[95c7c7eb501369dfe61bcc6441b37f9c]
+class AlterarEstadoProcessamentoUI--><rect fill="#7ACFF5" height="68.7656" id="AlterarEstadoProcessamentoUI" style="stroke: #000000; stroke-width: 1.5;" width="186" x="510.559" y="181"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="180" x="513.559" y="198.457">AlterarEstadoProcessamentoUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="511.559" x2="695.559" y1="206.0938" y2="206.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="511.559" x2="695.559" y1="214.0938" y2="214.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="516.559" y="229.5127">~boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="516.559" y="243.3486">+String headline()</text><!--MD5=[c171e7e6859b3de9d0841eb226b53c0c]
+class AlterarEstadoProcessamentoController--><rect fill="#7ACFF5" height="124.1094" id="AlterarEstadoProcessamentoController" style="stroke: #000000; stroke-width: 1.5;" width="336" x="435.559" y="311"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="225" x="491.059" y="328.457">AlterarEstadoProcessamentoController</text><line style="stroke: #000000; stroke-width: 1.5;" x1="436.559" x2="770.559" y1="336.0938" y2="336.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="436.559" x2="770.559" y1="344.0938" y2="344.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="324" x="441.559" y="359.5127">+List&lt;LinhaProducaoDTO&gt; linhasProducao(int pageSize, int pagina)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="304" x="441.559" y="373.3486">+LinhaProducaoDTO definirLinhaProducao(int opcaoLinhaProd)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="324" x="441.559" y="387.1846">+List&lt;EstadoProcessamentoMensagens&gt; estadosProcessamento()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="207" x="441.559" y="401.0205">+boolean escolherEstado(int opcaoEstado)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="119" x="441.559" y="414.8564">+boolean alterarEstado()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="202" x="441.559" y="428.6924">+boolean podeEfetuarReprocessamento()</text><!--MD5=[56a66064e9e2709e5dfd5735e642537c]
+class EstadoProcessamentoMensagens--><rect fill="#7ACFF5" height="111.5313" id="EstadoProcessamentoMensagens" style="stroke: #000000; stroke-width: 1.5;" width="267" x="470.059" y="693"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="580.559" y="710.457">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="196" x="505.559" y="725.5508">EstadoProcessamentoMensagens</text><line style="stroke: #000000; stroke-width: 1.5;" x1="471.059" x2="736.059" y1="733.1875" y2="733.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="32" x="476.059" y="748.6064">ATIVO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="55" x="476.059" y="762.4424">SUSPENSO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="471.059" x2="736.059" y1="768.8594" y2="768.8594"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="198" x="476.059" y="784.2783">+boolean podeEfetuarReprocessamento(</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="255" x="476.059" y="798.1143">EstadoProcessamentoMensagens estadoPretendido)</text><!--MD5=[08b8ddd4cd1224ad3154474961669222]
+class LinhaProducaoDTO--><rect fill="#7ACFF5" height="124.1094" id="LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.5;" width="413" x="1075.06" y="687"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="110" x="1226.56" y="704.457">LinhaProducaoDTO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1076.06" x2="1487.06" y1="712.0938" y2="712.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="200" x="1081.06" y="727.5127">+String IDENTIFICADORLINHAPRODUCAO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="79" x="1081.06" y="741.3486">+String ESTADO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="162" x="1081.06" y="755.1846">+String ULTIMAVEZATUALIZADO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="1076.06" x2="1487.06" y1="761.6016" y2="761.6016"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="199" x="1081.06" y="777.0205">+LinhaProducaoDTO LinhaProducaoDTO(</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="401" x="1081.06" y="790.8564">String identificadorLinhaProducao,String estado, String ultimaVezEstadoAtualizado)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="82" x="1081.06" y="804.6924">+String toString()</text><!--MD5=[288bffab58163169a8d16c57b889bc0c]
+class TransactionalContext--><rect fill="#7ACFF5" height="68.7656" id="TransactionalContext" style="stroke: #000000; stroke-width: 1.5;" width="132" x="85.559" y="714.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="122" x="90.559" y="731.957">TransactionalContext</text><line style="stroke: #000000; stroke-width: 1.5;" x1="86.559" x2="216.559" y1="739.5938" y2="739.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="86.559" x2="216.559" y1="747.5938" y2="747.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="120" x="91.559" y="763.0127">+void beginTransaction()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="70" x="91.559" y="776.8486">+void commit()</text><!--MD5=[b51a2a05984152a9f89da2a9941157d6]
+class LinhaProducaoRepositorio--><rect fill="#7ACFF5" height="68.7656" id="LinhaProducaoRepositorio" style="stroke: #000000; stroke-width: 1.5;" width="280" x="253.559" y="526.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="151" x="318.059" y="543.957">LinhaProducaoRepositorio</text><line style="stroke: #000000; stroke-width: 1.5;" x1="254.559" x2="532.559" y1="551.5938" y2="551.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="254.559" x2="532.559" y1="559.5938" y2="559.5938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="268" x="259.559" y="575.0127">+List&lt;LinhaProducao&gt; findPage(int pageSize,int pagina)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="204" x="259.559" y="588.8486">+void save(LinhaProducao linhaProducao)</text><!--MD5=[3263439dcbd8325e60ff00bbf29b784d]
+class LinhaProducao--><rect fill="#7ACFF5" height="96.4375" id="LinhaProducao" style="stroke: #000000; stroke-width: 1.5;" width="382" x="846.559" y="513"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="86" x="994.559" y="530.457">LinhaProducao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="847.559" x2="1227.559" y1="538.0938" y2="538.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="847.559" x2="1227.559" y1="546.0938" y2="546.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="370" x="852.559" y="561.5127">+boolean alterarEstado(EstadoProcessamentoMensagens estadoPretendido)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="169" x="852.559" y="575.3486">+String obterUltimaVezAtualizado()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="364" x="852.559" y="589.1846">+boolean podeMudarParaEstado(EstadoProcessamentoMensagens estado)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="140" x="852.559" y="603.0205">+LinhaProducaoDTO toDTO()</text><!--MD5=[7829b64950ce38e0487c4015ea331f97]
+class Date--><rect fill="#7ACFF5" height="41.0938" id="Date" style="stroke: #000000; stroke-width: 1.5;" width="32" x="982.559" y="728.5"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="26" x="985.559" y="745.957">Date</text><line style="stroke: #000000; stroke-width: 1.5;" x1="983.559" x2="1013.559" y1="753.5938" y2="753.5938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="983.559" x2="1013.559" y1="761.5938" y2="761.5938"/><!--MD5=[02ddcdab89a21dff8b8b17ba28fc1588]
+reverse link AbstractUI to AlterarEstadoProcessamentoUI--><path d="M603.559,140.656 C603.559,154.726 603.559,168.753 603.559,180.742 " fill="none" id="AbstractUI&lt;-AlterarEstadoProcessamentoUI" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="none" points="596.559,140.244,603.559,120.244,610.559,140.243,596.559,140.244" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[cb357d8c2171ef7bedb4abd5a9c57359]
+link AlterarEstadoProcessamentoUI to AlterarEstadoProcessamentoController--><path d="M603.559,250.241 C603.559,266.407 603.559,286.359 603.559,305.399 " fill="none" id="AlterarEstadoProcessamentoUI-&gt;AlterarEstadoProcessamentoController" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="603.559,310.741,607.559,301.741,603.559,305.741,599.559,301.741,603.559,310.741" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[c401a1b56b49b809e33ebcd45325622d]
+link AlterarEstadoProcessamentoUI to EstadoProcessamentoMensagens--><path d="M527.202,250.041 C391.906,314.263 133.514,461.375 235.559,609 C286.858,683.213 383.202,717.8473 464.445,733.989 " fill="none" id="AlterarEstadoProcessamentoUI-&gt;EstadoProcessamentoMensagens" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="469.774,735.0257,461.7045,729.3792,464.8662,734.07,460.1754,737.2317,469.774,735.0257" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[144d93292ae675915df880ddbf6375ed]
+link AlterarEstadoProcessamentoUI to LinhaProducaoDTO--><path d="M696.606,226.6 C849.326,248.604 1150.37,315.908 1292.56,513 C1330.52,565.619 1328.4,593.208 1316.56,657 C1315.05,665.131 1312.84,673.474 1310.26,681.65 " fill="none" id="AlterarEstadoProcessamentoUI-&gt;LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1308.6,686.716,1315.1953,679.4015,1310.1516,681.9628,1307.5903,676.919,1308.6,686.716" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[78956dd5d60059bf065392bb3a881255]
+link AlterarEstadoProcessamentoController to TransactionalContext--><path d="M435.267,391.281 C282.398,410.864 73.2694,448.726 22.559,513 C-27.6929,576.692 50.3023,662.605 105.1913,710.946 " fill="none" id="AlterarEstadoProcessamentoController-&gt;TransactionalContext" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="109.101,714.3604,104.9521,705.4281,105.3345,711.072,99.6906,711.4544,109.101,714.3604" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="211" x="23.559" y="566.4951">utiliza para atualizar linhas producao</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="420.4827" y="389.2475">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="93.0534" y="703.518">1</text><!--MD5=[eb812afd9cb9d32c287e50ceeec3d258]
+link AlterarEstadoProcessamentoController to LinhaProducaoRepositorio--><path d="M435.341,398.877 C398.696,412.436 364.165,433.217 341.559,465 C328.793,482.948 338.598,504.362 352.99,522.312 " fill="none" id="AlterarEstadoProcessamentoController-&gt;LinhaProducaoRepositorio" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="356.327,526.322,353.6459,516.8451,353.1292,522.4783,347.496,521.9616,356.327,526.322" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="234" x="342.559" y="479.4951">guarda os dados das linhas de produção</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="422.6053" y="413.9127">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="341.5625" y="515.7375">1</text><!--MD5=[4125ba80ceaf63cc548c3d02062de844]
+link AlterarEstadoProcessamentoController to LinhaProducao--><path d="M745.967,435.032 C803.302,459.604 868.547,487.566 922.762,510.801 " fill="none" id="AlterarEstadoProcessamentoController-&gt;LinhaProducao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="927.64,512.892,920.942,505.6714,923.0439,510.9233,917.792,513.0252,927.64,512.892" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="86" x="847.559" y="479.4951">altera o estado</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="757.1439" y="456.6386">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="903.9816" y="502.1399">1</text><!--MD5=[33891b1db8dc5839cf52eef6215f11ae]
+link AlterarEstadoProcessamentoController to EstadoProcessamentoMensagens--><path d="M603.559,435.34 C603.559,505.019 603.559,618.023 603.559,687.396 " fill="none" id="AlterarEstadoProcessamentoController-&gt;EstadoProcessamentoMensagens" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="603.559,692.728,607.559,683.728,603.559,687.728,599.559,683.728,603.559,692.728" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="206" x="604.559" y="566.4951">utiliza para alterar o estado da linha</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="598.2856" y="456.5418">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="596.1106" y="682.0408">1</text><!--MD5=[e2176f2cddc14f34585ffbb390fec667]
+link AlterarEstadoProcessamentoController to LinhaProducaoDTO--><path d="M771.67,388.855 C940.012,407.355 1182.96,445.128 1246.56,513 C1288.36,557.614 1293.49,629.343 1290.4,681.833 " fill="none" id="AlterarEstadoProcessamentoController-&gt;LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1290.08,686.852,1294.6516,678.1285,1290.4022,681.8624,1286.6682,677.613,1290.08,686.852" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[c858aac56a4045904eda9bc566911cdf]
+link LinhaProducaoRepositorio to TransactionalContext--><path d="M349.735,595.683 C307.379,628.238 243.369,677.435 199.633,711.0503 " fill="none" id="LinhaProducaoRepositorio-&gt;TransactionalContext" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="195.466,714.2536,205.0394,711.9405,199.4303,711.2066,200.1642,705.5976,195.466,714.2536" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[810d16af6440eeecdf958ed485c80433]
+link LinhaProducao to EstadoProcessamentoMensagens--><path d="M846.176,604.028 C785.87,618.096 731.481,631.979 718.559,639 C694.992,651.805 672.696,670.667 654.12,689.115 " fill="none" id="LinhaProducao-&gt;EstadoProcessamentoMensagens" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="650.455,692.797,659.6388,689.2392,653.982,689.2529,653.9682,683.5961,650.455,692.797" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="264" x="719.559" y="653.4951">precisa para o processamento de mensagens</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="833.6024" y="602.8897">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="649.0151" y="682.1187">1</text><!--MD5=[6772f69406c0f24b7d38df14854b8275]
+link LinhaProducao to Date--><path d="M1007.01,609.354 C1002.28,618.83 998.117,628.966 995.559,639 C988.371,667.191 990.894,700.816 994.059,723.1913 " fill="none" id="LinhaProducao-&gt;Date" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="994.828,728.3473,997.4561,718.8556,994.0901,723.402,989.5436,720.0361,994.828,728.3473" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="217" x="996.559" y="653.4951">ultima vez que o estado foi atualizado</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="997.367" y="630.7679">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="985.7943" y="717.8201">1</text><!--MD5=[5737fc3b5b560961533ec4607fcb9923]
+link LinhaProducao to LinhaProducaoDTO--><path d="M1175.24,609.099 C1190.78,617.655 1205.64,627.571 1218.56,639 C1232.17,651.049 1243.59,666.776 1252.8,682.518 " fill="none" id="LinhaProducao-&gt;LinhaProducaoDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1255.34,686.955,1254.3456,677.1565,1252.8584,682.6143,1247.4005,681.1271,1255.34,686.955" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[3bed42e74ce5f89d7acd71eb100ced2d]
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    ~ boolean doShow()
+    + String headline()
+}
+
+class AlterarEstadoProcessamentoUI extends AbstractUI {
+    ~ boolean doShow()
+    + String headline()
+}
+
+AlterarEstadoProcessamentoUI ..> AlterarEstadoProcessamentoController
+AlterarEstadoProcessamentoUI ..> EstadoProcessamentoMensagens
+AlterarEstadoProcessamentoUI ..> LinhaProducaoDTO
+
+class AlterarEstadoProcessamentoController {
+    + List<LinhaProducaoDTO> linhasProducao(int pageSize, int pagina)
+    + LinhaProducaoDTO definirLinhaProducao(int opcaoLinhaProd)
+    + List<EstadoProcessamentoMensagens> estadosProcessamento()
+    + boolean escolherEstado(int opcaoEstado)
+    + boolean alterarEstado()
+    + boolean podeEfetuarReprocessamento()
+}
+
+AlterarEstadoProcessamentoController "1" - -> "1" TransactionalContext : utiliza para atualizar linhas producao 
+AlterarEstadoProcessamentoController "*" - -> "1" LinhaProducaoRepositorio : guarda os dados das linhas de produção
+AlterarEstadoProcessamentoController "*" - -> "1" LinhaProducao : altera o estado
+AlterarEstadoProcessamentoController "*" - -> "1" EstadoProcessamentoMensagens : utiliza para alterar o estado da linha 
+
+AlterarEstadoProcessamentoController ..> LinhaProducaoDTO
+
+class TransactionalContext {
+    + void beginTransaction()
+    + void commit()
+}
+
+class LinhaProducaoRepositorio {
+    + List<LinhaProducao> findPage(int pageSize,int pagina)
+    + void save(LinhaProducao linhaProducao)
+}
+
+LinhaProducaoRepositorio ..> TransactionalContext
+
+class LinhaProducao {
+    + boolean alterarEstado(EstadoProcessamentoMensagens estadoPretendido)
+    + String obterUltimaVezAtualizado()
+    + boolean podeMudarParaEstado(EstadoProcessamentoMensagens estado)
+    + LinhaProducaoDTO toDTO()
+}
+
+LinhaProducao "*" - -> "1" EstadoProcessamentoMensagens : precisa para o processamento de mensagens
+LinhaProducao "*" - -> "1" Date : ultima vez que o estado foi atualizado
+
+LinhaProducao ..> LinhaProducaoDTO
+
+enum EstadoProcessamentoMensagens <<enum>>{
+    ATIVO
+    SUSPENSO
+    + {static} boolean podeEfetuarReprocessamento(\nEstadoProcessamentoMensagens estadoPretendido)
+}
+
+class LinhaProducaoDTO {
+    + String IDENTIFICADORLINHAPRODUCAO
+    + String ESTADO
+    + String ULTIMAVEZATUALIZADO
+    + LinhaProducaoDTO LinhaProducaoDTO(\nString identificadorLinhaProducao,String estado, String ultimaVezEstadoAtualizado)
+    + String toString()
+}
+
+@enduml
+
+@startuml CD
+hide footbox
+hide circle
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    ~ boolean doShow()
+    + String headline()
+}
+
+class AlterarEstadoProcessamentoUI extends AbstractUI {
+    ~ boolean doShow()
+    + String headline()
+}
+
+AlterarEstadoProcessamentoUI ..> AlterarEstadoProcessamentoController
+AlterarEstadoProcessamentoUI ..> EstadoProcessamentoMensagens
+AlterarEstadoProcessamentoUI ..> LinhaProducaoDTO
+
+class AlterarEstadoProcessamentoController {
+    + List<LinhaProducaoDTO> linhasProducao(int pageSize, int pagina)
+    + LinhaProducaoDTO definirLinhaProducao(int opcaoLinhaProd)
+    + List<EstadoProcessamentoMensagens> estadosProcessamento()
+    + boolean escolherEstado(int opcaoEstado)
+    + boolean alterarEstado()
+    + boolean podeEfetuarReprocessamento()
+}
+
+AlterarEstadoProcessamentoController "1" - -> "1" TransactionalContext : utiliza para atualizar linhas producao 
+AlterarEstadoProcessamentoController "*" - -> "1" LinhaProducaoRepositorio : guarda os dados das linhas de produção
+AlterarEstadoProcessamentoController "*" - -> "1" LinhaProducao : altera o estado
+AlterarEstadoProcessamentoController "*" - -> "1" EstadoProcessamentoMensagens : utiliza para alterar o estado da linha 
+
+AlterarEstadoProcessamentoController ..> LinhaProducaoDTO
+
+class TransactionalContext {
+    + void beginTransaction()
+    + void commit()
+}
+
+class LinhaProducaoRepositorio {
+    + List<LinhaProducao> findPage(int pageSize,int pagina)
+    + void save(LinhaProducao linhaProducao)
+}
+
+LinhaProducaoRepositorio ..> TransactionalContext
+
+class LinhaProducao {
+    + boolean alterarEstado(EstadoProcessamentoMensagens estadoPretendido)
+    + String obterUltimaVezAtualizado()
+    + boolean podeMudarParaEstado(EstadoProcessamentoMensagens estado)
+    + LinhaProducaoDTO toDTO()
+}
+
+LinhaProducao "*" - -> "1" EstadoProcessamentoMensagens : precisa para o processamento de mensagens
+LinhaProducao "*" - -> "1" Date : ultima vez que o estado foi atualizado
+
+LinhaProducao ..> LinhaProducaoDTO
+
+enum EstadoProcessamentoMensagens <<enum>>{
+    ATIVO
+    SUSPENSO
+    + {static} boolean podeEfetuarReprocessamento(\nEstadoProcessamentoMensagens estadoPretendido)
+}
+
+class LinhaProducaoDTO {
+    + String IDENTIFICADORLINHAPRODUCAO
+    + String ESTADO
+    + String ULTIMAVEZATUALIZADO
+    + LinhaProducaoDTO LinhaProducaoDTO(\nString identificadorLinhaProducao,String estado, String ultimaVezEstadoAtualizado)
+    + String toString()
+}
+
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

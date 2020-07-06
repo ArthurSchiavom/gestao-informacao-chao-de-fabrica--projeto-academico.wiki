@@ -1,0 +1,12 @@
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+
+actor SMM as "Sistema Monitorização de Máquinas"
+participant SYS as ":Sistema"
+
+activate SMM
+SMM -> SYS ++: Envia um pedido para saber o estado das máquinas
+SMM <-- SYS : Fica a saber o estado das máquinas
+deactivate SYS 
+deactivate SMM
+@enduml

@@ -1,0 +1,61 @@
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class ConversaoFicheiroXMLUI {
+    ~ protected doShow()
+    + String headline()
+}
+
+ConversaoFicheiroXMLUI ..> ConversaoFicheiroXMLController
+ConversaoFicheiroXMLUI ..> FormatoConversao
+
+class ConversaoFicheiroXMLController {
+    + String fetchCurrentWorkingDirectory()
+    + boolean ficheiroIsValido(String pathParaFicheiro)
+    + List<FormatoConversao> formatosConversao()
+    + void escolherFormatoConversao(int opcaoFormato)
+    + boolean converter()
+}
+
+ConversaoFicheiroXMLController "*" --> "1" File : utiliza para converter um
+ConversaoFicheiroXMLController "*" --> "1" FormatoConversao : utiliza para converter
+
+ConversaoFicheiroXMLController ..> ConversorXML
+ConversaoFicheiroXMLController ..> System
+ConversaoFicheiroXMLController ..> ConversorXMLFactory
+
+class System {
+    + String getProperty()
+}
+
+class File {
+    + boolean isFile()
+}
+
+enum FormatoConversao <<enum>>{
+    HTML_A
+    HTML_B
+    HTML_C
+    TXT_A
+    TXT_B
+    TXT_C
+    JSON_A
+    JSON_B
+    JSON_C
+}
+
+class ConversorXMLFactory {
+    - {static} String EXTENSAO_HTML
+    - {static} String EXTENSAO_JSON
+    - {static} String EXTENSAO_TXT
+    + {static} ConversorXML getEstrategiaConversao(FormatoConversao formato)
+}
+
+ConversorXMLFactory ..> ConversorXML
+ConversorXMLFactory ..> FormatoConversao
+
+class ConversorXML <<interface>> {
+    ~ boolean converter(File file)
+}
+
+ConversorXML ..> File
+@enduml

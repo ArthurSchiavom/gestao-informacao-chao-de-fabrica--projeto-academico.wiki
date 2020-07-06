@@ -1,0 +1,125 @@
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+
+actor SMM as "Sistema Monitorização de Máquinas"
+participant BRD as ":BroadcastHelloService"
+participant VRS as "version:Version"
+participant SCKT as "socket:DatagramSocket"
+participant HLLOMSG as "helloMsg:HelloMessage"
+participant IDMAQUINA1 as "idMaquinaHello:IdMaquina"
+participant RAWDATA1 as "rawDataHello:RawData"
+participant MSGDATA1 as "msgDataHello:MessageData"
+participant DTALNTH1 as "dataLengthHello:DataLength"
+participant INETADDRESS1 as "broadcastToEveryone:INetAddress"
+participant MSGUDP1 as "mensagemUDP:MensagemUDP"
+participant SYSTEM as "System"
+participant UDPACKET as "udpPacket:DatagramPacket"
+participant RCVACK as "acknowledgmentService\n:ReceiveAcknowledgmentService"
+participant RCVMSG as "mensagem:BroadcastAcknowledge"
+participant ACKTHR as "acknowledgeThread:Thread"
+participant MSGUDP2 as "mensagemUDPack:MensagemUDP"
+participant MSGDATA2 as "msgDataAck:MessageData"
+participant DTALNTH2 as "dataLengthAck:DataLength"
+participant RAWDATA2 as "rawDataAck:RawData"
+participant INTEGER as "Integer"
+participant IDMAQUINA2 as "idMaquina:IdMaquina"
+participant CDFAB_ as "ChaoDeFabrica"
+participant CDFAB as "chaoDeFabrica\n:ChaoDeFabrica"
+participant LINEPROD as "linhaProducao:LinhaProducao"
+participant MACHINE as "maquina:Maquina"
+
+activate SMM
+SMM -> BRD ++: Envia um pedido para saber o estado das máquinas
+    BRD --> VRS **: create(0)
+    BRD --> SCKT **: create()
+    BRD -> SCKT ++: setBroadcast(true)
+    deactivate SCKT
+    loop Para sempre até o utilizador acabar
+        BRD --> HLLOMSG **: create(version, PORT)
+            HLLOMSG --> IDMAQUINA1 **: create(0)
+            HLLOMSG --> RAWDATA1 **: create("")
+            HLLOMSG --> MSGDATA1 **: create(rawDataHello)
+                MSGDATA1 -> RAWDATA1 ++: size = byteArraySize()
+                deactivate RAWDATA1
+                MSGDATA1 --> DTALNTH1 **: create(size)
+            HLLOMSG -> INETADDRESS1 **: getByName("255.255.255.255")
+            HLLOMSG -> MSGUDP1 **: super(version, HELLO, idMaquinaHello, msgDataHello, broadcastToEveryone, port)
+                MSGUDP1 -> VRS ++: value()
+                deactivate VRS
+                MSGUDP1 -> IDMAQUINA1 ++: leastSignificativeByte()
+                deactivate IDMAQUINA1
+                MSGUDP1 -> IDMAQUINA1 ++: mostSignificativeByte()
+                deactivate IDMAQUINA1
+                MSGUDP1 -> DTALNTH1 ++: leastSignificativeByte()
+                deactivate DTALNTH1
+                MSGUDP1 -> DTALNTH1 ++: mostSignificativeByte()
+                deactivate DTALNTH1
+                MSGUDP1 -> DTALNTH1 ++: lengthHello = length()
+                deactivate DTALNTH1
+                MSGUDP1 -> RAWDATA1 ++: byteArrayHello = toByteArray()
+                deactivate RAWDATA1
+                MSGUDP1 -> SYSTEM ++: arrayCopy(byteArrayHello, 0, dados, 6, lengthHello)
+                deactivate SYSTEM
+                MSGUDP1 --> UDPACKET **: create(dados, length, address, port)
+                deactivate UDPACKET
+        BRD -> HLLOMSG ++: udpPacket = getUdpPacket()
+        deactivate HLLOMSG
+        BRD -> SCKT ++: send(udpPacket)
+        deactivate SCKT
+        loop Para cada resposta que for obtida da mensagem broadcast enquanto o timeout não acaba
+            BRD -> SCKT ++: setSoTimeout(TIMEOUT)
+            deactivate SCKT
+            BRD -> SCKT ++: receive(udpPacket)
+            deactivate SCKT
+            BRD --> RCVACK **: create(udpPacket)
+                RCVACK --> RCVMSG **: create(packet)
+                    RCVMSG --> MSGUDP2 **: super(packet)
+            BRD --> ACKTHR **: create(acknowledgmentService)
+            BRD -> ACKTHR ++: start()
+                ACKTHR -> RCVACK ++: run()
+            deactivate ACKTHR
+                RCVACK -> RCVMSG ++: idLinhaProducao = getLinhaProducao()
+                    RCVMSG -> MSGUDP2 ++: msgDataAck = getMessageData()
+                        MSGUDP2 --> MSGDATA2 **: create(udpPacket.data)
+                            MSGDATA2 --> DTALNTH2 **: create(data)
+                            MSGDATA2 --> RAWDATA2 **: create(data)
+                    deactivate MSGUDP2
+                    RCVMSG -> RAWDATA2 ++: textContext = getTextContext()
+                    deactivate RAWDATA2
+                    RCVMSG -> INTEGER ++: valueOf(textContext)
+                    deactivate INTEGER
+                deactivate RCVMSG
+                deactivate UDPACKET
+                RCVACK -> RCVMSG ++: idMaquina = getIdMaquina()
+                    RCVMSG -> IDMAQUINA2 **: create(data)
+                deactivate RCVMSG
+                RCVACK -> CDFAB_ ++: chaoDeFabrica = getInstance()
+                deactivate CDFAB_
+                RCVACK -> CDFAB ++: verificarQueListaProducaoExiste(idLinhaProducao)
+                deactivate CDFAB
+                RCVACK -> CDFAB ++: linhaProducao = procurarPorLinhaProducao(idLinhaProducao)
+                deactivate CDFAB
+                RCVACK -> LINEPROD ++: maquinaExiste(idMaquina)
+                deactivate LINEPROD
+                RCVACK -> RCVMSG ++: codigo = getCodigo()
+                deactivate RCVMSG
+                RCVACK -> LINEPROD ++: atualizarMaquina(idMaquina, codigo)
+                    LINEPROD -> LINEPROD ++: maquina = procurarPorMaquina(idMaquina)
+                    deactivate LINEPROD
+                    LINEPROD -> MACHINE ++: atualizarEstado(estado) 
+                    deactivate MACHINE
+                    note right
+                    o estado depende do codigo enviado 
+                    end note
+                deactivate LINEPROD
+            deactivate RCVACK
+        end loop
+        note over BRD
+        Dorme durante 30 segundos e depois repete isto tudo
+        end note
+    end loop
+SMM <-- BRD : Mostra o estado das máquinas
+deactivate BRD 
+deactivate SMM
+@enduml
+@enduml

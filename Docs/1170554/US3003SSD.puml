@@ -1,0 +1,12 @@
+@startuml US3003SSD
+!include ../Assets/Stylesheet.puml
+actor GEST as "Gestor de Chão de Fábrica"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: Inicia o processo de especificação de\num novo depósito
+GEST <-- SYS --: Solicita os dados necessários(e.g. código, descrição)
+GEST -> SYS ++: introduz os dados necessários
+GEST <-- SYS --: Regista o novo depósito\ne informa o Gestor do sucesso da operação
+deactivate GEST
+@enduml

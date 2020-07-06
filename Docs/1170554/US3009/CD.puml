@@ -1,0 +1,73 @@
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    ~ boolean doShow()
+    + String headline()
+}
+
+class AlterarEstadoProcessamentoUI extends AbstractUI {
+    ~ boolean doShow()
+    + String headline()
+}
+
+AlterarEstadoProcessamentoUI ..> AlterarEstadoProcessamentoController
+AlterarEstadoProcessamentoUI ..> EstadoProcessamentoMensagens
+AlterarEstadoProcessamentoUI ..> LinhaProducaoDTO
+
+class AlterarEstadoProcessamentoController {
+    + List<LinhaProducaoDTO> linhasProducao(int pageSize, int pagina)
+    + LinhaProducaoDTO definirLinhaProducao(int opcaoLinhaProd)
+    + List<EstadoProcessamentoMensagens> estadosProcessamento()
+    + boolean escolherEstado(int opcaoEstado)
+    + boolean alterarEstado()
+    + boolean podeEfetuarReprocessamento()
+}
+
+AlterarEstadoProcessamentoController "1" --> "1" TransactionalContext : utiliza para atualizar linhas producao 
+AlterarEstadoProcessamentoController "*" --> "1" LinhaProducaoRepositorio : guarda os dados das linhas de produção
+AlterarEstadoProcessamentoController "*" --> "1" LinhaProducao : altera o estado
+AlterarEstadoProcessamentoController "*" --> "1" EstadoProcessamentoMensagens : utiliza para alterar o estado da linha 
+
+AlterarEstadoProcessamentoController ..> LinhaProducaoDTO
+
+class TransactionalContext {
+    + void beginTransaction()
+    + void commit()
+}
+
+class LinhaProducaoRepositorio {
+    + List<LinhaProducao> findPage(int pageSize,int pagina)
+    + void save(LinhaProducao linhaProducao)
+}
+
+LinhaProducaoRepositorio ..> TransactionalContext
+
+class LinhaProducao {
+    + boolean alterarEstado(EstadoProcessamentoMensagens estadoPretendido)
+    + String obterUltimaVezAtualizado()
+    + boolean podeMudarParaEstado(EstadoProcessamentoMensagens estado)
+    + LinhaProducaoDTO toDTO()
+}
+
+LinhaProducao "*" --> "1" EstadoProcessamentoMensagens : precisa para o processamento de mensagens
+LinhaProducao "*" --> "1" Date : ultima vez que o estado foi atualizado
+
+LinhaProducao ..> LinhaProducaoDTO
+
+enum EstadoProcessamentoMensagens <<enum>>{
+    ATIVO
+    SUSPENSO
+    + {static} boolean podeEfetuarReprocessamento(\nEstadoProcessamentoMensagens estadoPretendido)
+}
+
+class LinhaProducaoDTO {
+    + String IDENTIFICADORLINHAPRODUCAO
+    + String ESTADO
+    + String ULTIMAVEZATUALIZADO
+    + LinhaProducaoDTO LinhaProducaoDTO(\nString identificadorLinhaProducao,String estado, String ultimaVezEstadoAtualizado)
+    + String toString()
+}
+
+@enduml

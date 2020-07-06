@@ -1,0 +1,248 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="3478px" preserveAspectRatio="none" style="width:961px;height:3478px;background:#FFFFFE;" version="1.1" viewBox="0 0 961 3478" width="961px" zoomAndPan="magnify"><defs/><g><ellipse cx="641.0829" cy="2593.3166" fill="#7ACFF5" rx="134.5829" ry="29.3166" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="248" x="517.0829" y="2598.6213">US1004 - Bootstrap de matérias primas</text><ellipse cx="641.1398" cy="2696.428" fill="#7ACFF5" rx="177.6398" ry="37.928" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="338" x="472.1398" y="2701.7326">US1005 - Bootstrap de categorias de matérias primas</text><ellipse cx="641.0948" cy="2794.719" fill="#7ACFF5" rx="114.0948" ry="25.219" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="204" x="539.0948" y="2800.0237">US1006 - Bootstrap de produtos</text><ellipse cx="640.8945" cy="2880.6789" fill="#7ACFF5" rx="116.3945" ry="25.6789" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="209" x="536.3945" y="2885.9836">US1007 - Bootstrap de máquinas</text><ellipse cx="641.0214" cy="2972.3043" fill="#7ACFF5" rx="144.5214" ry="31.3043" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="269" x="506.5214" y="2977.609">US1008 - Bootstrap de linhas de produção</text><ellipse cx="640.8945" cy="3064.6789" fill="#7ACFF5" rx="116.3945" ry="25.6789" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="209" x="536.3945" y="3069.9836">US1009 - Bootstrap de depósitos</text><ellipse cx="640.9317" cy="3177.6863" fill="#7ACFF5" rx="251.4317" ry="52.6863" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="489" x="396.4317" y="3182.991">US1010 - Elaborar um documento XSD para validar a exportação do UC 2007</text><ellipse cx="640.8881" cy="3299.4776" fill="#7ACFF5" rx="157.8881" ry="33.9776" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="297" x="492.3881" y="3304.7823">US1011 - Simular o funcionamento da máquina</text><ellipse cx="641.2203" cy="3418.3441" fill="#7ACFF5" rx="234.7203" ry="49.3441" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="455" x="413.7203" y="3423.6488">US1012 - Pedidos de Monitorização de estado no simulador de máquina</text><ellipse cx="641.1676" cy="1361.7335" fill="#7ACFF5" rx="151.6676" ry="32.7335" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="284" x="499.1676" y="1367.0382">US2001 - Registar matéria prima no catálogo</text><ellipse cx="641.0573" cy="1462.7115" fill="#7ACFF5" rx="154.0573" ry="33.2115" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="289" x="496.5573" y="1468.0162">US2002 - Registar categoria de matéria prima</text><ellipse cx="641.2384" cy="1568.3477" fill="#7ACFF5" rx="174.7384" ry="37.3477" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="332" x="475.2384" y="1573.6524">US2003 - Consultar produtos sem ficha de produção</text><ellipse cx="640.9415" cy="1671.2883" fill="#7ACFF5" rx="136.9415" ry="29.7883" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="253" x="514.4415" y="1676.593">US2005 - Importar catálogo de produtos</text><ellipse cx="641.0257" cy="1766.5051" fill="#7ACFF5" rx="135.5257" ry="29.5051" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="250" x="516.0257" y="1771.8098">US2004 - Especificar ficha de produção</text><ellipse cx="641.1118" cy="1860.7224" fill="#7ACFF5" rx="134.1118" ry="29.2224" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="247" x="517.6118" y="1866.0271">US2006 - Registar produto no catálogo</text><ellipse cx="640.9507" cy="1971.4901" fill="#7ACFF5" rx="222.9507" ry="46.9901" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="431" x="425.4507" y="1976.7948">US2007 - Exportar para ficheiro XML informação do chão de Fábrica</text><ellipse cx="641.1398" cy="2091.428" fill="#7ACFF5" rx="177.6398" ry="37.928" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="338" x="472.1398" y="2096.7326">US2009 - Importar Ordens Produção de Ficheiro CSV</text><ellipse cx="641.1795" cy="2205.4359" fill="#7ACFF5" rx="192.6795" ry="40.9359" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="369" x="456.6795" y="2210.7406">US2010 - Introduzir manualmente uma ordem de produção</text><ellipse cx="640.7613" cy="2344.2523" fill="#7ACFF5" rx="301.7613" ry="62.7523" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="591" x="345.2613" y="2349.5569">US2011 - Consultar Ordens de Produção e os detalhes de uma ordem de produção individual</text><ellipse cx="640.9199" cy="2485.384" fill="#7ACFF5" rx="202.4199" ry="42.884" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="389" x="446.4199" y="2490.6887">US2012 - Consultar Ordens de Produção de uma encomenda</text><ellipse cx="641.0042" cy="607.5008" fill="#7ACFF5" rx="100.5042" ry="22.5008" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="174" x="554.0042" y="612.8055">US3001 - Registar máquina</text><ellipse cx="641.0257" cy="694.5051" fill="#7ACFF5" rx="135.5257" ry="29.5051" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="250" x="516.0257" y="699.8098">US3002 - Especificar linha de produção</text><ellipse cx="640.8069" cy="786.6614" fill="#7ACFF5" rx="123.8069" ry="27.1614" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="225" x="528.3069" y="791.9661">US3003 - Especificar novo depósito</text><ellipse cx="641.1121" cy="890.4224" fill="#7ACFF5" rx="195.1121" ry="41.4224" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="374" x="454.1121" y="895.7271">US3004 - Associar ficheiro de configuração a uma máquina</text><ellipse cx="640.772" cy="1004.6544" fill="#7ACFF5" rx="173.772" ry="37.1544" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="330" x="475.772" y="1009.9591">US3005 - Consultar Notificações de Erros por Tratar</text><ellipse cx="641.0856" cy="1118.6171" fill="#7ACFF5" rx="196.0856" ry="41.6171" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="376" x="453.0856" y="1123.9218">US3006 - Arquivar Notificações de Erros de Processamento</text><ellipse cx="641.2203" cy="1244.3441" fill="#7ACFF5" rx="234.7203" ry="49.3441" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="455" x="413.7203" y="1249.6488">US3007 - Consultar notificações de erros de processamento arquivados</text><ellipse cx="641.1814" cy="323.7363" fill="#7ACFF5" rx="309.1814" ry="64.2363" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="606" x="338.1814" y="329.041">US4001 - Importar(de forma concorrente) mensagens em ficheiros de texto para processamento</text><ellipse cx="641.2235" cy="486.4447" fill="#7ACFF5" rx="305.2235" ry="63.4447" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="598" x="342.2235" y="491.7494">US4002 - Recolha de mensagens gerados por máquinas numa determinada linha de produção</text><ellipse cx="640.7878" cy="180.4576" fill="#7ACFF5" rx="207.7878" ry="43.9576" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="400" x="440.7878" y="185.7623">US5001 - Efetuar o processamento das mensagens disponiveis</text><ellipse cx="640.9915" cy="54.5983" fill="#7ACFF5" rx="220.9915" ry="46.5983" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="427" x="427.4915" y="59.903">US6001 - Monitorizar o estado das máquinas por linha de Produção</text><!--MD5=[ec6778b8b0b1548e6f677dde2116b0c9]
+entity GDPROD--><ellipse cx="139" cy="1830" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.5;"/><path d="M139,1838 L139,1865 M126,1846 L152,1846 M139,1865 L126,1880 M139,1865 L152,1880 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="128" x="75" y="1897.0332">Gestor de Produção</text><!--MD5=[47c40f90530116b66a9edfe3dd344500]
+entity GDPROJ--><ellipse cx="139" cy="2942" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.5;"/><path d="M139,2950 L139,2977 M126,2958 L152,2958 M139,2977 L126,2992 M139,2977 L152,2992 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="112" x="83" y="3009.0332">Gestor de Projeto</text><!--MD5=[e4f414f70dc9b8614c53860e79ac1c2e]
+entity GDC--><ellipse cx="139" cy="860" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.5;"/><path d="M139,868 L139,895 M126,876 L152,876 M139,895 L126,910 M139,895 L152,910 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="173" x="52.5" y="927.0332">Gestor de Chão de Fábrica</text><!--MD5=[7f7cb2884350bbb9064e2b9aa80e2129]
+entity SCM--><ellipse cx="139" cy="375" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.5;"/><path d="M139,383 L139,410 M126,391 L152,391 M139,410 L126,425 M139,410 L152,425 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="157" x="60.5" y="442.0332">Serviço de Comunicação</text><!--MD5=[39f797603c0d6f36f6ab093c400acc22]
+entity SPM--><ellipse cx="139" cy="150" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.5;"/><path d="M139,158 L139,185 M126,166 L152,166 M139,185 L126,200 M139,185 L152,200 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="266" x="6" y="217.0332">Serviço de Processamento de Mensagens</text><!--MD5=[0a662dfa15b882f41da014e958882673]
+entity SMM--><ellipse cx="139" cy="24" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.5;"/><path d="M139,32 L139,59 M126,40 L152,40 M139,59 L126,74 M139,59 L152,74 " fill="none" style="stroke: #000000; stroke-width: 1.5;"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="253" x="12.5" y="91.0332">Sistema de Monitorização das Máquinas</text><!--MD5=[379e31ee3c6a3f79b2f2c827d0a2f7c2]
+link GDPROJ to US1004--><path d="M150.845,2932.333 C172.373,2860.961 227.678,2712.853 332,2641.5 C381.431,2607.691 445.678,2594.142 502.696,2589.655 " fill="none" id="GDPROJ-&gt;US1004" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="507.838,2589.273,498.5658,2585.9525,502.8518,2589.6444,499.1599,2593.9304,507.838,2589.273" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[d1a6e03aa99f9535dad3d56abe770dbf]
+link GDPROJ to US1005--><path d="M163.14,2932.216 C194.517,2881.55 255.521,2795.94 332,2752.5 C372.125,2729.709 419.514,2715.876 464.935,2707.566 " fill="none" id="GDPROJ-&gt;US1005" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="469.892,2706.679,460.3286,2704.3251,464.97,2707.5588,461.7363,2712.2003,469.892,2706.679" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[d6bad59c5d7b6ba2e74ccafb2f862c8a]
+link GDPROJ to US1006--><path d="M184.103,2932.192 C220.868,2901.013 276.09,2859.557 332,2837.5 C392.209,2813.747 463.57,2802.811 522.435,2797.896 " fill="none" id="GDPROJ-&gt;US1006" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="527.73,2797.468,518.436,2794.2089,522.7464,2797.8723,519.083,2802.1827,527.73,2797.468" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[4df16fd611ecb39885240e0b347e2045]
+link GDPROJ to US1007--><path d="M195.083,2956.708 C233.265,2946.189 285.419,2932.666 332,2923.5 C397.954,2910.522 472.604,2899.997 531.893,2892.608 " fill="none" id="GDPROJ-&gt;US1007" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="536.856,2891.993,527.4327,2889.1292,531.8939,2892.6074,528.4157,2897.0686,536.856,2891.993" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[23c51b713ed5f8d633b36e244b9bbc31]
+link GDPROJ to US1008--><path d="M195.419,2972.5 C266.305,2972.5 391.812,2972.5 491.438,2972.5 " fill="none" id="GDPROJ-&gt;US1008" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="496.461,2972.5,487.461,2968.5,491.461,2972.5,487.461,2976.5,496.461,2972.5" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[fd17f8884422f53730436b67b8ea6eb6]
+link GDPROJ to US1009--><path d="M195.083,2988.292 C233.265,2998.811 285.419,3012.334 332,3021.5 C397.954,3034.478 472.604,3045.003 531.893,3052.392 " fill="none" id="GDPROJ-&gt;US1009" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="536.856,3053.007,528.4157,3047.9314,531.8939,3052.3926,527.4327,3055.8708,536.856,3053.007" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[d02fc67061735416aa6872b8dc10ad5d]
+link GDPROJ to US1010--><path d="M186.151,3012.787 C223.205,3043.107 277.819,3083.425 332,3107.5 C365.451,3122.364 402.398,3134.236 438.745,3143.665 " fill="none" id="GDPROJ-&gt;US1010" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="443.636,3144.92,435.9124,3138.8089,438.7929,3143.6774,433.9243,3146.5579,443.636,3144.92" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[270939645780f0f5d7aa72dc7c829fd6]
+link GDPROJ to US1011--><path d="M155.86,3012.678 C182.375,3074.157 241.838,3190.435 332,3247.5 C375.193,3274.838 428.337,3289.094 478.247,3296.195 " fill="none" id="GDPROJ-&gt;US1011" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="483.377,3296.901,475.0075,3291.7096,478.4238,3296.2183,473.9151,3299.6347,483.377,3296.901" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[db69c718228b4afb03494e6b2ecfff33]
+link GDPROJ to US1012--><path d="M148.337,3012.721 C166.766,3091.014 218.639,3263.875 332,3351.5 C358.411,3371.9147 389.723,3386.4046 422.101,3396.6342 " fill="none" id="GDPROJ-&gt;US1012" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="426.885,3398.1128,419.4684,3391.6326,422.1082,3396.6357,417.105,3399.2755,426.885,3398.1128" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[2359093ae681891798e542d754612902]
+link GDPROD to US2001--><path d="M144.47,1820.22 C156.653,1731.09 198.989,1516.8 332,1412.5 C375.074,1378.72 432.097,1363.66 485.36,1357.8 " fill="none" id="GDPROD-&gt;US2001" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="490.502,1357.26,481.1347,1354.218,485.5291,1357.7802,481.967,1362.1746,490.502,1357.26" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[75b047693fc9ee4c225110706b526282]
+link GDPROD to US2002--><path d="M149.831,1820.29 C170.146,1746.4 224.151,1589.64 332,1513.5 C375.215,1482.99 430.248,1468.33 481.806,1461.87 " fill="none" id="GDPROD-&gt;US2002" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="486.784,1461.27,477.3704,1458.3745,481.8199,1461.8677,478.3267,1466.3172,486.784,1461.27" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[0924779a44122e2a0fea15340bf0067b]
+link GDPROD to US2003--><path d="M160.83,1820.08 C190.889,1766.14 251.746,1671.94 332,1624.5 C372.289,1600.69 420.323,1586.56 466.334,1578.29 " fill="none" id="GDPROD-&gt;US2003" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="471.355,1577.41,461.7994,1575.0247,466.4302,1578.2736,463.1812,1582.9044,471.355,1577.41" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[a41f31696bb5ce91120f85f5256bee32]
+link GDPROD to US2004--><path d="M203.281,1843.98 C240.581,1834.59 288.788,1823.03 332,1814.5 C393.845,1802.29 463.178,1791.26 520.379,1782.85 " fill="none" id="GDPROD-&gt;US2004" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="525.525,1782.1,516.0413,1779.4432,520.5775,1782.8229,517.1979,1787.3591,525.525,1782.1" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[371c18fc0b93320769de87a8bc975e27]
+link GDPROD to US2005--><path d="M182.032,1820.25 C218.646,1787.63 274.719,1743.31 332,1719.5 C385.25,1697.36 447.537,1685.34 502.109,1678.84 " fill="none" id="GDPROD-&gt;US2005" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="507.366,1678.23,497.9639,1675.2972,502.3995,1678.808,498.8887,1683.2436,507.366,1678.23" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[2155bc180a9b58c0cb9c8c6ef95b54c9]
+link GDPROD to US2006--><path d="M203.072,1860.5 C277.675,1860.5 404.057,1860.5 501.762,1860.5 " fill="none" id="GDPROD-&gt;US2006" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="506.978,1860.5,497.978,1856.5,501.978,1860.5,497.978,1864.5,506.978,1860.5" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[4dc8c3071fa006001ca48f49ba716d01]
+link GDPROD to US2007--><path d="M203.431,1876.62 C240.781,1885.97 288.989,1897.77 332,1907.5 C377.871,1917.88 427.732,1928.51 473.708,1938.06 " fill="none" id="GDPROD-&gt;US2007" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="478.718,1939.1,470.7172,1933.3565,473.8221,1938.0851,469.0934,1941.19,478.718,1939.1" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[9778eeaae26e9e29f689def6c76115ec]
+link GDPROD to US2009--><path d="M171.769,1900.75 C206.526,1941.79 266.135,2003.92 332,2036.5 C373.692,2057.12 421.953,2070.1 467.724,2078.24 " fill="none" id="GDPROD-&gt;US2009" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="472.717,2079.11,464.5385,2073.6225,467.7914,2078.2505,463.1634,2081.5034,472.717,2079.11" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[7c3d678bf5afd6431c45d347f2e671a2]
+link GDPROD to US2010--><path d="M154.863,1900.64 C180.558,1964.05 239.581,2086.47 332,2147.5 C366.904,2170.55 408.62,2184.99 449.908,2193.91 " fill="none" id="GDPROD-&gt;US2010" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="454.941,2194.97,446.9563,2189.2042,450.0479,2193.9415,445.3106,2197.0331,454.941,2194.97" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[62734d4f89afcd0e2014e35ccfbcdd63]
+link GDPROD to US2011--><path d="M147.362,1900.7 C164.456,1982.23 214.672,2167.54 332,2264.5 C351.463,2280.58 373.794,2293.48 397.347,2303.8 " fill="none" id="GDPROD-&gt;US2011" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="402.074,2305.83,395.3812,2298.6046,397.4793,2303.858,392.226,2305.9561,402.074,2305.83" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[0e3c483f8788c212de02022d4cf97161]
+link GDPROD to US2012--><path d="M140.715,1900.68 C144.881,2004.82 171.245,2285.13 332,2425.5 C361.258,2451.05 398.109,2467.02 436.055,2476.766 " fill="none" id="GDPROD-&gt;US2012" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="441.172,2478.041,433.4075,2471.9819,436.3206,2476.831,431.4715,2479.7441,441.172,2478.041" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[513d80a887e9d80b6dcf16a6192229fb]
+link GDC to US3001--><path d="M159.178,850.18 C188.099,794.29 248.504,694.82 332,647.5 C394.396,612.14 475.1,602.72 538.243,601.84 " fill="none" id="GDC-&gt;US3001" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="543.526,601.78,534.4853,597.8728,538.5263,601.8314,534.5676,605.8724,543.526,601.78" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[755ff7da58d5c4e61609e95575f12be2]
+link GDC to US3002--><path d="M179.499,850.24 C215.808,815.81 272.833,767.91 332,742.5 C385.35,719.59 448.081,707.45 502.958,701.08 " fill="none" id="GDC-&gt;US3002" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="508.244,700.48,498.8511,697.5179,503.2757,701.0425,499.7511,705.4671,508.244,700.48" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[33c0c48d2513faa76d2bcd8631768369]
+link GDC to US3003--><path d="M225.742,861.08 C258.668,850.6 296.79,839.43 332,831.5 C394.944,817.32 466.171,806.58 524.264,799.15 " fill="none" id="GDC-&gt;US3003" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="529.488,798.49,520.0555,795.6566,524.5279,799.1204,521.0641,803.5928,529.488,798.49" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[9777ec35142c878bea3e41e6edd24377]
+link GDC to US3004--><path d="M225.669,890.5 C284.739,890.5 365.783,890.5 440.536,890.5 " fill="none" id="GDC-&gt;US3004" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="445.907,890.5,436.907,886.5,440.907,890.5,436.907,894.5,445.907,890.5" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[3b1268516e2b3a52ba81518baee6f005]
+link GDC to US3005--><path d="M225.881,919.33 C258.822,929.74 296.92,941.01 332,949.5 C384.423,962.19 442.517,973.3 493.996,982.16 " fill="none" id="GDC-&gt;US3005" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="498.957,983.01,490.7642,977.5439,494.0292,982.1634,489.4097,985.4283,498.957,983.01" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[dd74071a0a5bfdbed1f0acfd9fcd8125]
+link GDC to US3006--><path d="M173.832,930.79 C209.145,970.04 268.194,1028.24 332,1059.5 C370.722,1078.47 414.963,1091.35 457.603,1100.09 " fill="none" id="GDC-&gt;US3006" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="462.526,1101.08,454.4948,1095.3791,457.6248,1100.0912,452.9127,1103.2211,462.526,1101.08" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[dae6b3b1c9766c0c156fee89cf8766da]
+link GDC to US3007--><path d="M155.169,930.59 C181.201,993.66 240.57,1115.26 332,1177.5 C360.348,1196.8 393.275,1210.66 426.839,1220.6 " fill="none" id="GDC-&gt;US3007" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="431.795,1222.04,424.2663,1215.6903,426.9931,1220.6466,422.0368,1223.3734,431.795,1222.04" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[5e3972852ea4a9882a87fe14e1d0203f]
+link SCM to US4001--><path d="M217.576,392.78 C265.295,384.95 329.356,374.45 393.143,363.98 " fill="none" id="SCM-&gt;US4001" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="398.128,363.17,388.5984,360.6825,393.1942,363.9809,389.8958,368.5766,398.128,363.17" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[9cc390e9e12032a59e6b5322d37df339]
+link SCM to US4002--><path d="M217.576,418.07 C265.696,425.86 330.433,436.35 394.751,446.77 " fill="none" id="SCM-&gt;US4002" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="399.777,447.58,391.5342,442.1897,394.8416,446.7789,390.2524,450.0863,399.777,447.58" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[05f21baecf030a1bf4c85adc31045cb1]
+link SPM to US5001--><path d="M272.023,180.5 C319.672,180.5 374.739,180.5 427.523,180.5 " fill="none" id="SPM-&gt;US5001" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="432.624,180.5,423.624,176.5,427.624,180.5,423.624,184.5,432.624,180.5" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[bb4c03a4f9bc0408514fc75aa292c846]
+link SMM to US6001--><path d="M265.526,54.5 C310.833,54.5 363.462,54.5 414.695,54.5 " fill="none" id="SMM-&gt;US6001" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="419.968,54.5,410.968,50.5,414.968,54.5,410.968,58.5,419.968,54.5" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[0d494365758dab6d37babadebab1c7fd]
+@startuml DUC
+!includesub Stylesheet.puml!NOAUTONUMBER
+usecase US1004 as "US1004 - Bootstrap de matérias primas"
+usecase US1005 as "US1005 - Bootstrap de categorias de matérias primas"
+usecase US1006 as "US1006 - Bootstrap de produtos"
+usecase US1007 as "US1007 - Bootstrap de máquinas"
+usecase US1008 as "US1008 - Bootstrap de linhas de produção"
+usecase US1009 as "US1009 - Bootstrap de depósitos"
+usecase US1010 as "US1010 - Elaborar um documento XSD para validar a exportação do UC 2007"
+usecase US1011 as "US1011 - Simular o funcionamento da máquina"
+usecase US1012 as "US1012 - Pedidos de Monitorização de estado no simulador de máquina"
+
+usecase US2001 as "US2001 - Registar matéria prima no catálogo"
+usecase US2002 as "US2002 - Registar categoria de matéria prima"
+usecase US2003 as "US2003 - Consultar produtos sem ficha de produção"
+usecase US2005 as "US2005 - Importar catálogo de produtos"
+usecase US2004 as "US2004 - Especificar ficha de produção"
+usecase US2006 as "US2006 - Registar produto no catálogo"
+usecase US2007 as "US2007 - Exportar para ficheiro XML informação do chão de Fábrica"
+usecase US2009 as "US2009 - Importar Ordens Produção de Ficheiro CSV"
+usecase US2010 as "US2010 - Introduzir manualmente uma ordem de produção"
+usecase US2011 as "US2011 - Consultar Ordens de Produção e os detalhes de uma ordem de produção individual"
+usecase US2012 as "US2012 - Consultar Ordens de Produção de uma encomenda"
+
+usecase US3001 as "US3001 - Registar máquina"
+usecase US3002 as "US3002 - Especificar linha de produção"
+usecase US3003 as "US3003 - Especificar novo depósito"
+usecase US3004 as "US3004 - Associar ficheiro de configuração a uma máquina"
+usecase US3005 as "US3005 - Consultar Notificações de Erros por Tratar"
+usecase US3006 as "US3006 - Arquivar Notificações de Erros de Processamento"
+usecase US3007 as "US3007 - Consultar notificações de erros de processamento arquivados"
+
+usecase US4001 as "US4001 - Importar(de forma concorrente) mensagens em ficheiros de texto para processamento"
+usecase US4002 as "US4002 - Recolha de mensagens gerados por máquinas numa determinada linha de produção"
+
+usecase US5001 as "US5001 - Efetuar o processamento das mensagens disponiveis"
+
+usecase US6001 as "US6001 - Monitorizar o estado das máquinas por linha de Produção"
+
+actor "Gestor de Produção" as GDPROD
+actor "Gestor de Projeto" as GDPROJ
+actor "Gestor de Chão de Fábrica" as GDC
+actor "Serviço de Comunicação" as SCM
+actor "Serviço de Processamento de Mensagens" as SPM
+actor "Sistema de Monitorização das Máquinas" as SMM
+
+left to right direction
+GDPROJ - -> (US1004)
+GDPROJ - -> (US1005)
+GDPROJ - -> (US1006)
+GDPROJ - -> (US1007)
+GDPROJ - -> (US1008)
+GDPROJ - -> (US1009)
+GDPROJ - -> (US1010)
+GDPROJ - -> (US1011)
+GDPROJ - -> (US1012)
+
+GDPROD - -> (US2001)
+GDPROD - -> (US2002)
+GDPROD - -> (US2003)
+GDPROD - -> (US2004)
+GDPROD - -> (US2005)
+GDPROD - -> (US2006)
+GDPROD - -> (US2007)
+GDPROD - -> (US2009)
+GDPROD - -> (US2010)
+GDPROD - -> (US2011)
+GDPROD - -> (US2012)
+
+GDC - -> (US3001)
+GDC - -> (US3002)
+GDC - -> (US3003)
+GDC - -> (US3004)
+GDC - -> (US3005)
+GDC - -> (US3006)
+GDC - -> (US3007)
+
+SCM - -> (US4001)
+SCM - -> (US4002)
+
+SPM - -> (US5001)
+
+SMM - -> (US6001)
+@enduml
+
+@startuml DUC
+hide footbox
+hide circle
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+usecase US1004 as "US1004 - Bootstrap de matérias primas"
+usecase US1005 as "US1005 - Bootstrap de categorias de matérias primas"
+usecase US1006 as "US1006 - Bootstrap de produtos"
+usecase US1007 as "US1007 - Bootstrap de máquinas"
+usecase US1008 as "US1008 - Bootstrap de linhas de produção"
+usecase US1009 as "US1009 - Bootstrap de depósitos"
+usecase US1010 as "US1010 - Elaborar um documento XSD para validar a exportação do UC 2007"
+usecase US1011 as "US1011 - Simular o funcionamento da máquina"
+usecase US1012 as "US1012 - Pedidos de Monitorização de estado no simulador de máquina"
+
+usecase US2001 as "US2001 - Registar matéria prima no catálogo"
+usecase US2002 as "US2002 - Registar categoria de matéria prima"
+usecase US2003 as "US2003 - Consultar produtos sem ficha de produção"
+usecase US2005 as "US2005 - Importar catálogo de produtos"
+usecase US2004 as "US2004 - Especificar ficha de produção"
+usecase US2006 as "US2006 - Registar produto no catálogo"
+usecase US2007 as "US2007 - Exportar para ficheiro XML informação do chão de Fábrica"
+usecase US2009 as "US2009 - Importar Ordens Produção de Ficheiro CSV"
+usecase US2010 as "US2010 - Introduzir manualmente uma ordem de produção"
+usecase US2011 as "US2011 - Consultar Ordens de Produção e os detalhes de uma ordem de produção individual"
+usecase US2012 as "US2012 - Consultar Ordens de Produção de uma encomenda"
+
+usecase US3001 as "US3001 - Registar máquina"
+usecase US3002 as "US3002 - Especificar linha de produção"
+usecase US3003 as "US3003 - Especificar novo depósito"
+usecase US3004 as "US3004 - Associar ficheiro de configuração a uma máquina"
+usecase US3005 as "US3005 - Consultar Notificações de Erros por Tratar"
+usecase US3006 as "US3006 - Arquivar Notificações de Erros de Processamento"
+usecase US3007 as "US3007 - Consultar notificações de erros de processamento arquivados"
+
+usecase US4001 as "US4001 - Importar(de forma concorrente) mensagens em ficheiros de texto para processamento"
+usecase US4002 as "US4002 - Recolha de mensagens gerados por máquinas numa determinada linha de produção"
+
+usecase US5001 as "US5001 - Efetuar o processamento das mensagens disponiveis"
+
+usecase US6001 as "US6001 - Monitorizar o estado das máquinas por linha de Produção"
+
+actor "Gestor de Produção" as GDPROD
+actor "Gestor de Projeto" as GDPROJ
+actor "Gestor de Chão de Fábrica" as GDC
+actor "Serviço de Comunicação" as SCM
+actor "Serviço de Processamento de Mensagens" as SPM
+actor "Sistema de Monitorização das Máquinas" as SMM
+
+left to right direction
+GDPROJ - -> (US1004)
+GDPROJ - -> (US1005)
+GDPROJ - -> (US1006)
+GDPROJ - -> (US1007)
+GDPROJ - -> (US1008)
+GDPROJ - -> (US1009)
+GDPROJ - -> (US1010)
+GDPROJ - -> (US1011)
+GDPROJ - -> (US1012)
+
+GDPROD - -> (US2001)
+GDPROD - -> (US2002)
+GDPROD - -> (US2003)
+GDPROD - -> (US2004)
+GDPROD - -> (US2005)
+GDPROD - -> (US2006)
+GDPROD - -> (US2007)
+GDPROD - -> (US2009)
+GDPROD - -> (US2010)
+GDPROD - -> (US2011)
+GDPROD - -> (US2012)
+
+GDC - -> (US3001)
+GDC - -> (US3002)
+GDC - -> (US3003)
+GDC - -> (US3004)
+GDC - -> (US3005)
+GDC - -> (US3006)
+GDC - -> (US3007)
+
+SCM - -> (US4001)
+SCM - -> (US4002)
+
+SPM - -> (US5001)
+
+SMM - -> (US6001)
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

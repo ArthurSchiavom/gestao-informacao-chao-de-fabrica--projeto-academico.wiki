@@ -1,0 +1,66 @@
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant UI as ":ConsultarErrosProcessamentoUI"
+participant CTRL as ":ConsultarErrosProcessamentoController"
+participant LPRODREPO as "lProdRepo:LinhaProducaoRepository"
+participant LISTPRODS as "linhasProducao\n:List<LinhaProducao>"
+participant DTOUTILS as "DTOUtils"
+participant LPRODDTO as "linhasProdDTO:List<LinhaProducaoDTO>"
+participant LPROD as "lProd\n:IdentificadorLinhaProducao"
+participant TIPERRO as "TipoErroNotificacao"
+participant TIPERROLIST as "tiposErroNotificacao\n:List<TipoErroNotificacao>"
+participant TIPOERRO as "tipoErro\n:TipoErroNotificacao"
+participant NEREPO as "notifErroRepo\n:NotificacaoErroRepository"
+participant LNOTIFERRO as "listNotifErros\n:List<NotificacaoErro>"
+participant LNOTIFDTO as "listNotifErrosDTO\n:List<NotificacaoErroDTO>"
+
+activate GEST
+GEST -> UI ++: efetua um pedido para consultar\nas notificações de erros por tratar
+    UI -> CTRL **: create()
+        CTRL -> LPRODREPO ++: vai buscar ao PersistenceContext
+        deactivate LPRODREPO
+        
+        CTRL -> LPRODREPO ++: linhasProducao = findAllList()
+        deactivate LPRODREPO
+
+        CTRL -> DTOUTILS ++: linhasProdDTO = toDTOList(linhasProducao)
+        deactivate DTOUTILS
+GEST <-- UI : pergunta por que linha de produção quer filtrar
+    UI -> CTRL ++: linhasProducao()
+    deactivate CTRL
+GEST -> UI : seleciona a linha de producao
+    UI -> CTRL ++: definirFiltroLinhaProducao(linhaProdOpcao)
+        CTRL -> LPRODDTO ++: get(linhaProdOpcao)
+        deactivate LPRODDTO
+
+        CTRL -> LPRODDTO ++: identificador = identificadorLinhaProducao
+        deactivate LPRODDTO
+
+        CTRL -> LPROD **: create(identificador)
+    deactivate
+GEST <-- UI : pergunta por que tipo de erro quer filtrar
+    UI -> CTRL ++: tiposErro()
+        CTRL -> TIPERRO ++: tiposErroNotificacao = values()
+        deactivate TIPERRO
+    deactivate CTRL
+GEST -> UI : seleciona o tipo de erro
+    UI -> CTRL ++: definirTipoErro(opcaoTipoErro)
+        CTRL -> TIPERROLIST ++: tipoErro = get(opcaoTipoErro)
+        deactivate TIPERROLIST
+    deactivate CTRL
+    UI -> CTRL ++: listarErrosProcessamento()
+        CTRL -> NEREPO ++: vai buscar ao PersistenceContext
+        deactivate NEREPO
+
+        CTRL -> NEREPO ++: listNotifErros = findAllNaoArquivadosfilteredByTipoErroAndLinhaProd(tipoErro, lProd)
+        deactivate NEREPO
+
+        CTRL -> DTOUTILS ++: listNotifErrosDTO = toDTOList
+        deactivate DTOUTILS
+    deactivate CTRL
+GEST <-- UI : mostra as notificações de erro filtradas
+deactivate UI
+deactivate GEST 
+@enduml

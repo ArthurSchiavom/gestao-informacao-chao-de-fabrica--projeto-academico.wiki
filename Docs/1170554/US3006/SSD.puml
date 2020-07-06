@@ -1,0 +1,16 @@
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: efetua um pedido para arquivar\numa ou várias notificações de erros
+loop Enquanto o utilizador não sair do menu
+GEST <-- SYS : mostra todas as notificações\nde erro não arquivadas
+GEST -> SYS : seleciona uma notificacao de erro
+GEST <-- SYS : arquiva essa notificação de erro
+end loop
+deactivate SYS
+deactivate GEST
+@enduml

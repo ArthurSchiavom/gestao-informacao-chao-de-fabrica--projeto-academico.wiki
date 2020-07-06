@@ -1,0 +1,237 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1060px" preserveAspectRatio="none" style="width:1466px;height:1060px;background:#FFFFFE;" version="1.1" viewBox="0 0 1466 1060" width="1466px" zoomAndPan="magnify"><defs/><g><!--MD5=[f9e0e4e2d5d336bb46f5feb51f54aa07]
+class AbstractUI--><rect fill="#7ACFF5" height="111.5313" id="AbstractUI" style="stroke: #000000; stroke-width: 1.5;" width="110" x="284" y="8"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="58" x="310" y="25.457">«abstract»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="60" x="309" y="40.5508">AbstractUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="285" x2="393" y1="48.1875" y2="48.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="98" x="290" y="63.6064">-String SEPARATOR</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="77" x="290" y="77.4424">-String BORDER</text><line style="stroke: #000000; stroke-width: 1.5;" x1="285" x2="393" y1="83.8594" y2="83.8594"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="290" y="99.2783">#boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="290" y="113.1143">#String headline()</text><!--MD5=[7180b9249c4cb97e6dcfa74dbe0589a4]
+class ArquivarNotificacoesErroUI--><rect fill="#7ACFF5" height="68.7656" id="ArquivarNotificacoesErroUI" style="stroke: #000000; stroke-width: 1.5;" width="160" x="259" y="181"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="154" x="262" y="198.457">ArquivarNotificacoesErroUI</text><line style="stroke: #000000; stroke-width: 1.5;" x1="260" x2="418" y1="206.0938" y2="206.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="260" x2="418" y1="214.0938" y2="214.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="96" x="265" y="229.5127">#boolean doShow()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="85" x="265" y="243.3486">#String headline()</text><!--MD5=[b19a56084ab2e55b4e898c014db42300]
+class UIUtils--><rect fill="#7ACFF5" height="68.7656" id="UIUtils" style="stroke: #000000; stroke-width: 1.5;" width="280" x="6" y="318"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="36" x="128" y="335.457">UIUtils</text><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="285" y1="343.0938" y2="343.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="7" x2="285" y1="351.0938" y2="351.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="268" x="12" y="366.5127">+int displayTableAndSelectIndex(List list, String header)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="250" x="12" y="380.3486">+void displayNumberedTable(List list, String header)</text><!--MD5=[eddfc7672eaa2297ce88093f574e0db3]
+class ArquivarNotificacoesErroController--><rect fill="#7ACFF5" height="82.6016" id="ArquivarNotificacoesErroController" style="stroke: #000000; stroke-width: 1.5;" width="307" x="433.5" y="311"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="199" x="487.5" y="328.457">ArquivarNotificacoesErroController</text><line style="stroke: #000000; stroke-width: 1.5;" x1="434.5" x2="739.5" y1="336.0938" y2="336.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="434.5" x2="739.5" y1="344.0938" y2="344.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="182" x="439.5" y="359.5127">+ArquivarNotificacoesErroController()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="295" x="439.5" y="373.3486">+List&lt;NotificacaoErroDTO&gt; notificacoesErroNaoArquivadas()</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="220" x="439.5" y="387.1846">+void arquivarNotificacao(Long idNotificacao)</text><!--MD5=[fbf59f3d71163cadd9aa9c208ca54529]
+class NotificacaoErroDTO--><rect fill="#7ACFF5" height="124.1094" id="NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.5;" width="297" x="207.5" y="925"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="112" x="300" y="942.457">NotificacaoErroDTO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="208.5" x2="503.5" y1="950.0938" y2="950.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="84" x="213.5" y="965.5127">+Long IDENTIFIER</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="104" x="213.5" y="979.3486">+String IDLINHAPROD</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="100" x="213.5" y="993.1846">+Long IDMENSAGEM</text><line style="stroke: #000000; stroke-width: 1.5;" x1="208.5" x2="503.5" y1="999.6016" y2="999.6016"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="269" x="213.5" y="1015.0205">+NotificacaoErroDTO(Long identifier, String idLinhaProd,</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="285" x="213.5" y="1028.8564">Long idMensagem, TipoErroNotificacao tipoErroNotificacao)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="82" x="213.5" y="1042.6924">+String toString()</text><!--MD5=[a7711b57f5c8c9d1b623e033d85bca08]
+class ServicoArquivacaoNotificacoesErro--><rect fill="#7ACFF5" height="68.7656" id="ServicoArquivacaoNotificacoesErro" style="stroke: #000000; stroke-width: 1.5;" width="350" x="534" y="472"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="202" x="608" y="489.457">ServicoArquivacaoNotificacoesErro</text><line style="stroke: #000000; stroke-width: 1.5;" x1="535" x2="883" y1="497.0938" y2="497.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="535" x2="883" y1="505.0938" y2="505.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="338" x="540" y="520.5127">+ServicoArquivacaoNotificacoesErro(NotificacaoErroRepository repo)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="208" x="540" y="534.3486">+NotificacaoErro arquivar(Long idNotifErro)</text><!--MD5=[d8e196733e4bb5ef03559fc081c1b46d]
+class NotificacaoErro--><rect fill="#7ACFF5" height="68.7656" id="NotificacaoErro" style="stroke: #000000; stroke-width: 1.5;" width="107" x="518.5" y="778"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="88" x="528" y="795.457">NotificacaoErro</text><line style="stroke: #000000; stroke-width: 1.5;" x1="519.5" x2="624.5" y1="803.0938" y2="803.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="42" x="524.5" y="818.5127">+Long ID</text><line style="stroke: #000000; stroke-width: 1.5;" x1="519.5" x2="624.5" y1="824.9297" y2="824.9297"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="95" x="524.5" y="840.3486">+boolean arquivar()</text><!--MD5=[ecf240ea041c88161c0fc149e6ac0bd4]
+class NotificacaoErroRepository--><rect fill="#7ACFF5" height="97.6953" id="NotificacaoErroRepository" style="stroke: #000000; stroke-width: 1.5;" width="248" x="585" y="619"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="678.5" y="636.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="153" x="632.5" y="651.5508">NotificacaoErroRepository</text><line style="stroke: #000000; stroke-width: 1.5;" x1="586" x2="832" y1="659.1875" y2="659.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="586" x2="832" y1="667.1875" y2="667.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="233" x="591" y="682.6064">+NotificacaoErro save(NotificacaoErro notifErro)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="236" x="591" y="696.4424">+Optional&lt;NotificacaoErro&gt; ofIdentity(idNotifErro)</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="225" x="591" y="710.2783">+List&lt;NotificacaoErro&gt; findAllNaoArquivados()</text><!--MD5=[cd2702b70c153a7f836f5675a44580a9]
+class DTOUtils--><rect fill="#7ACFF5" height="54.9297" id="DTOUtils" style="stroke: #000000; stroke-width: 1.5;" width="381" x="919.5" y="479"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="49" x="1085.5" y="496.457">DTOUtils</text><line style="stroke: #000000; stroke-width: 1.5;" x1="920.5" x2="1299.5" y1="504.0938" y2="504.0938"/><line style="stroke: #000000; stroke-width: 1.5;" x1="920.5" x2="1299.5" y1="512.0938" y2="512.0938"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" text-decoration="underline" textLength="369" x="925.5" y="527.5127">+List&lt;DTO_TYPE&gt; toDTOList(List&lt;? extends HasDTO&lt;DTO_TYPE&gt;&gt; objects)</text><!--MD5=[1e8167d325ee0a2ce644f1be4846d0ec]
+class EstadoErroNotificacao--><rect fill="#7ACFF5" height="83.8594" id="EstadoErroNotificacao" style="stroke: #000000; stroke-width: 1.5;" width="133" x="640.5" y="945"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="46" x="684" y="962.457">«enum»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="127" x="643.5" y="977.5508">EstadoErroNotificacao</text><line style="stroke: #000000; stroke-width: 1.5;" x1="641.5" x2="772.5" y1="985.1875" y2="985.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="38" x="646.5" y="1000.6064">+ATIVO</text><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="69" x="646.5" y="1014.4424">+ARQUIVADO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="641.5" x2="772.5" y1="1020.8594" y2="1020.8594"/><!--MD5=[81b7f86d62258529a47866656a11ae7c]
+class HasDTO--><rect fill="#7ACFF5" height="70.0234" id="HasDTO" style="stroke: #000000; stroke-width: 1.5;" width="65" x="539.5" y="952"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacingAndGlyphs" textLength="61" x="541.5" y="969.457">«interface»</text><text fill="#000000" font-family="sans-serif" font-size="12" font-style="italic" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="48" x="548" y="984.5508">HasDTO</text><line style="stroke: #000000; stroke-width: 1.5;" x1="540.5" x2="603.5" y1="992.1875" y2="992.1875"/><line style="stroke: #000000; stroke-width: 1.5;" x1="540.5" x2="603.5" y1="1000.1875" y2="1000.1875"/><text fill="#000000" font-family="sans-serif" font-size="11" lengthAdjust="spacingAndGlyphs" textLength="53" x="545.5" y="1015.6064">+E toDTO()</text><!--MD5=[9513c39bb169cdfbc0d941171304d2b5]
+reverse link AbstractUI to ArquivarNotificacoesErroUI--><path d="M339,140.656 C339,154.726 339,168.753 339,180.742 " fill="none" id="AbstractUI&lt;-ArquivarNotificacoesErroUI" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="none" points="332,140.244,339,120.244,346,140.243,332,140.244" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[87beba2def9105973e9aade6cb0aeb44]
+link ArquivarNotificacoesErroUI to UIUtils--><path d="M290.796,250.218 C262.595,269.944 226.981,294.856 198.13,315.036 " fill="none" id="ArquivarNotificacoesErroUI-&gt;UIUtils" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="193.924,317.978,203.5916,316.0974,198.0212,315.1122,199.0064,309.5418,193.924,317.978" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[3a1cc2b09446a631e2e3a2bcc034cb1c]
+link ArquivarNotificacoesErroUI to ArquivarNotificacoesErroController--><path d="M400.622,250.044 C433.022,267.682 473.106,289.501 507.789,308.381 " fill="none" id="ArquivarNotificacoesErroUI-&gt;ArquivarNotificacoesErroController" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="512.426,310.905,506.435,303.0878,508.0349,308.5137,502.609,310.1136,512.426,310.905" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[0ea8c0502d4747ca0112535f8d345fa5]
+link ArquivarNotificacoesErroUI to NotificacaoErroDTO--><path d="M339,250.065 C339,277.38 339,316.93 339,351.5 C339,351.5 339,351.5 339,813.5 C339,848.635 342.536,887.602 346.383,919.597 " fill="none" id="ArquivarNotificacoesErroUI-&gt;NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="347.002,924.671,349.8822,915.2527,346.3962,919.7078,341.9411,916.2219,347.002,924.671" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[1300f55f34c212a7e4eeb0e7e875df7e]
+link ArquivarNotificacoesErroController to ServicoArquivacaoNotificacoesErro--><path d="M619.694,394.233 C638.033,417.082 660.758,445.395 678.694,467.742 " fill="none" id="ArquivarNotificacoesErroController-&gt;ServicoArquivacaoNotificacoesErro" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="681.986,471.843,679.4723,462.3203,678.8564,467.9435,673.2332,467.3276,681.986,471.843" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="111" x="657" y="438.4951">utiliza para arquivar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="619.1287" y="415.0877">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="669.1693" y="461.2625">1</text><!--MD5=[b6257cdc821c42b818cc6c68f368eb03]
+link ArquivarNotificacoesErroController to NotificacaoErro--><path d="M555.232,394.002 C540.157,415.797 523.77,443.916 516,472 C486.427,578.895 529.205,709.311 554.944,772.905 " fill="none" id="ArquivarNotificacoesErroController-&gt;NotificacaoErro" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="556.919,777.738,557.2173,767.8937,555.0276,773.1095,549.8117,770.9199,556.919,777.738" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="86" x="509" y="585.4951">não arquivadas</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="542.8316" y="415.1345">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="548.5676" y="767.1375">*</text><!--MD5=[9b6b0f2333f868741060f1940e1daa75]
+link ArquivarNotificacoesErroController to NotificacaoErroDTO--><path d="M492.541,394.068 C450.364,419.096 410,455.983 410,505.5 C410,505.5 410,505.5 410,813.5 C410,849.692 399.04,888.284 386.996,919.769 " fill="none" id="ArquivarNotificacoesErroController-&gt;NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="385.055,924.76,392.0459,917.8226,386.8678,920.1002,384.5902,914.9221,385.055,924.76" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[88a080ab69e6de4f0bb33937c5676b73]
+link ArquivarNotificacoesErroController to NotificacaoErroRepository--><path d="M740.815,355.937 C932.962,362.615 1245.41,386.692 1318,472 C1454.43,632.331 1054.58,662.13 838.081,666.805 " fill="none" id="ArquivarNotificacoesErroController-&gt;NotificacaoErroRepository" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="833.001,666.911,842.0814,670.725,837.9999,666.8081,841.9168,662.7267,833.001,666.911" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[20adebed132772b83004f7172a26b79a]
+link ArquivarNotificacoesErroController to DTOUtils--><path d="M726.467,394.034 C817.074,420.367 932.876,454.022 1013.42,477.43 " fill="none" id="ArquivarNotificacoesErroController-&gt;DTOUtils" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="1018.67,478.956,1011.1495,472.5966,1013.8699,477.5564,1008.9101,480.2768,1018.67,478.956" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[77afeae405d886d374e8850684962f85]
+link NotificacaoErro to EstadoErroNotificacao--><path d="M593.279,847.088 C603.116,862.063 615.213,879.731 627,895 C638.867,910.373 652.579,926.492 665.262,940.821 " fill="none" id="NotificacaoErro-&gt;EstadoErroNotificacao" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="668.809,944.813,665.82,935.4286,665.4874,941.0757,659.8404,940.7431,668.809,944.813" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="54" x="628" y="891.4951">está num</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="591.624" y="868.2213">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="654.9039" y="934.0367">1</text><!--MD5=[0dd8b799439f280abe566d47a0c7382b]
+link NotificacaoErro to NotificacaoErroDTO--><path d="M529.84,847.169 C503.403,868.282 468.455,896.192 436.83,921.448 " fill="none" id="NotificacaoErro-&gt;NotificacaoErroDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="432.592,924.833,442.1208,922.3427,436.4991,921.713,437.1288,916.0913,432.592,924.833" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[be0a8846acd0df4505b4e3f077730d1a]
+link NotificacaoErro to HasDTO--><path d="M572,847.169 C572,875.717 572,916.691 572,946.728 " fill="none" id="NotificacaoErro-&gt;HasDTO" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="572,951.8261,576,942.8261,572,946.8261,568,942.8261,572,951.8261" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[100cd0b164d507cf7208bd09536e30b4]
+link NotificacaoErroRepository to EstadoErroNotificacao--><path d="M708.696,717.145 C708.315,777.504 707.667,880.247 707.292,939.718 " fill="none" id="NotificacaoErroRepository-&gt;EstadoErroNotificacao" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="707.259,944.982,711.3155,936.0073,707.2904,939.9821,703.3156,935.957,707.259,944.982" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[008ca07f94994e26fa5e9cfa776431db]
+link NotificacaoErroRepository to NotificacaoErro--><path d="M662.618,717.244 C644.865,735.71 624.891,756.486 608.222,773.823 " fill="none" id="NotificacaoErroRepository-&gt;NotificacaoErro" style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 7.0,7.0;"/><polygon fill="#000000" points="604.5,777.696,613.6206,773.9792,607.9649,774.0912,607.8529,768.4354,604.5,777.696" style="stroke: #000000; stroke-width: 1.0;"/><!--MD5=[dd804dd5aec36175b4e93953357dde43]
+link ServicoArquivacaoNotificacoesErro to NotificacaoErroRepository--><path d="M709,541.326 C709,562.327 709,589.775 709,613.659 " fill="none" id="ServicoArquivacaoNotificacoesErro-&gt;NotificacaoErroRepository" style="stroke: #000000; stroke-width: 1.0;"/><polygon fill="#000000" points="709,618.698,713,609.698,709,613.698,705,609.698,709,618.698" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="56" x="710" y="585.4951">utiliza um</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="5" x="703.5703" y="562.2322">*</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="7" x="701.5078" y="608.1812">1</text><!--MD5=[79465206f69ef4cb8be7bde2fdd296d3]
+@startuml CD
+!includesub ../../Assets/Stylesheet.puml!NOAUTONUMBER
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    # boolean doShow()
+    # String headline()
+}
+
+class ArquivarNotificacoesErroUI extends AbstractUI{
+    # boolean doShow()
+    # String headline()
+}
+
+ArquivarNotificacoesErroUI ..> UIUtils
+ArquivarNotificacoesErroUI ..> ArquivarNotificacoesErroController
+ArquivarNotificacoesErroUI ..> NotificacaoErroDTO
+
+class UIUtils {
+    + {static} int displayTableAndSelectIndex(List list, String header)
+    + {static} void displayNumberedTable(List list, String header)
+}
+
+class ArquivarNotificacoesErroController {
+    + ArquivarNotificacoesErroController()
+    + List<NotificacaoErroDTO> notificacoesErroNaoArquivadas()
+    + void arquivarNotificacao(Long idNotificacao)
+}
+
+ArquivarNotificacoesErroController "*" - -> "1" ServicoArquivacaoNotificacoesErro : utiliza para arquivar
+ArquivarNotificacoesErroController "1" - -> "*" NotificacaoErro : não arquivadas
+
+ArquivarNotificacoesErroController ..> NotificacaoErroDTO
+ArquivarNotificacoesErroController ..> NotificacaoErroRepository
+ArquivarNotificacoesErroController ..> DTOUtils
+
+class NotificacaoErro {
+    + Long ID
+    + boolean arquivar()
+}
+
+NotificacaoErro "*" - -> "1" EstadoErroNotificacao : está num
+
+NotificacaoErro ..> NotificacaoErroDTO
+NotificacaoErro ..> HasDTO
+
+class NotificacaoErroDTO {
+    + Long IDENTIFIER
+    + String IDLINHAPROD
+    + Long IDMENSAGEM
+    + NotificacaoErroDTO(Long identifier, String idLinhaProd,\nLong idMensagem, TipoErroNotificacao tipoErroNotificacao)
+    + String toString()
+}
+
+interface NotificacaoErroRepository <<interface>>{
+    + NotificacaoErro save(NotificacaoErro notifErro)
+    + Optional<NotificacaoErro> ofIdentity(idNotifErro)
+    + List<NotificacaoErro> findAllNaoArquivados()
+}
+
+NotificacaoErroRepository ..> EstadoErroNotificacao
+NotificacaoErroRepository ..> NotificacaoErro
+
+enum EstadoErroNotificacao <<enum>> {
+    + ATIVO
+    + ARQUIVADO
+}
+
+class ServicoArquivacaoNotificacoesErro {
+    + ServicoArquivacaoNotificacoesErro(NotificacaoErroRepository repo)
+    + NotificacaoErro arquivar(Long idNotifErro)
+}
+
+ServicoArquivacaoNotificacoesErro "*" - -> "1" NotificacaoErroRepository : utiliza um
+
+class DTOUtils {
+    + {static} List<DTO_TYPE> toDTOList(List<? extends HasDTO<DTO_TYPE>> objects)
+}
+
+interface HasDTO <<interface>>{
+    + E toDTO()
+}
+
+@enduml
+
+@startuml CD
+hide footbox
+hide circle
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+class AbstractUI <<abstract>> {
+    - {static} String SEPARATOR
+    - {static} String BORDER
+    # boolean doShow()
+    # String headline()
+}
+
+class ArquivarNotificacoesErroUI extends AbstractUI{
+    # boolean doShow()
+    # String headline()
+}
+
+ArquivarNotificacoesErroUI ..> UIUtils
+ArquivarNotificacoesErroUI ..> ArquivarNotificacoesErroController
+ArquivarNotificacoesErroUI ..> NotificacaoErroDTO
+
+class UIUtils {
+    + {static} int displayTableAndSelectIndex(List list, String header)
+    + {static} void displayNumberedTable(List list, String header)
+}
+
+class ArquivarNotificacoesErroController {
+    + ArquivarNotificacoesErroController()
+    + List<NotificacaoErroDTO> notificacoesErroNaoArquivadas()
+    + void arquivarNotificacao(Long idNotificacao)
+}
+
+ArquivarNotificacoesErroController "*" - -> "1" ServicoArquivacaoNotificacoesErro : utiliza para arquivar
+ArquivarNotificacoesErroController "1" - -> "*" NotificacaoErro : não arquivadas
+
+ArquivarNotificacoesErroController ..> NotificacaoErroDTO
+ArquivarNotificacoesErroController ..> NotificacaoErroRepository
+ArquivarNotificacoesErroController ..> DTOUtils
+
+class NotificacaoErro {
+    + Long ID
+    + boolean arquivar()
+}
+
+NotificacaoErro "*" - -> "1" EstadoErroNotificacao : está num
+
+NotificacaoErro ..> NotificacaoErroDTO
+NotificacaoErro ..> HasDTO
+
+class NotificacaoErroDTO {
+    + Long IDENTIFIER
+    + String IDLINHAPROD
+    + Long IDMENSAGEM
+    + NotificacaoErroDTO(Long identifier, String idLinhaProd,\nLong idMensagem, TipoErroNotificacao tipoErroNotificacao)
+    + String toString()
+}
+
+interface NotificacaoErroRepository <<interface>>{
+    + NotificacaoErro save(NotificacaoErro notifErro)
+    + Optional<NotificacaoErro> ofIdentity(idNotifErro)
+    + List<NotificacaoErro> findAllNaoArquivados()
+}
+
+NotificacaoErroRepository ..> EstadoErroNotificacao
+NotificacaoErroRepository ..> NotificacaoErro
+
+enum EstadoErroNotificacao <<enum>> {
+    + ATIVO
+    + ARQUIVADO
+}
+
+class ServicoArquivacaoNotificacoesErro {
+    + ServicoArquivacaoNotificacoesErro(NotificacaoErroRepository repo)
+    + NotificacaoErro arquivar(Long idNotifErro)
+}
+
+ServicoArquivacaoNotificacoesErro "*" - -> "1" NotificacaoErroRepository : utiliza um
+
+class DTOUtils {
+    + {static} List<DTO_TYPE> toDTOList(List<? extends HasDTO<DTO_TYPE>> objects)
+}
+
+interface HasDTO <<interface>>{
+    + E toDTO()
+}
+
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

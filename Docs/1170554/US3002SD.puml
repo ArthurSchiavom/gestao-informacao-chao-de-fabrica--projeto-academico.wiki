@@ -1,0 +1,17 @@
+@startuml US3002SD
+!include ../Assets/Stylesheet.puml
+actor GEST as "Gestor de Chão de Fábrica"
+participant UI as ":AddLinhaProducaoUI"
+participant CTRL as ":AddLinhaProducaoController"
+
+activate GEST
+GEST -> UI ++: Inicia o processo de especificação de\numa nova linha de produção
+    UI -> CTRL ** : create()
+    !include RegistarLinhaProducaoControllerCreate.puml
+GEST <-- UI --: Solicita os dados necessários(e.g. identificador)
+GEST -> UI ++: introduz os dados necessários
+    UI -> CTRL : registarLinhaProducao(identifier)
+    !include LinhaProducaoRegistar.puml
+GEST <-- UI --: Regista a nova linha de produção\ne informa o Gestor do sucesso da operação
+deactivate GEST
+@enduml

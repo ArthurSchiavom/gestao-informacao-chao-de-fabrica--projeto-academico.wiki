@@ -1,0 +1,15 @@
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+actor GEST as "Gestor de Produção"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: Começa o processo de transformação\nde um ficheiro previamente exportado
+GEST <-- SYS: Pede para introduzir o caminho para\num ficheiro
+GEST -> SYS : Introduz o caminho para o ficheiro
+GEST <-- SYS : Pergunta para que tipo de ficheiro\npretende converter
+GEST -> SYS : Escolhe uma opção
+GEST <-- SYS : Converte o ficheiro e avisa o\nutilizador 
+deactivate GEST
+deactivate SYS 
+@enduml

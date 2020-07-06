@@ -1,0 +1,12 @@
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+
+actor SMM as "Sistema Monitorização de Máquinas"
+participant SYS as ":Sistema"
+
+activate SMM
+SMM -> SYS ++: Pede para verificar se há máquinas indisponiveis
+SMM <-- SYS : Verifica se há máquinas indisponiveis\ne envia um pedido RESET para as reiniciar\n(atualizando o estado com a resposta do pedido)
+deactivate SYS 
+deactivate SMM
+@enduml

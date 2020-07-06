@@ -1,0 +1,16 @@
+@startuml SSD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant SYS as ":Sistema"
+
+activate GEST
+GEST -> SYS ++: efetua um pedido para consultar\nas notificações de erros por tratar
+GEST <-- SYS : pergunta por que linha de produção quer filtrar
+GEST -> SYS : seleciona a linha de producao
+GEST <-- SYS : pergunta por que tipo de erro quer filtrar
+GEST -> SYS : seleciona o tipo de erro
+GEST <-- SYS : mostra as notificações de erro filtradas
+deactivate SYS
+deactivate GEST
+@enduml

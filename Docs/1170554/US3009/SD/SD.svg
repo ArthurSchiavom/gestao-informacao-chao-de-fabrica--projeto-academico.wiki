@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentScriptType="application/ecmascript" contentStyleType="text/css" height="1532px" preserveAspectRatio="none" style="width:2533px;height:1532px;background:#FFFFFE;" version="1.1" viewBox="0 0 2533 1532" width="2533px" zoomAndPan="magnify"><defs/><g><rect fill="#7ACFF5" height="1410.9141" style="stroke: #000000; stroke-width: 1.0;" width="10" x="113.5" y="91.8094"/><rect fill="#7ACFF5" height="1372.2109" style="stroke: #000000; stroke-width: 1.0;" width="10" x="412.5" y="130.5125"/><rect fill="#7ACFF5" height="60.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="340.5281"/><rect fill="#7ACFF5" height="120.7031" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="508.2859"/><rect fill="#7ACFF5" height="60.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="659.3406"/><rect fill="#7ACFF5" height="120.7031" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="810.7469"/><rect fill="#7ACFF5" height="60.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="961.8016"/><rect fill="#7ACFF5" height="241.4063" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="1214.6141"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="914" y="203.4734"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="914" y="1305.3172"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="914" y="1426.0203"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1149" y="280.1766"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1149" y="370.8797"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1149" y="1365.6688"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1410.5" y="538.6375"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1619" y="598.9891"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1619" y="901.45"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1619" y="1244.9656"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1784" y="689.6922"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1784" y="992.1531"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="2052" y="841.0984"/><rect fill="#FFFFFE" height="148.1094" style="stroke: #000000; stroke-width: 2.0;" width="522.5" x="12" y="1037.1531"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="118" x2="118" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="417.5" x2="417.5" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="678.5" x2="678.5" y1="169.8172" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="918.5" x2="918.5" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1153.5" x2="1153.5" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1415.5" x2="1415.5" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1623.5" x2="1623.5" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="1788.5" x2="1788.5" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="2056.5" x2="2056.5" y1="81.8094" y2="1520.7234"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 5.0,5.0;" x1="2382.5" x2="2382.5" y1="81.8094" y2="1520.7234"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="173" x="29" y="78.7332">Gestor de Chão de Fábrica</text><ellipse cx="118.5" cy="12.1" fill="#7ACFF5" rx="8" ry="8" style="stroke: #000000; stroke-width: 1.1;"/><path d="M118.5,20.1 L118.5,47.1 M105.5,28.1 L131.5,28.1 M118.5,47.1 L105.5,62.1 M118.5,47.1 L131.5,62.1 " fill="none" style="stroke: #000000; stroke-width: 1.1;"/><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="214" x="310.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="200" x="317.5" y="70.7332">:AlterarEstadoProcessamentoUI</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="197" x="820.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="183" x="827.5" y="70.7332">context:TransactionalContext</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="253" x="1027.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="239" x="1034.5" y="70.7332">lProdRepo:LinhaProducaoRepositorio</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="250" x="1290.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="236" x="1297.5" y="70.7332">linhasProducao:List&lt;LinhaProducao&gt;</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="147" x="1550.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="133" x="1557.5" y="70.7332">lProd:LinhaProducao</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="163" x="1707.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="149" x="1714.5" y="70.7332">EstadosProcessamento</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="353" x="1880.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="339" x="1887.5" y="70.7332">estadosProcessamento:List&lt;EstadosProcessamento&gt;</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="279" x="2243.5" y="49.2"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="265" x="2250.5" y="70.7332">estadoPretendido:EstadosProcessamento</text><rect fill="#7ACFF5" height="1410.9141" style="stroke: #000000; stroke-width: 1.0;" width="10" x="113.5" y="91.8094"/><rect fill="#7ACFF5" height="1372.2109" style="stroke: #000000; stroke-width: 1.0;" width="10" x="412.5" y="130.5125"/><rect fill="#7ACFF5" height="60.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="340.5281"/><rect fill="#7ACFF5" height="120.7031" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="508.2859"/><rect fill="#7ACFF5" height="60.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="659.3406"/><rect fill="#7ACFF5" height="120.7031" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="810.7469"/><rect fill="#7ACFF5" height="60.3516" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="961.8016"/><rect fill="#7ACFF5" height="241.4063" style="stroke: #000000; stroke-width: 1.0;" width="10" x="673.5" y="1214.6141"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="914" y="203.4734"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="914" y="1305.3172"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="914" y="1426.0203"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1149" y="280.1766"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1149" y="370.8797"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1149" y="1365.6688"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1410.5" y="538.6375"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1619" y="598.9891"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1619" y="901.45"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1619" y="1244.9656"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1784" y="689.6922"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="1784" y="992.1531"/><rect fill="#7ACFF5" height="30" style="stroke: #000000; stroke-width: 1.0;" width="10" x="2052" y="841.0984"/><polygon fill="#000000" points="400.5,126.5125,410.5,130.5125,400.5,134.5125,404.5,130.5125" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="123.5" x2="406.5" y1="130.5125" y2="130.5125"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="157.5" y="117.4803">1</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="210" x="168.5" y="109.3045">Inicia o processo de alterar o estado</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="196" x="175.5" y="125.6561">de processamento de mensagens</text><polygon fill="#000000" points="534.5,156.8641,544.5,160.8641,534.5,164.8641,538.5,160.8641" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="422.5" x2="540.5" y1="160.8641" y2="160.8641"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="457" y="156.0076">2</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="44" x="468" y="156.0076">create()</text><rect fill="#7ACFF5" height="31.6094" style="stroke: #000000; stroke-width: 1.5;" width="264" x="546.5" y="138.5125"/><text fill="#000000" font-family="sans-serif" font-size="14" lengthAdjust="spacingAndGlyphs" textLength="250" x="553.5" y="160.0457">:AlterarEstadoProcessamentoController</text><polygon fill="#000000" points="902,199.4734,912,203.4734,902,207.4734,906,203.4734" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="678.5" x2="908" y1="203.4734" y2="203.4734"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="693.75" y="198.617">3</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="194" x="704.75" y="198.617">vai ao PersistenceContext buscar</text><polygon fill="#000000" points="1137,276.1766,1147,280.1766,1137,284.1766,1141,280.1766" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="678.5" x2="1143" y1="280.1766" y2="280.1766"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="787.25" y="267.1443">4</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="242" x="798.25" y="258.9686">vai ao PersistenceContext buscar, e envia</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="61" x="888.75" y="275.3201">o contexto</text><polygon fill="#000000" points="661.5,336.5281,671.5,340.5281,661.5,344.5281,665.5,340.5281" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="422.5" x2="667.5" y1="340.5281" y2="340.5281"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="435" y="335.6717">5</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="215" x="446" y="335.6717">linhasProducao(PAGE_SIZE, pagina)</text><polygon fill="#000000" points="1137,366.8797,1147,370.8797,1137,374.8797,1141,370.8797" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1143" y1="370.8797" y2="370.8797"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="779.25" y="366.0232">6</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="263" x="790.25" y="366.0232">linhasProducao = findPage(pageSize, pagina)</text><polygon fill="#000000" points="134.5,443.5828,124.5,447.5828,134.5,451.5828,130.5,447.5828" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="128.5" x2="411.5" y1="447.5828" y2="447.5828"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="148.5" y="434.5506">7</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="228" x="159.5" y="426.3748">Mostra uma lista de linhas de produção</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="224" x="161.5" y="442.7264">e pede ao utilizador para escolher uma</text><polygon fill="#000000" points="400.5,473.9344,410.5,477.9344,400.5,481.9344,404.5,477.9344" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="123.5" x2="406.5" y1="477.9344" y2="477.9344"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="171.5" y="473.0779">8</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="182" x="182.5" y="473.0779">Escolhe uma linha de produção</text><polygon fill="#000000" points="661.5,504.2859,671.5,508.2859,661.5,512.2859,665.5,508.2859" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="422.5" x2="667.5" y1="508.2859" y2="508.2859"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="7" x="432" y="503.4295">9</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="221" x="443" y="503.4295">definirLinhaProducao(opcaoLinhaProd)</text><polygon fill="#000000" points="1398.5,534.6375,1408.5,538.6375,1398.5,542.6375,1402.5,538.6375" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1404.5" y1="538.6375" y2="538.6375"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="955.5" y="533.7811">10</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="165" x="973.5" y="533.7811">lProd = get(opcaoLinhaProd)</text><polygon fill="#000000" points="1607,594.9891,1617,598.9891,1607,602.9891,1611,598.9891" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1613" y1="598.9891" y2="598.9891"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="1119.75" y="594.1326">11</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="45" x="1137.75" y="594.1326">toDTO()</text><polygon fill="#000000" points="661.5,655.3406,671.5,659.3406,661.5,663.3406,665.5,659.3406" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="422.5" x2="667.5" y1="659.3406" y2="659.3406"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="466.5" y="654.4842">12</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="145" x="484.5" y="654.4842">estadosProcessamento()</text><polygon fill="#000000" points="1772,685.6922,1782,689.6922,1772,693.6922,1776,689.6922" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1778" y1="689.6922" y2="689.6922"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="1126.25" y="684.8357">13</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="197" x="1144.25" y="684.8357">estadosProcessamento = values()</text><polygon fill="#000000" points="134.5,746.0438,124.5,750.0438,134.5,754.0438,130.5,750.0438" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="128.5" x2="411.5" y1="750.0438" y2="750.0438"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="150" y="745.1873">14</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="218" x="168" y="745.1873">Pergunta se pretende alterar o estado</text><polygon fill="#000000" points="400.5,776.3953,410.5,780.3953,400.5,784.3953,404.5,780.3953" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="123.5" x2="406.5" y1="780.3953" y2="780.3953"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="233.5" y="775.5389">15</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="251.5" y="775.5389">Confirma</text><polygon fill="#000000" points="661.5,806.7469,671.5,810.7469,661.5,814.7469,665.5,810.7469" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="422.5" x2="667.5" y1="810.7469" y2="810.7469"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="452" y="805.8904">16</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="174" x="470" y="805.8904">escolherEstado(opcaoEstado)</text><polygon fill="#000000" points="2040,837.0984,2050,841.0984,2040,845.0984,2044,841.0984" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="2046" y1="841.0984" y2="841.0984"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="1249.25" y="836.242">17</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="219" x="1267.25" y="836.242">estadoPretendido = get(opcaoEstado)</text><polygon fill="#000000" points="1607,897.45,1617,901.45,1607,905.45,1611,901.45" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1613" y1="901.45" y2="901.45"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="1021.75" y="896.5936">18</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="241" x="1039.75" y="896.5936">podeMudarParaEstado(estadoPretendido)</text><polygon fill="#000000" points="661.5,957.8016,671.5,961.8016,661.5,965.8016,665.5,961.8016" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="422.5" x2="667.5" y1="961.8016" y2="961.8016"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="448" y="956.9451">19</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="182" x="466" y="956.9451">podeEfetuarReprocessamento()</text><polygon fill="#000000" points="1772,988.1531,1782,992.1531,1772,996.1531,1776,992.1531" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1778" y1="992.1531" y2="992.1531"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="1133.75" y="987.2967">20</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="182" x="1151.75" y="987.2967">podeEfetuarReprocessamento()</text><path d="M12,1037.1531 L77,1037.1531 L77,1045.1531 L67,1055.1531 L12,1055.1531 L12,1037.1531 " fill="#EEEEEE" style="stroke: #000000; stroke-width: 1.0;"/><rect fill="none" height="148.1094" style="stroke: #000000; stroke-width: 2.0;" width="522.5" x="12" y="1037.1531"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="20" x="27" y="1051.6482">opt</text><text fill="#000000" font-family="sans-serif" font-size="11" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="247" x="92" y="1050.5721">[Caso o estado seja mudado para suspenso]</text><polygon fill="#000000" points="134.5,1106.5594,124.5,1110.5594,134.5,1114.5594,130.5,1110.5594" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="128.5" x2="411.5" y1="1110.5594" y2="1110.5594"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="135.5" y="1089.3514">21</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="247" x="153.5" y="1072.9998">Pergunta ao utilizador se pretende solicitar</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="205" x="174.5" y="1089.3514">um reprocessamento para um dado</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="105" x="224.5" y="1105.7029">intervalo de tempo</text><polygon fill="#000000" points="400.5,1136.9109,410.5,1140.9109,400.5,1144.9109,404.5,1140.9109" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="123.5" x2="406.5" y1="1140.9109" y2="1140.9109"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="196.5" y="1136.0545">22</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="125" x="214.5" y="1136.0545">Seleciona uma opcao</text><path d="M22,1153.9109 L22,1179.9109 L512,1179.9109 L512,1163.9109 L502,1153.9109 L22,1153.9109 " fill="#7ACFF5" style="stroke: #000000; stroke-width: 1.0;"/><path d="M502,1153.9109 L502,1163.9109 L512,1163.9109 L502,1153.9109 " fill="#7ACFF5" style="stroke: #000000; stroke-width: 1.0;"/><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="66" x="229.75" y="1172.4061">ver UC5001</text><polygon fill="#000000" points="661.5,1210.6141,671.5,1214.6141,661.5,1218.6141,665.5,1214.6141" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="422.5" x2="667.5" y1="1214.6141" y2="1214.6141"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="496.5" y="1209.7576">23</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="85" x="514.5" y="1209.7576">alterarEstado()</text><polygon fill="#000000" points="1607,1240.9656,1617,1244.9656,1607,1248.9656,1611,1244.9656" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1613" y1="1244.9656" y2="1244.9656"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="1049.25" y="1240.1092">24</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="186" x="1067.25" y="1240.1092">alterarEstado(estadoPretendido)</text><polygon fill="#000000" points="902,1301.3172,912,1305.3172,902,1309.3172,906,1305.3172" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="908" y1="1305.3172" y2="1305.3172"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="736.75" y="1300.4607">25</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="106" x="754.75" y="1300.4607">beginTransaction()</text><polygon fill="#000000" points="1137,1361.6688,1147,1365.6688,1137,1369.6688,1141,1365.6688" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="1143" y1="1365.6688" y2="1365.6688"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="875.25" y="1360.8123">26</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="64" x="893.25" y="1360.8123">save(lProd)</text><polygon fill="#000000" points="902,1422.0203,912,1426.0203,902,1430.0203,906,1426.0203" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0;" x1="683.5" x2="908" y1="1426.0203" y2="1426.0203"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="764.25" y="1421.1639">27</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="51" x="782.25" y="1421.1639">commit()</text><polygon fill="#000000" points="129.5,1498.7234,119.5,1502.7234,129.5,1506.7234,125.5,1502.7234" style="stroke: #000000; stroke-width: 1.0;"/><line style="stroke: #000000; stroke-width: 1.0; stroke-dasharray: 2.0,2.0;" x1="123.5" x2="416.5" y1="1502.7234" y2="1502.7234"/><text fill="#000000" font-family="sans-serif" font-size="13" font-weight="bold" lengthAdjust="spacingAndGlyphs" textLength="14" x="191" y="1489.6912">28</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="136" x="209" y="1481.5154">Confirma ao utilizador o</text><text fill="#000000" font-family="sans-serif" font-size="13" lengthAdjust="spacingAndGlyphs" textLength="124" x="215" y="1497.867">sucesso da operação</text><!--MD5=[8fb07884d86d255e38e916b46cc034f5]
+@startuml SD
+!include ../../Assets/Stylesheet.puml
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant UI as ":AlterarEstadoProcessamentoUI"
+participant CTRL as ":AlterarEstadoProcessamentoController"
+participant CONT as "context:TransactionalContext"
+participant LPRODREPO as "lProdRepo:LinhaProducaoRepositorio"
+participant LISTLPROD as "linhasProducao:List<LinhaProducao>"
+participant LPROD as "lProd:LinhaProducao"
+participant ESTADO_ as "EstadosProcessamento"
+participant LISTESTADO as "estadosProcessamento:List<EstadosProcessamento>"
+participant ESTADO as "estadoPretendido:EstadosProcessamento"
+
+activate GEST
+GEST -> UI ++: Inicia o processo de alterar o estado\nde processamento de mensagens 
+    UI - -> CTRL **: create()
+        CTRL -> CONT ++: vai ao PersistenceContext buscar
+        deactivate CONT
+        CTRL -> LPRODREPO ++: vai ao PersistenceContext buscar, e envia\no contexto
+        deactivate LPRODREPO
+
+    UI -> CTRL ++: linhasProducao(PAGE_SIZE, pagina)
+        CTRL -> LPRODREPO ++: linhasProducao = findPage(pageSize, pagina)
+        deactivate LPRODREPO
+    deactivate CTRL
+GEST <- - UI : Mostra uma lista de linhas de produção\ne pede ao utilizador para escolher uma
+GEST -> UI : Escolhe uma linha de produção
+    UI -> CTRL ++: definirLinhaProducao(opcaoLinhaProd)
+        CTRL -> LISTLPROD ++: lProd = get(opcaoLinhaProd)
+        deactivate LISTLPROD
+        CTRL -> LPROD ++: toDTO()
+        deactivate LPROD
+    deactivate CTRL
+
+    UI -> CTRL ++: estadosProcessamento()
+        CTRL -> ESTADO_ ++: estadosProcessamento = values()
+        deactivate ESTADO_
+    deactivate CTRL
+GEST <- - UI : Pergunta se pretende alterar o estado
+GEST -> UI : Confirma
+    UI -> CTRL ++: escolherEstado(opcaoEstado)
+        CTRL -> LISTESTADO ++: estadoPretendido = get(opcaoEstado)
+        deactivate LISTESTADO 
+        CTRL -> LPROD ++: podeMudarParaEstado(estadoPretendido)
+        deactivate LPROD
+    deactivate CTRL
+
+    UI -> CTRL ++: podeEfetuarReprocessamento()
+        CTRL -> ESTADO_ ++: podeEfetuarReprocessamento()
+        deactivate ESTADO_
+    deactivate CTRL
+opt Caso o estado seja mudado para suspenso
+GEST <- - UI : Pergunta ao utilizador se pretende solicitar\num reprocessamento para um dado\nintervalo de tempo
+GEST -> UI : Seleciona uma opcao
+note over GEST, UI
+ver UC5001
+end note
+end opt
+    UI -> CTRL ++: alterarEstado()
+        CTRL -> LPROD ++: alterarEstado(estadoPretendido)
+        deactivate LPROD
+        CTRL -> CONT ++: beginTransaction()
+        deactivate CONT
+        CTRL -> LPRODREPO ++: save(lProd)
+        deactivate LPRODREPO
+        CTRL -> CONT ++: commit()
+        deactivate CONT
+    deactivate CTRL
+
+GEST <- - UI : Confirma ao utilizador o\nsucesso da operação
+deactivate UI
+deactivate GEST
+@enduml
+
+@startuml SD
+autonumber
+hide footbox
+skinparam BackgroundColor #fffffe
+skinparam SequenceMessageAlign center
+skinparam ClassAttributeIconSize 0
+skinparam ClassStereotypeFontStyle normal
+skinparam Shadowing false
+skinparam ClassFontStyle bold
+skinparam Class {
+    BackgroundColor #7ACFF5
+    ArrowColor Black
+    BorderColor Black
+}
+skinparam Sequence {
+    ArrowColor Black
+    ActorBorderColor Black
+    ActorBorderThickness 1.1
+    ParticipantBorderColor Black
+    ParticipantBackgroundColor #7ACFF5
+    ActorBackgroundColor #7ACFF5
+    LifeLineBorderColor Black
+    LifeLineBackgroundColor #7ACFF5
+}
+skinparam Usecase {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+skinparam Note {
+    BackgroundColor #7ACFF5
+    BorderColor Black
+}
+hide footbox
+
+actor GEST as "Gestor de Chão de Fábrica"
+participant UI as ":AlterarEstadoProcessamentoUI"
+participant CTRL as ":AlterarEstadoProcessamentoController"
+participant CONT as "context:TransactionalContext"
+participant LPRODREPO as "lProdRepo:LinhaProducaoRepositorio"
+participant LISTLPROD as "linhasProducao:List<LinhaProducao>"
+participant LPROD as "lProd:LinhaProducao"
+participant ESTADO_ as "EstadosProcessamento"
+participant LISTESTADO as "estadosProcessamento:List<EstadosProcessamento>"
+participant ESTADO as "estadoPretendido:EstadosProcessamento"
+
+activate GEST
+GEST -> UI ++: Inicia o processo de alterar o estado\nde processamento de mensagens 
+    UI - -> CTRL **: create()
+        CTRL -> CONT ++: vai ao PersistenceContext buscar
+        deactivate CONT
+        CTRL -> LPRODREPO ++: vai ao PersistenceContext buscar, e envia\no contexto
+        deactivate LPRODREPO
+
+    UI -> CTRL ++: linhasProducao(PAGE_SIZE, pagina)
+        CTRL -> LPRODREPO ++: linhasProducao = findPage(pageSize, pagina)
+        deactivate LPRODREPO
+    deactivate CTRL
+GEST <- - UI : Mostra uma lista de linhas de produção\ne pede ao utilizador para escolher uma
+GEST -> UI : Escolhe uma linha de produção
+    UI -> CTRL ++: definirLinhaProducao(opcaoLinhaProd)
+        CTRL -> LISTLPROD ++: lProd = get(opcaoLinhaProd)
+        deactivate LISTLPROD
+        CTRL -> LPROD ++: toDTO()
+        deactivate LPROD
+    deactivate CTRL
+
+    UI -> CTRL ++: estadosProcessamento()
+        CTRL -> ESTADO_ ++: estadosProcessamento = values()
+        deactivate ESTADO_
+    deactivate CTRL
+GEST <- - UI : Pergunta se pretende alterar o estado
+GEST -> UI : Confirma
+    UI -> CTRL ++: escolherEstado(opcaoEstado)
+        CTRL -> LISTESTADO ++: estadoPretendido = get(opcaoEstado)
+        deactivate LISTESTADO 
+        CTRL -> LPROD ++: podeMudarParaEstado(estadoPretendido)
+        deactivate LPROD
+    deactivate CTRL
+
+    UI -> CTRL ++: podeEfetuarReprocessamento()
+        CTRL -> ESTADO_ ++: podeEfetuarReprocessamento()
+        deactivate ESTADO_
+    deactivate CTRL
+opt Caso o estado seja mudado para suspenso
+GEST <- - UI : Pergunta ao utilizador se pretende solicitar\num reprocessamento para um dado\nintervalo de tempo
+GEST -> UI : Seleciona uma opcao
+note over GEST, UI
+ver UC5001
+end note
+end opt
+    UI -> CTRL ++: alterarEstado()
+        CTRL -> LPROD ++: alterarEstado(estadoPretendido)
+        deactivate LPROD
+        CTRL -> CONT ++: beginTransaction()
+        deactivate CONT
+        CTRL -> LPRODREPO ++: save(lProd)
+        deactivate LPRODREPO
+        CTRL -> CONT ++: commit()
+        deactivate CONT
+    deactivate CTRL
+
+GEST <- - UI : Confirma ao utilizador o\nsucesso da operação
+deactivate UI
+deactivate GEST
+@enduml
+
+PlantUML version 1.2020.10(Sun May 17 10:35:57 BST 2020)
+(GPL source distribution)
+Java Runtime: Java(TM) SE Runtime Environment
+JVM: Java HotSpot(TM) 64-Bit Server VM
+Java Version: 1.8.0_241-b07
+Operating System: Windows 10
+Default Encoding: Cp1252
+Language: pt
+Country: PT
+--></g></svg>

@@ -1,0 +1,117 @@
+@startgantt Gantt
+Project starts the 16th of april 2020
+[Sprint B] as [Sprint] lasts 25 days
+[Sprint] is colored in Grey
+[Análise de Casos de Uso] as [Analise] lasts 1 day
+then [Delegação de Casos de Uso] as [Planeamento] lasts 1 day
+[Elaboração da Apresentação] as [Apresentacao] lasts 1 day and starts 22 days after [Planeamento]'s end
+-- Diogo Almeida Nº 1161752 --
+[Análise e Design: Especificar Categoria Matéria Prima] as [UC22_D] lasts 10 days
+[Implementação: Especificar Categoria Matéria Prima] as [UC22_I] lasts 13 days
+[Planeamento] -> [UC22_D]
+[UC22_D] -> [UC22_I]
+
+[Análise e Design: Bootstrap Categoria Matéria Prima] as [UC21_D] lasts 08 days
+[Implementação: Bootstrap Categoria Matéria Prima] as [UC21_I] lasts 15 days
+[Planeamento] -> [UC21_D]
+[UC21_D] -> [UC21_I]
+
+[Análise e Design: Especificar Máquina] as [UC13_D] lasts 07 days
+[Implementação: Especificar Máquina] as [UC13_I] lasts 13 days
+[Planeamento] -> [UC13_D]
+[UC13_D] -> [UC13_I]
+
+[Análise e Design: Bootstrap Máquina] as [UC11_D] lasts 11 days
+[Implementação: Bootstrap Máquina] as [UC11_I] lasts 09 days
+[Planeamento] -> [UC11_D]
+[UC11_D] -> [UC11_I]
+
+-- Pedro Macieira Nº 1170554 --
+[Análise e Design: Especificar Deposito] as [UC19_D] lasts 05 days
+[Implementação: Especificar Deposito] as [UC19_I] lasts 06 days
+[Planeamento] -> [UC19_D]
+[UC19_D] -> [UC19_I]
+
+[Análise e Design: Bootstrap Depósito] as [UC17_D] lasts 04 days
+[Implementação: Bootstrap Depósito] as [UC17_I] lasts 14 days
+[Planeamento] -> [UC17_D]
+[UC17_D] -> [UC17_I]
+
+[Análise e Design: Especificar Linha de Produção] as [UC15_D] lasts 09 days
+[Implementação: Especificar Linha de Produção] as [UC15_I] lasts 05 days
+[Planeamento] -> [UC15_D]
+[UC15_D] -> [UC15_I]
+
+[Análise e Design: Bootstrap Linha de Produção] as [UC14_D] lasts 11 days
+[Implementação: Bootstrap Linha de Produção] as [UC14_I] lasts 12 days
+[Planeamento] -> [UC14_D]
+[UC14_D] -> [UC14_I]
+
+-- Arthur Silva Nº 1180842 --
+[Análise e Design: Bootstrap Produtos] as [UC23_D] lasts 10 days
+[Implementação: Bootstrap Produtos] as [UC23_I] lasts 11 days
+[Planeamento] -> [UC23_D]
+[UC23_D] -> [UC23_I]
+
+[Análise e Design: Importar Produtos Ficheiro CSV] as [UC10_D] lasts 07 days
+[Implementação: Importar Produtos Ficheiro CSV] as [UC10_I] lasts 12 days
+[Planeamento] -> [UC10_D]
+[UC10_D] -> [UC10_I]
+
+[Análise e Design: Especificar Ficha Produção] as [UC09_D] lasts 06 days
+[Implementação: Especificar Ficha Produção] as [UC09_I] lasts 07 days
+[Planeamento] -> [UC09_D]
+[UC09_D] -> [UC09_I]
+
+[Análise e Design: Consultar Produtos sem Ficha Produção] as [UC08_D] lasts 10 days
+[Implementação: Consultar Produtos sem Ficha Produção] as [UC08_I] lasts 13 days
+[Planeamento] -> [UC08_D]
+[UC08_D] -> [UC08_I]
+
+-- Francisco Andrade Nº 1181477 --
+[Análise e Design: Especificar Matéria Prima] as [UC18_D] lasts 11 days
+[Implementação: Especificar Matéria Prima] as [UC18_I] lasts 12 days
+[Planeamento] -> [UC18_D]
+[UC18_D] -> [UC18_I]
+
+[Análise e Design: Bootstrap Matéria Prima] as [UC16_D] lasts 09 days
+[Implementação: Bootstrap Matéria Prima] as [UC16_I] lasts 14 days
+[Planeamento] -> [UC16_D]
+[UC16_D] -> [UC16_I]
+
+[Análise e Design: Especificar Produto] as [UC12_D] lasts 07 days
+[Implementação: Especificar Produto] as [UC12_I] lasts 16 days
+[Planeamento] -> [UC12_D]
+[UC12_D] -> [UC12_I]
+
+[UC23_D] is colored in CornflowerBlue
+[UC23_I] is colored in DarkOrange
+[UC22_D] is colored in CornflowerBlue
+[UC22_I] is colored in DarkOrange
+[UC21_D] is colored in CornflowerBlue
+[UC21_I] is colored in DarkOrange
+[UC19_D] is colored in CornflowerBlue
+[UC19_I] is colored in DarkOrange
+[UC18_D] is colored in CornflowerBlue
+[UC18_I] is colored in DarkOrange
+[UC17_D] is colored in CornflowerBlue
+[UC17_I] is colored in DarkOrange
+[UC16_D] is colored in CornflowerBlue
+[UC16_I] is colored in DarkOrange
+[UC15_D] is colored in CornflowerBlue
+[UC15_I] is colored in DarkOrange
+[UC14_D] is colored in CornflowerBlue
+[UC14_I] is colored in DarkOrange
+[UC13_D] is colored in CornflowerBlue
+[UC13_I] is colored in DarkOrange
+[UC12_D] is colored in CornflowerBlue
+[UC12_I] is colored in DarkOrange
+[UC11_D] is colored in CornflowerBlue
+[UC11_I] is colored in DarkOrange
+[UC10_D] is colored in CornflowerBlue
+[UC10_I] is colored in DarkOrange
+[UC09_D] is colored in CornflowerBlue
+[UC09_I] is colored in DarkOrange
+[UC08_D] is colored in CornflowerBlue
+[UC08_I] is colored in DarkOrange
+@endgantt

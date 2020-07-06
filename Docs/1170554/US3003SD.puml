@@ -1,0 +1,16 @@
+@startuml US3003SD
+!include ../Assets/Stylesheet.puml
+actor GEST as "Gestor de Chão de Fábrica"
+participant UI as ":AddDepositoUI"
+participant CTRL as ":AddDepositoController"
+activate GEST
+GEST -> UI ++: Inicia o processo de especificação de\num novo depósito
+    UI -> CTRL **: create()
+    !include RegistarDepositoControllerCreate.puml
+GEST <-- UI --: Solicita os dados necessários(e.g. código, descrição)
+GEST -> UI ++: introduz os dados necessários
+    UI -> CTRL : registarDeposito(codigo, descricao)
+    !include DepositoRegistar.puml
+GEST <-- UI --: Regista o novo depósito\ne informa o Gestor do sucesso da operação
+deactivate GEST
+@enduml
