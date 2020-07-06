@@ -6,74 +6,65 @@ O grupo de trabalho é constituído pelo estudantes identificados na tabela segu
 
 | Aluno Nr.                   | Nome do Aluno     |
 | --------------------------- | ----------------- |
-| **[1180842](Docs/1180842)** | Arthur Silva      |
-| **[1170554](Docs/1170554)** | Pedro Macieira    |
-| **[1161752](Docs/1161752)** | Diogo Almeida     |
-| **[1181477](Docs/1181477)** | Francisco Andrade |
+| **1180842** 				  | Arthur Silva      | 
+| **1170554**                 | Pedro Macieira    | 
+| **1161752**                 | Diogo Almeida     | 
+| **1181477**                 | Francisco Andrade |
 
 ## 2. Distribuição de Funcionalidades
 
 A distribuição de requisitos/funcionalidades ao longo do período de desenvolvimento do projeto pelos elementos do grupo de trabalho realizou-se conforme descrito na tabela seguinte.
-[[Link Text|nameofwikipage]]
-[[Link Text|nameofwikipage]]
-[[US1007 - Bootstrap de máquinas|US1007]]
+
 ### Sprint B
 
-| Aluno Nr.                   | Sprint B                                                              |
-| --------------------------- | --------------------------------------------------------------------- |
-| [**1181477**](Docs/1181477) | [[US1004]]                   |
-| [**1161752**](Docs/1161752) | [US1005 - Bootstrap de categorias de matérias primas](Docs/US1005.md) |
-| [**1180842**](Docs/1180842) | [US1006 - Bootstrap de produtos](Docs/US1006.md)                      |
-| [**1161752**](Docs/1161752) | [[US1007 - Bootstrap de máquinas|US1007]]                      |
-[[US1007 - Bootstrap de máquinas|US1007]]
-| [**1170554**](Docs/1170554) | [US1008 - Bootstrap de linhas de produção](Docs/US1008.md)            |
-| [**1170554**](Docs/1170554) | [US1009 - Bootstrap de depósitos](Docs/US1009.md)                     |
-| [**1181477**](Docs/1181477) | [US2001 - Registar matéria prima no catálogo](Docs/US2001.md)         |
-| [**1161752**](Docs/1161752) | [US2002 - Registar categoria de matéria prima](Docs/US2002.md)        |
-| [**1180842**](Docs/1180842) | [US2003 - Consultar produtos sem ficha de produção](Docs/US2003.md)   |
-| [**1180842**](Docs/1180842) | [US2004 - Especificar ficha de produção](Docs/US2004.md)              |
-| [**1181477**](Docs/1181477) | [US2005 - Registar produto no catálogo](Docs/US2005.md)               |
-| [**1180842**](Docs/1180842) | [US2006 - Importar catálogo de produtos](Docs/US2006.md)              |
-| [**1161752**](Docs/1161752) | [US3001 - Registar máquina](Docs/US3001.md)                           |
-| [**1170554**](Docs/1170554) | [US3002 - Especificar linha de produção](Docs/US3002.md)              |
-| [**1170554**](Docs/1170554) | [US3003 - Especificar novo depósito](Docs/US3003.md)                  |
+**1181477 - Francisco Andrade** - [[US1004 - Bootstrap de matérias primas|US1004]] 
+**1161752 - Diogo Almeida** - [[US1005 - Bootstrap de categorias de matérias primas|US1005]] |
+**1180842 - Arthur Silva** - [[US1006 - Bootstrap de produtos|US1006]] 
+**1161752 - Diogo Almeida** - [[US1007 - Bootstrap de máquinas|US1007]] 
+**1170554 - Pedro Macieira** - [[US1008 - Bootstrap de linhas de produção|US1008]] 
+**1170554 - Pedro Macieira** - [[US1009 - Bootstrap de depósitos|US1009]] 
+**1181477 - Francisco Andrade** - [[US2001 - Registar matéria prima no catálogo|US2001]] 
+**1161752 - Diogo Almeida** - [[US2002 - Registar categoria de matéria prima|US2002]] 
+**1180842 - Arthur Silva** - [[US2003 - Consultar produtos sem ficha de produção|US2003]]
+**1180842 - Arthur Silva** - [[US2004 - Especificar ficha de produção|US2004]] 
+**1181477 - Francisco Andrade** - [[US2005 - Registar produto no catálogo|US2005]] 
+**1180842 - Arthur Silva** - [[US2006 - Importar catálogo de produtos|US2006]] 
+**1161752 - Diogo Almeida** - [[US3001 - Registar máquina|US3001]] 
+**1170554 - Pedro Macieira** - [[US3002 - Especificar linha de produção|US3002]] 
+**1170554 - Pedro Macieira** - [[US3003 - Especificar novo depósito|US3003]] 
 
 ### Sprint C
 
-| Aluno Nr.                   | Sprint C                                                                                                     |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------ |
-| [**Todos**](Docs)           | [US1010 - Elaborar um documento XSD para validar a exportação do UC 2007](Docs/US1010.md)                    |
-| [**1180842**](Docs/1180842) | [US1011 - Simular o funcionamento da máquina](Docs/US1011.md)                                                |
-| [**1181477**](Docs/1181477) | [US1012 - Pedidos de Monitorização de estado no simulador de máquina](Docs/US1012.md)                        |
-| [**1170554**](Docs/1170554) | [US2007 - Exportar para ficheiro XML informação do chão de Fábrica](Docs/US2007.md)                          |
-| [**1161752**](Docs/1161752) | [US2009 - Importar Ordens Produção de Ficheiro CSV](Docs/US2009.md)                                          |
-| [**1180842**](Docs/1180842) | [US2010 - Introduzir manualmente uma ordem de produção](Docs/US2010.md)                                      |
-| [**1161752**](Docs/1161752) | [US2011 - Consultar Ordens de Produção e os detalhes de uma ordem de produção individual](Docs/US2011.md)    |
-| [**1161752**](Docs/1161752) | [US2012 - Consultar Ordens de Produção de uma encomenda](Docs/US2012.md)                                     |
-| [**1181477**](Docs/1181477) | [US3004 - Associar ficheiro de configuração a uma máquina](Docs/US3004.md)                                   |
-| [**1170554**](Docs/1170554) | [US3005 - Consultar Notificações de Erros por Tratar](Docs/US3005.md)                                        |
-| [**1170554**](Docs/1170554) | [US3006 - Arquivar Notificações de Erros de Processamento](Docs/US3006.md)                                   |
-| [**1180842**](Docs/1180842) | [US3007 - Consultar notificações de erros de processamento arquivados](Docs/US3007.md)                       |
-| [**1181477**](Docs/1181477) | [US4001 - Importar(de forma concorrente) mensagens em ficheiros de texto para processamento](Docs/US4001.md) |
-| [**1161752**](Docs/1161752) | [US4002 - Recolha de mensagens gerados por máquinas numa determinada linha de produção](Docs/US4002.md)      |
-| [**1181477**](Docs/1181477) | [US5001 - Efetuar o processamento das mensagens disponiveis](Docs/US5001.md)                                 |
-| [**1170554**](Docs/1170554) | [US6001 - Monitorizar o estado das máquinas por linha de Produção](Docs/US6001.md)                           |
+**Todos** - [US1010 - Elaborar um documento XSD para validar a exportação do UC 2007|US1010]]
+**1180842 - Arthur Silva** - [[US1011 - Simular o funcionamento da máquina|US1011]] 
+**1181477 - Francisco Andrade** - [[US1012 - Pedidos de Monitorização de estado no simulador de máquina|US1012]] 
+**1170554 - Pedro Macieira** - [[US2007 - Exportar para ficheiro XML informação do chão de Fábrica|US2007]] 
+**1161752 - Diogo Almeida** - [[US2009 - Importar Ordens Produção de Ficheiro CSV|US2009]] 
+**1180842 - Arthur Silva** - [[US2010 - Introduzir manualmente uma ordem de produção|US2010]] 
+**1161752 - Diogo Almeida** - [[US2011 - Consultar Ordens de Produção e os detalhes de uma ordem de produção individual|US2011]] 
+**1161752 - Diogo Almeida** - [[US2012 - Consultar Ordens de Produção de uma encomenda|US2012]] 
+**1181477 - Francisco Andrade** - [[US3004 - Associar ficheiro de configuração a uma máquina|US3004]] 
+**1170554 - Pedro Macieira** - [[US3005 - Consultar Notificações de Erros por Tratar|US3005]] 
+**1170554 - Pedro Macieira** - [[US3006 - Arquivar Notificações de Erros de Processamento|US3006]] 
+**1180842 - Arthur Silva** - [[US3007 - Consultar notificações de erros de processamento arquivados|US3007]] 
+**1181477 - Francisco Andrade** - [[US4001 - Importar(de forma concorrente) mensagens em ficheiros de texto para processamento|US4001]]
+**1161752 - Diogo Almeida** - [[US4002 - Recolha de mensagens gerados por máquinas numa determinada linha de produção|US4002]] 
+**1181477 - Francisco Andrade** - [[US5001 - Efetuar o processamento das mensagens disponiveis|US5001]] 
+**1170554 - Pedro Macieira** - [[US6001 - Monitorizar o estado das máquinas por linha de Produção|US6001]] 
 
 ### Sprint D
 
-| Aluno Nr.                   | Sprint C                                                                                                      |
-| --------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| [**1161752**](Docs/1161752) | [US1013 - Comunicações entre SCM e máquinas protegidas](Docs/US1013.md)                                       |
-| [**1180842**](Docs/1180842) | [US1014 - Simulador Máquina receber ficheiros de configuração](Docs/US1014.md)                                |
-| [**1180842**](Docs/1180842) | [US1015 - Comunicações entre SCM e simulador máquina protegido](Docs/US1015.md)                               |
-| [**1181477**](Docs/1181477) | [US1016 - Simulador de Máquina fazer reset do estado](Docs/US1016.md)                                         |
-| [**1161752**](Docs/1161752) | [US1017 - Elaboração de Relatório que descreva o uso de XML, XSD, XSLT, XPATH no sistema](Docs/US1017.md)     |
-| [**1170554**](Docs/1170554) | [US2013 - Visualisação e Transformação do ficheiro XML exportado](Docs/US2013.md)                             |
-| [**1170554**](Docs/1170554) | [US3009 - Saber e alterar o estado de processamento de mensagens e a última que foi efetuado](Docs/US3009.md) |
-| [**1161752**](Docs/1161752) | [US3010 - Solicitar o envio de uma determinada configuração de máquina](Docs/US3010.md)                       |
-| [**1181477**](Docs/1181477) | [US5002 - Efetuar o processamento de mensagens no sistema](Docs/US5002.md)                                    |
-| [**1170554**](Docs/1170554) | [US6002 - Efetuar pedidos de reinicialização](Docs/US6002.md)                                                 |
-| [**Todos**](Docs)           | [US9002 - Elaboração de uma apresentação e relatório sobre o trabalho](Docs/US9002.md)                        |
+**1161752 - Diogo Almeida** - [[US1013 - Comunicações entre SCM e máquinas protegidas|US1013]] 
+**1180842 - Arthur Silva** - [[US1014 - Simulador Máquina receber ficheiros de configuração|US1014]] 
+**1180842 - Arthur Silva** - [[US1015 - Comunicações entre SCM e simulador máquina protegido|US1015]] 
+**1181477 - Francisco Andrade** - [[US1016 - Simulador de Máquina fazer reset do estado|US1016]] 
+**1161752 - Diogo Almeida** - [[US1017 - Elaboração de Relatório que descreva o uso de XML, XSD, XSLT, XPATH no sistema|US1017]] 
+**1170554 - Pedro Macieira** - [[US2013 - Visualisação e Transformação do ficheiro XML exportado|US2013]] 
+**1170554 - Pedro Macieira** - [[US3009 - Saber e alterar o estado de processamento de mensagens e a última que foi efetuado|US3009]] |
+**1161752 - Diogo Almeida** - [[US3010 - Solicitar o envio de uma determinada configuração de máquina|US3010]] 
+**1181477 - Francisco Andrade** - [[US5002 - Efetuar o processamento de mensagens no sistema|US5002]] 
+**1170554 - Pedro Macieira** - [[US6002 - Efetuar pedidos de reinicialização|US6002]] 
+**Todos** - [US9002 - Elaboração de uma apresentação e relatório sobre o trabalho|US9002]] 
 
 ### Diagrama de Casos de Uso
 
@@ -81,8 +72,8 @@ A distribuição de requisitos/funcionalidades ao longo do período de desenvolv
 
 ### Modelo de domínio atualizado
 
-[Modelo de domínio](Docs/ModeloDomínio/Projeto/MD.pdf)
-![Modelo de domínio](Docs/ModeloDomínio/Projeto/MD.png)
+![Modelo de domínio](ModeloDomínio/Projeto/MD.pdf)
+![Modelo de domínio](ModeloDomínio/Projeto/MD.png)
 
 ## 3. Regras e técnicas
 
@@ -106,7 +97,7 @@ Exemplos:
 
 #### Tipo
 
-UC - Use Case  
+UC - Use Case 
 IS - Issue
 
 ### Fase
