@@ -51,7 +51,7 @@ A distribuição de requisitos/funcionalidades ao longo do período de desenvolv
 
 ### Sprint C
 
-**Todos** - [US1010 - Elaborar um documento XSD para validar a exportação do UC 2007|US1010]]
+**Todos** - [[US1010 - Elaborar um documento XSD para validar a exportação do UC 2007|US1010]]
 
 **1180842 - Arthur Silva** - [[US1011 - Simular o funcionamento da máquina|US1011]]
  
@@ -106,7 +106,7 @@ A distribuição de requisitos/funcionalidades ao longo do período de desenvolv
  
 **1170554 - Pedro Macieira** - [[US6002 - Efetuar pedidos de reinicialização|US6002]]
  
-**Todos** - [US9002 - Elaboração de uma apresentação e relatório sobre o trabalho|US9002]]
+**Todos** - [[US9002 - Elaboração de uma apresentação e relatório sobre o trabalho|US9002]]
  
 
 ### Diagrama de Casos de Uso
