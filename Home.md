@@ -24,7 +24,8 @@ A distribuição de requisitos/funcionalidades ao longo do período de desenvolv
 | [**1181477**](Docs/1181477) | [[US1004]]                   |
 | [**1161752**](Docs/1161752) | [US1005 - Bootstrap de categorias de matérias primas](Docs/US1005.md) |
 | [**1180842**](Docs/1180842) | [US1006 - Bootstrap de produtos](Docs/US1006.md)                      |
-| [**1161752**](Docs/1161752) | [US1007 - Bootstrap de máquinas](Docs/US1007.md)                      |
+| [**1161752**](Docs/1161752) | [[US1007 - Bootstrap de máquinas|US1007]]                      |
+[[US1007 - Bootstrap de máquinas|US1007]]
 | [**1170554**](Docs/1170554) | [US1008 - Bootstrap de linhas de produção](Docs/US1008.md)            |
 | [**1170554**](Docs/1170554) | [US1009 - Bootstrap de depósitos](Docs/US1009.md)                     |
 | [**1181477**](Docs/1181477) | [US2001 - Registar matéria prima no catálogo](Docs/US2001.md)         |
